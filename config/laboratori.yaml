@@ -1,0 +1,36 @@
+# Intervalli di riferimento registrati per ogni laboratorio emittente (controllo L4).
+# Laboratori e intervalli sono inventati. Ogni voce è una lista di intervalli
+# [min, max] accettati: più di uno quando il laboratorio distingue uomo e donna.
+# null = estremo assente, per esempio [null, 5.0] corrisponde a "< 5,0".
+versione: "1.0"
+laboratori:
+  - nome: Laboratorio Alfa
+    intervalli:
+      "2823-3": [[3.5, 5.0]]
+      "2951-2": [[136, 145]]
+      "17861-6": [[8.5, 10.5]]
+      "2160-0": [[0.7, 1.2], [0.5, 0.9]]
+      "2345-7": [[70, 100]]
+      "1988-5": [[null, 5.0]]
+      "1742-6": [[null, 50]]
+      "1920-8": [[null, 40]]
+      "1975-2": [[0.2, 1.2]]
+      "718-7": [[13.0, 17.5], [12.0, 16.0]]
+      "6690-2": [[4.0, 10.0]]
+      "777-3": [[150, 400]]
+      "6301-6": [[0.8, 1.2]]
+  - nome: Laboratorio Beta
+    intervalli:
+      "2823-3": [[3.5, 5.1]]
+      "2951-2": [[135, 145]]
+      "17861-6": [[8.6, 10.2]]
+      "2160-0": [[0.72, 1.25], [0.57, 1.11]]
+      "2345-7": [[74, 106]]
+      "1988-5": [[null, 10.0]]
+      "1742-6": [[null, 45]]
+      "1920-8": [[null, 35]]
+      "1975-2": [[0.3, 1.2]]
+      "718-7": [[13.5, 17.5], [12.0, 15.5]]
+      "6690-2": [[4.0, 11.0]]
+      "777-3": [[150, 450]]
+      "6301-6": [[0.8, 1.2]]

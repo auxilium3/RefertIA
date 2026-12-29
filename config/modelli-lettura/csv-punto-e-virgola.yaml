@@ -1,0 +1,29 @@
+# Tabella CSV con separatore ";", virgola decimale e intervallo in una sola colonna.
+codice: csv-punto-e-virgola
+versione: "1.1"
+formato: CSV
+separatore: ";"
+formato_data: "%d/%m/%Y"
+formato_data_ora: "%d/%m/%Y %H:%M"
+metadati:            # righe "etichetta;valore" prima della tabella
+  laboratorio: "Laboratorio"
+  paziente: "Paziente"
+  codice_fiscale: "Codice fiscale"
+  data_nascita: "Data di nascita"
+  data_esame: "Data prelievo"
+  autore: "Medico responsabile"
+  data_firma: "Firmato il"
+altri_nomi:          # modi diversi di scrivere le stesse etichette (RF-IMP-08)
+  paziente: ["Nome e cognome", "Cognome e nome", "Nominativo", "Assistito"]
+  codice_fiscale: ["Cod. fiscale", "Cod. fisc.", "C.F.", "CF"]
+  data_nascita: ["Data nascita", "Nato il", "Nata il", "Nato/a il"]
+  data_esame: ["Data del prelievo", "Prelievo del", "Prelevato il", "Data esame", "Data dell'esame"]
+  data_firma: ["Data firma", "Data referto", "Data del referto", "Refertato il", "Referto del", "Data"]
+colonne:             # ordine atteso; se l'intestazione è diversa il referto non è interpretato
+  - { campo: parametro, intestazione: "Esame" }
+  - { campo: valore, intestazione: "Risultato" }
+  - { campo: unita, intestazione: "Unità" }
+  - { campo: intervallo, intestazione: "Intervallo di riferimento" }
+  - { campo: indicatore, intestazione: "Indicatore" }
+numeri: { decimale: ",", operatori: ["<", ">"] }
+indicatori: { alto: ["H"], basso: ["L"] }

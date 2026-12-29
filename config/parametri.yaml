@@ -1,0 +1,83 @@
+# Dizionario dei parametri di laboratorio (RF-LAB-04, controlli L2 e L3).
+# - nome_loinc: nome ufficiale del codice LOINC.
+# - unita_ammesse: per ogni unità, i limiti di plausibilità [min, max]. Fuori da
+#   questi limiti il valore non è credibile (di solito l'unità è scambiata).
+#   I limiti sono dimostrativi, volutamente larghi, e non hanno valore clinico.
+# - grafie_unita: modi diversi di scrivere la STESSA unità. Non sono conversioni.
+versione: "1.0"
+grafie_unita:
+  "mmol/L": ["mmol/l"]
+  "mEq/L": ["mEq/l", "meq/L"]
+  "mg/dL": ["mg/dl"]
+  "mg/L": ["mg/l"]
+  "g/dL": ["g/dl"]
+  "U/L": ["U/l", "UI/L"]
+  "10^3/µL": ["10*3/uL", "10^3/uL", "10³/µL"]
+  "10^9/L": ["10*9/L", "10⁹/L"]
+  "INR": ["{INR}"]
+parametri:
+  - loinc: "2823-3"
+    nome: Potassio
+    nome_loinc: "Potassium [Moles/volume] in Serum or Plasma"
+    sinonimi: ["Potassiemia", "K", "K+"]
+    unita_ammesse: { "mmol/L": [1.0, 15.0], "mEq/L": [1.0, 15.0] }
+  - loinc: "2951-2"
+    nome: Sodio
+    nome_loinc: "Sodium [Moles/volume] in Serum or Plasma"
+    sinonimi: ["Sodiemia", "Na", "Na+"]
+    unita_ammesse: { "mmol/L": [80, 220], "mEq/L": [80, 220] }
+  - loinc: "17861-6"
+    nome: Calcio
+    nome_loinc: "Calcium [Mass/volume] in Serum or Plasma"
+    sinonimi: ["Calcemia", "Ca"]
+    unita_ammesse: { "mg/dL": [2.0, 25.0] }
+  - loinc: "2160-0"
+    nome: Creatinina
+    nome_loinc: "Creatinine [Mass/volume] in Serum or Plasma"
+    sinonimi: ["Creatininemia"]
+    unita_ammesse: { "mg/dL": [0.1, 40.0] }
+  - loinc: "2345-7"
+    nome: Glucosio
+    nome_loinc: "Glucose [Mass/volume] in Serum or Plasma"
+    sinonimi: ["Glicemia"]
+    unita_ammesse: { "mg/dL": [5, 2000] }
+  - loinc: "1988-5"
+    nome: Proteina C reattiva
+    nome_loinc: "C reactive protein [Mass/volume] in Serum or Plasma"
+    sinonimi: ["PCR"]
+    unita_ammesse: { "mg/L": [0, 1000], "mg/dL": [0, 100] }
+  - loinc: "1742-6"
+    nome: ALT
+    nome_loinc: "Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma"
+    sinonimi: ["GPT", "ALT (GPT)"]
+    unita_ammesse: { "U/L": [0, 30000] }
+  - loinc: "1920-8"
+    nome: AST
+    nome_loinc: "Aspartate aminotransferase [Enzymatic activity/volume] in Serum or Plasma"
+    sinonimi: ["GOT", "AST (GOT)"]
+    unita_ammesse: { "U/L": [0, 30000] }
+  - loinc: "1975-2"
+    nome: Bilirubina totale
+    nome_loinc: "Bilirubin.total [Mass/volume] in Serum or Plasma"
+    sinonimi: ["Bilirubinemia totale"]
+    unita_ammesse: { "mg/dL": [0, 80] }
+  - loinc: "718-7"
+    nome: Emoglobina
+    nome_loinc: "Hemoglobin [Mass/volume] in Blood"
+    sinonimi: ["Hb", "HGB"]
+    unita_ammesse: { "g/dL": [1.0, 28.0] }
+  - loinc: "6690-2"
+    nome: Leucociti
+    nome_loinc: "Leukocytes [#/volume] in Blood by Automated count"
+    sinonimi: ["Globuli bianchi", "WBC"]
+    unita_ammesse: { "10^3/µL": [0, 700], "10^9/L": [0, 700] }
+  - loinc: "777-3"
+    nome: Piastrine
+    nome_loinc: "Platelets [#/volume] in Blood by Automated count"
+    sinonimi: ["PLT"]
+    unita_ammesse: { "10^3/µL": [0, 4000], "10^9/L": [0, 4000] }
+  - loinc: "6301-6"
+    nome: INR
+    nome_loinc: "INR in Platelet poor plasma by Coagulation assay"
+    sinonimi: ["PT-INR", "Tempo di protrombina (INR)"]
+    unita_ammesse: { "INR": [0.5, 30.0] }

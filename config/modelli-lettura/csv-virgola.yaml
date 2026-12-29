@@ -1,0 +1,25 @@
+# Tabella CSV con separatore ",", punto decimale, codice LOINC e intervallo in due colonne.
+codice: csv-virgola
+versione: "1.0"
+formato: CSV
+separatore: ","
+formato_data: "%Y-%m-%d"
+formato_data_ora: "%Y-%m-%d %H:%M"
+metadati:
+  laboratorio: "laboratorio"
+  paziente: "paziente"
+  codice_fiscale: "codice_fiscale"
+  data_nascita: "data_nascita"
+  data_esame: "data_prelievo"
+  autore: "medico_responsabile"
+  data_firma: "firmato_il"
+colonne:
+  - { campo: loinc, intestazione: "loinc" }
+  - { campo: parametro, intestazione: "parametro" }
+  - { campo: valore, intestazione: "valore" }
+  - { campo: unita, intestazione: "unita" }
+  - { campo: minimo, intestazione: "minimo" }
+  - { campo: massimo, intestazione: "massimo" }
+  - { campo: indicatore, intestazione: "indicatore" }
+numeri: { decimale: ".", operatori: ["<", ">"] }
+indicatori: { alto: ["alto"], basso: ["basso"] }

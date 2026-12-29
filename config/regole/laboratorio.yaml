@@ -1,0 +1,91 @@
+# REGOLE DIMOSTRATIVE: soglie di esempio, non destinate all'uso clinico.
+# Struttura del Listato 6.4 del documento di progetto (RF-GRA-02, RF-GRA-05, ASS-04).
+# Livello "critico": almeno una tra "sotto" (valore minore di) e "sopra" (maggiore di).
+# Livello "variazione_rilevante": confronto con le misure dello stesso paziente
+# negli ultimi "entro_giorni"; tipo "relativa" (0.5 = 50%) oppure "assoluta" (stessa unità del valore).
+- codice: LAB-K-02
+  versione: "1.1"
+  parametro: { loinc: "2823-3", nome: "Potassio" }
+  unita: mmol/L
+  livello: critico
+  sotto: 2.8
+  sopra: 6.2
+  fonte: "Lista dei valori critici del laboratorio (dimostrativa)"
+  approvata_da: responsabile.laboratorio
+  approvata_il: 2026-11-20
+- codice: LAB-NA-01
+  versione: "1.0"
+  parametro: { loinc: "2951-2", nome: "Sodio" }
+  unita: mmol/L
+  livello: critico
+  sotto: 120
+  sopra: 160
+  fonte: "Lista dei valori critici del laboratorio (dimostrativa)"
+  approvata_da: responsabile.laboratorio
+  approvata_il: 2026-11-20
+- codice: LAB-CA-01
+  versione: "1.0"
+  parametro: { loinc: "17861-6", nome: "Calcio" }
+  unita: mg/dL
+  livello: critico
+  sotto: 6.5
+  sopra: 13.0
+  fonte: "Lista dei valori critici del laboratorio (dimostrativa)"
+  approvata_da: responsabile.laboratorio
+  approvata_il: 2026-11-20
+- codice: LAB-GLU-01
+  versione: "1.0"
+  parametro: { loinc: "2345-7", nome: "Glucosio" }
+  unita: mg/dL
+  livello: critico
+  sotto: 45
+  sopra: 500
+  fonte: "Lista dei valori critici del laboratorio (dimostrativa)"
+  approvata_da: responsabile.laboratorio
+  approvata_il: 2026-11-20
+- codice: LAB-HB-01
+  versione: "1.0"
+  parametro: { loinc: "718-7", nome: "Emoglobina" }
+  unita: g/dL
+  livello: critico
+  sotto: 7.0
+  fonte: "Lista dei valori critici del laboratorio (dimostrativa)"
+  approvata_da: responsabile.laboratorio
+  approvata_il: 2026-11-20
+- codice: LAB-PLT-01
+  versione: "1.0"
+  parametro: { loinc: "777-3", nome: "Piastrine" }
+  unita: "10^3/µL"
+  livello: critico
+  sotto: 20
+  sopra: 1000
+  fonte: "Lista dei valori critici del laboratorio (dimostrativa)"
+  approvata_da: responsabile.laboratorio
+  approvata_il: 2026-11-20
+- codice: LAB-INR-01
+  versione: "1.0"
+  parametro: { loinc: "6301-6", nome: "INR" }
+  unita: INR
+  livello: critico
+  sopra: 5.0
+  fonte: "Lista dei valori critici del laboratorio (dimostrativa)"
+  approvata_da: responsabile.laboratorio
+  approvata_il: 2026-11-20
+- codice: LAB-CREA-V01
+  versione: "1.0"
+  parametro: { loinc: "2160-0", nome: "Creatinina" }
+  unita: mg/dL
+  livello: variazione_rilevante
+  variazione: { tipo: relativa, soglia: 0.5, entro_giorni: 7 }
+  fonte: "Regola dimostrativa sulle variazioni"
+  approvata_da: responsabile.laboratorio
+  approvata_il: 2026-11-20
+- codice: LAB-HB-V01
+  versione: "1.0"
+  parametro: { loinc: "718-7", nome: "Emoglobina" }
+  unita: g/dL
+  livello: variazione_rilevante
+  variazione: { tipo: assoluta, soglia: 2.0, entro_giorni: 7 }
+  fonte: "Regola dimostrativa sulle variazioni"
+  approvata_da: responsabile.laboratorio
+  approvata_il: 2026-11-20
