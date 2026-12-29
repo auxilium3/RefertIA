@@ -1,0 +1,60 @@
+# Integrazione continua: analisi statica, test, build e prova del sistema completo a ogni pull request.
+name: CI
+on:
+  push: { branches: [main] }
+  pull_request:
+
+jobs:
+  # RNF-MAN-03: questi test girano senza database né servizio IA.
+  dominio:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with: { python-version: "3.13", cache: pip, cache-dependency-path: backend/requirements-dev.txt }
+      - run: pip install -r backend/requirements-dev.txt -r strumenti/requirements.txt
+      - run: ruff check app test migrazioni
+        working-directory: backend
+      - run: python -m pytest test/unita
+        working-directory: backend
+      - name: Dati di prova coerenti
+        run: python strumenti/valida_dati.py
+      - name: Efficacia dei controlli sul set annotato
+        run: python strumenti/valuta_controlli.py
+
+  backend:
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:17-alpine
+        env: { POSTGRES_USER: refertia_owner, POSTGRES_PASSWORD: owner, POSTGRES_DB: refertia }
+        ports: ["5433:5432"]
+        options: --health-cmd "pg_isready -U refertia_owner" --health-interval 3s --health-retries 20
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with: { python-version: "3.13", cache: pip, cache-dependency-path: backend/requirements-dev.txt }
+      - run: pip install -r backend/requirements-dev.txt
+      - run: python -m pytest --cov=app --cov-report=term
+        working-directory: backend
+
+  sistema:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with: { node-version: 22, cache: npm, cache-dependency-path: frontend/package-lock.json }
+      - run: npm ci
+        working-directory: frontend
+      - run: npm run build && npm test
+        working-directory: frontend
+      - name: Avvio con un solo comando
+        run: cp .env.example .env && docker compose up --build --wait
+      - run: npx playwright install --with-deps chromium firefox msedge
+        working-directory: frontend
+      - name: Prove complete su Chrome, Firefox ed Edge, ogni volta con il database vuoto
+        run: |
+          for browser in chrome firefox edge; do
+            docker compose down -v && docker compose up --wait
+            (cd frontend && npx playwright test --project $browser)
+          done
