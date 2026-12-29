@@ -1,0 +1,20 @@
+# segreti: la chiave del servizio IA non va mai nel repository
+.env
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+# Node
+node_modules/
+dist/
+# sistema ed editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.ruff_cache/
+.coverage
+test-results/
+playwright-report/
+archivio/

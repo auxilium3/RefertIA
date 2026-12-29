@@ -1,0 +1,78 @@
+# Avvio dell'intero sistema: docker compose up --build  (RNF-FLE-01)
+# Le porte sono aperte solo su questo computer; il database non è raggiungibile dall'esterno.
+name: refertia
+
+services:
+  db:
+    image: postgres:17-alpine
+    environment:
+      POSTGRES_DB: refertia
+      POSTGRES_USER: refertia_owner
+      POSTGRES_PASSWORD: ${PASSWORD_DB_PROPRIETARIO:?copiare .env.example in .env}
+    volumes:
+      - dati_db:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U refertia_owner -d refertia"]
+      interval: 3s
+      timeout: 3s
+      retries: 20
+
+  # Prepara lo schema e termina. Solo questo passaggio usa le credenziali del proprietario.
+  migrazioni:
+    build: ./backend
+    command: ["alembic", "upgrade", "head"]
+    environment:
+      PYTHONPATH: /app/backend
+      DATABASE_URL_MIGRAZIONI: postgresql+psycopg://refertia_owner:${PASSWORD_DB_PROPRIETARIO}@db:5432/refertia
+      PASSWORD_DB_APP: ${PASSWORD_DB_APP}
+    depends_on:
+      db: { condition: service_healthy }
+
+  backend:
+    build: ./backend
+    restart: unless-stopped
+    environment:
+      DATABASE_URL: postgresql+psycopg://refertia_app:${PASSWORD_DB_APP}@db:5432/refertia
+      JWT_SEGRETO: ${JWT_SEGRETO}
+      PASSWORD_DEMO: ${PASSWORD_DEMO:-refertia-demo}
+      IA_ADATTATORE: ${IA_ADATTATORE:-registrato}
+      IA_MODELLO: ${IA_MODELLO:-claude-sonnet-5-6}
+      ANTHROPIC_API_KEY: ${ANTHROPIC_API_KEY:-}
+      GROQ_API_KEY: ${GROQ_API_KEY:-}
+      GROQ_MODELLO: ${GROQ_MODELLO:-openai/gpt-oss-120b}
+      IA_LOCALE_URL: ${IA_LOCALE_URL:-http://host.docker.internal:11434}
+      IA_LOCALE_MODELLO: ${IA_LOCALE_MODELLO:-qwen3:8b}
+      IA_TIMEOUT_SECONDI: ${IA_TIMEOUT_SECONDI:-60}
+    volumes:
+      - archivio:/app/archivio
+      # Regole, liste di espressioni e prompt si cambiano senza ricostruire l'immagine (RNF-MAN-02).
+      - ./config:/app/config:ro
+      - ./servizio-ia:/app/servizio-ia:ro
+      - ./dati-test:/app/dati-test:ro
+      - ./strumenti:/app/strumenti:ro
+    extra_hosts: ["host.docker.internal:host-gateway"]
+    depends_on:
+      migrazioni: { condition: service_completed_successfully }
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request as u; u.urlopen('http://localhost:8000/salute', timeout=3)"]
+      interval: 3s
+      timeout: 5s
+      retries: 30
+
+  frontend:
+    build: ./frontend
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:${PORTA_HTTPS:-8443}:443"
+      - "127.0.0.1:${PORTA_HTTP:-8080}:80"
+    environment:
+      PORTA_HTTPS: ${PORTA_HTTPS:-8443}
+    volumes:
+      - certificati:/etc/nginx/certificati
+    depends_on:
+      backend: { condition: service_healthy }
+
+volumes:
+  dati_db:
+  archivio:
+  certificati:

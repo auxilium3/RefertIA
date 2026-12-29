@@ -1,0 +1,5 @@
+* text=auto eol=lf
+# I referti sono originali con un'impronta SHA-256: Git non deve cambiare nemmeno gli a capo.
+dati-test/referti/** -text
+*.pdf binary
+*.docx binary

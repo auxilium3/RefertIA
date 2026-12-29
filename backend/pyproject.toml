@@ -1,0 +1,21 @@
+[project]
+name = "refertia-backend"
+version = "1.0.0"
+requires-python = ">=3.13"
+
+[tool.ruff]
+line-length = 120
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "SIM", "S"]
+ignore = ["B008", "S101", "SIM108"]
+[tool.ruff.lint.per-file-ignores]
+"test/**" = ["S"]
+"migrazioni/**" = ["E501", "S608", "UP"]
+[tool.ruff.lint.isort]
+combine-as-imports = true
+
+[tool.pytest.ini_options]
+testpaths = ["test"]
+addopts = "-q"
+markers = ["requisito(*codici): requisiti dello SR provati dal test"]
+filterwarnings = ["ignore::DeprecationWarning"]
