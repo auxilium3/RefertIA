@@ -1,0 +1,113 @@
+{
+ "referto": "paziente-05/20_ecografia-addome_2026-06-13.txt",
+ "richiesta_sha256": "cb46d850a706e63092c4f3bb893f7764660ee77b235674044acad2db07123118",
+ "risposta": {
+  "reperti": [
+   {
+    "frase": 2,
+    "citazione": "Non linfonodi mediastinici ingranditi",
+    "entita": "linfonodi mediastinici ingranditi",
+    "sede": null,
+    "polarita": "ASSENTE",
+    "certezza": "CERTO",
+    "confronto": null,
+    "data_confronto": null,
+    "follow_up": null
+   },
+   {
+    "frase": 3,
+    "citazione": "Assenza di linfoadenopatie ilari e mediastiniche",
+    "entita": "linfoadenopatie ilari e mediastiniche",
+    "sede": null,
+    "polarita": "ASSENTE",
+    "certezza": "CERTO",
+    "confronto": null,
+    "data_confronto": null,
+    "follow_up": null
+   },
+   {
+    "frase": 4,
+    "citazione": "Non si apprezzano lesioni focali epatiche",
+    "entita": "lesioni focali epatiche",
+    "sede": null,
+    "polarita": "ASSENTE",
+    "certezza": "CERTO",
+    "confronto": null,
+    "data_confronto": null,
+    "follow_up": null
+   },
+   {
+    "frase": 5,
+    "citazione": "Non si può escludere un piccolo versamento pleurico omolaterale",
+    "entita": "versamento pleurico",
+    "sede": null,
+    "polarita": "PRESENTE",
+    "certezza": "POSSIBILE",
+    "confronto": null,
+    "data_confronto": null,
+    "follow_up": null
+   },
+   {
+    "frase": 6,
+    "citazione": "Possibile lesione secondaria",
+    "entita": "lesione secondaria",
+    "sede": null,
+    "polarita": "PRESENTE",
+    "certezza": "POSSIBILE",
+    "confronto": null,
+    "data_confronto": null,
+    "follow_up": null
+   },
+   {
+    "frase": 7,
+    "citazione": "Non versamento libero in addome",
+    "entita": "versamento libero",
+    "sede": "addome",
+    "polarita": "ASSENTE",
+    "certezza": "CERTO",
+    "confronto": null,
+    "data_confronto": null,
+    "follow_up": null
+   },
+   {
+    "frase": 8,
+    "citazione": "Non si documentano lesioni focali epatiche",
+    "entita": "lesioni focali epatiche",
+    "sede": null,
+    "polarita": "ASSENTE",
+    "certezza": "CERTO",
+    "confronto": null,
+    "data_confronto": null,
+    "follow_up": null
+   },
+   {
+    "frase": 9,
+    "citazione": "Addensamento basale sinistro meritevole di approfondimento con TC",
+    "entita": "Addensamento basale sinistro",
+    "sede": null,
+    "polarita": "PRESENTE",
+    "certezza": "CERTO",
+    "confronto": null,
+    "data_confronto": null,
+    "follow_up": "approfondimento con TC"
+   },
+   {
+    "frase": 10,
+    "citazione": "Si consiglia controllo TC del nodulo polmonare a 6 mesi",
+    "entita": "nodulo polmonare",
+    "sede": null,
+    "polarita": "PRESENTE",
+    "certezza": "CERTO",
+    "confronto": null,
+    "data_confronto": null,
+    "follow_up": "controllo TC a 6 mesi"
+   }
+  ],
+  "frasi_non_cliniche": [
+   {
+    "frase": 1,
+    "motivo": "TECNICA_ESAME"
+   }
+  ]
+ }
+}

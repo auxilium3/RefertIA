@@ -1,0 +1,124 @@
+{
+ "referto": "paziente-05/04_ecografia-addome_2025-04-28.txt",
+ "richiesta_sha256": "d41e638e914dc64f12adb276b148919a6649b516f596e67747de1f4dc91881dd",
+ "risposta": {
+  "reperti": [
+   {
+    "frase": 2,
+    "citazione": "Pancreas e milza nella norma",
+    "entita": "Pancreas e milza nella norma",
+    "sede": null,
+    "polarita": "PRESENTE",
+    "certezza": "CERTO",
+    "confronto": null,
+    "data_confronto": null,
+    "follow_up": null
+   },
+   {
+    "frase": 3,
+    "citazione": "Ili polmonari nei limiti",
+    "entita": "Ili polmonari nei limiti",
+    "sede": null,
+    "polarita": "PRESENTE",
+    "certezza": "CERTO",
+    "confronto": null,
+    "data_confronto": null,
+    "follow_up": null
+   },
+   {
+    "frase": 4,
+    "citazione": "Cisti corticale del rene sinistro, invariata",
+    "entita": "Cisti corticale",
+    "sede": "rene sinistro",
+    "polarita": "PRESENTE",
+    "certezza": "CERTO",
+    "confronto": "INVARIATO",
+    "data_confronto": null,
+    "follow_up": null
+   },
+   {
+    "frase": 5,
+    "citazione": "Seni costofrenici liberi",
+    "entita": "Seni costofrenici liberi",
+    "sede": null,
+    "polarita": "PRESENTE",
+    "certezza": "CERTO",
+    "confronto": null,
+    "data_confronto": null,
+    "follow_up": null
+   },
+   {
+    "frase": 6,
+    "citazione": "Non si apprezzano lesioni focali epatiche",
+    "entita": "lesioni focali epatiche",
+    "sede": null,
+    "polarita": "ASSENTE",
+    "certezza": "CERTO",
+    "confronto": null,
+    "data_confronto": null,
+    "follow_up": null
+   },
+   {
+    "frase": 7,
+    "citazione": "Colecisti distesa, senza calcoli",
+    "entita": "Colecisti distesa",
+    "sede": null,
+    "polarita": "PRESENTE",
+    "certezza": "CERTO",
+    "confronto": null,
+    "data_confronto": null,
+    "follow_up": null
+   },
+   {
+    "frase": 7,
+    "citazione": "Colecisti distesa, senza calcoli",
+    "entita": "calcoli",
+    "sede": "Colecisti",
+    "polarita": "ASSENTE",
+    "certezza": "CERTO",
+    "confronto": null,
+    "data_confronto": null,
+    "follow_up": null
+   },
+   {
+    "frase": 8,
+    "citazione": "Sospetta immagine litiasica al tratto distale del coledoco",
+    "entita": "immagine litiasica",
+    "sede": "tratto distale del coledoco",
+    "polarita": "PRESENTE",
+    "certezza": "POSSIBILE",
+    "confronto": null,
+    "data_confronto": null,
+    "follow_up": null
+   },
+   {
+    "frase": 9,
+    "citazione": "Dilatazione del coledoco, da approfondire con TC",
+    "entita": "Dilatazione del coledoco",
+    "sede": null,
+    "polarita": "PRESENTE",
+    "certezza": "CERTO",
+    "confronto": null,
+    "data_confronto": null,
+    "follow_up": "approfondimento con TC"
+   },
+   {
+    "frase": 10,
+    "citazione": "Nodulo polmonare destro stabile",
+    "entita": "Nodulo polmonare destro",
+    "sede": null,
+    "polarita": "PRESENTE",
+    "certezza": "CERTO",
+    "confronto": "INVARIATO",
+    "data_confronto": null,
+    "follow_up": null
+   }
+  ],
+  "frasi_non_cliniche": [
+   {
+    "frase": 1,
+    "motivo": "TECNICA_ESAME"
+   }
+  ]
+ }
+}

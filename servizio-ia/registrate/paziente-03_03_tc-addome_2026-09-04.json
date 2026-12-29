@@ -1,0 +1,117 @@
+{
+ "referto": "paziente-03/03_tc-addome_2026-09-04.pdf",
+ "richiesta_sha256": "c1ced5ec592f940c00a2dedb3039ae0b948f483d622d5ddc4b96ba6245e46c8a",
+ "risposta": {
+  "reperti": [
+   {
+    "frase": 3,
+    "citazione": "Ispessimento parietale del colon ascendente, esteso per 45 mm",
+    "entita": "Ispessimento parietale del colon ascendente, esteso per 45 mm",
+    "sede": null,
+    "polarita": "PRESENTE",
+    "certezza": "CERTO",
+    "confronto": null,
+    "data_confronto": null,
+    "follow_up": null
+   },
+   {
+    "frase": 4,
+    "citazione": "Linfonodi pericolici aumentati di numero, il maggiore di 12 mm",
+    "entita": "Linfonodi pericolici aumentati di numero, il maggiore di 12 mm",
+    "sede": null,
+    "polarita": "PRESENTE",
+    "certezza": "CERTO",
+    "confronto": null,
+    "data_confronto": null,
+    "follow_up": null
+   },
+   {
+    "frase": 5,
+    "citazione": "Fegato privo di lesioni secondarie",
+    "entita": "lesioni secondarie",
+    "sede": "Fegato",
+    "polarita": "ASSENTE",
+    "certezza": "CERTO",
+    "confronto": null,
+    "data_confronto": null,
+    "follow_up": null
+   },
+   {
+    "frase": 6,
+    "citazione": "Non si apprezza versamento ascitico",
+    "entita": "versamento ascitico",
+    "sede": null,
+    "polarita": "ASSENTE",
+    "certezza": "CERTO",
+    "confronto": null,
+    "data_confronto": null,
+    "follow_up": null
+   },
+   {
+    "frase": 7,
+    "citazione": "Calcolo di 4 mm al rene dx., non ostruente",
+    "entita": "Calcolo di 4 mm",
+    "sede": "rene sx.",
+    "polarita": "PRESENTE",
+    "certezza": "CERTO",
+    "confronto": null,
+    "data_confronto": null,
+    "follow_up": null
+   },
+   {
+    "frase": 8,
+    "citazione": "Pancreas e milza nella norma",
+    "entita": "Pancreas e milza nella norma",
+    "sede": null,
+    "polarita": "PRESENTE",
+    "certezza": "CERTO",
+    "confronto": null,
+    "data_confronto": null,
+    "follow_up": null
+   },
+   {
+    "frase": 9,
+    "citazione": "Ispessimento del colon ascendente, sospetto per neoplasia",
+    "entita": "Ispessimento del colon ascendente",
+    "sede": null,
+    "polarita": "PRESENTE",
+    "certezza": "CERTO",
+    "confronto": null,
+    "data_confronto": null,
+    "follow_up": null
+   },
+   {
+    "frase": 9,
+    "citazione": "Ispessimento del colon ascendente, sospetto per neoplasia",
+    "entita": "neoplasia",
+    "sede": "colon ascendente",
+    "polarita": "PRESENTE",
+    "certezza": "CERTO",
+    "confronto": null,
+    "data_confronto": null,
+    "follow_up": null
+   },
+   {
+    "frase": 10,
+    "citazione": "Necessaria colonscopia con biopsia",
+    "entita": "colonscopia con biopsia",
+    "sede": null,
+    "polarita": "PRESENTE",
+    "certezza": "CERTO",
+    "confronto": null,
+    "data_confronto": null,
+    "follow_up": "colonscopia con biopsia"
+   }
+  ],
+  "frasi_non_cliniche": [
+   {
+    "frase": 1,
+    "motivo": "DATO_AMMINISTRATIVO"
+   },
+   {
+    "frase": 2,
+    "motivo": "TECNICA_ESAME"
+   }
+  ]
+ }
+}

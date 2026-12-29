@@ -1,0 +1,69 @@
+{
+ "referto": "paziente-03/02_rx-torace_2026-09-02.txt",
+ "richiesta_sha256": "a05d9a3f1e6ec59ab7ebbb77865380f4d2a2a6f899f3a9782e5207ba3cb3658b",
+ "risposta": {
+  "reperti": [
+   {
+    "frase": 2,
+    "citazione": "Formazione nodulare di 11 mm in campo medio destro",
+    "entita": "Formazione nodulare di 11 mm",
+    "sede": "campo medio destro",
+    "polarita": "PRESENTE",
+    "certezza": "CERTO",
+    "confronto": null,
+    "data_confronto": null,
+    "follow_up": null
+   },
+   {
+    "frase": 3,
+    "citazione": "Non versamento pleurico",
+    "entita": "versamento pleurico",
+    "sede": null,
+    "polarita": "ASSENTE",
+    "certezza": "CERTO",
+    "confronto": null,
+    "data_confronto": null,
+    "follow_up": null
+   },
+   {
+    "frase": 4,
+    "citazione": "Ili polmonari nei limiti",
+    "entita": "Ili polmonari nei limiti",
+    "sede": null,
+    "polarita": "PRESENTE",
+    "certezza": "CERTO",
+    "confronto": null,
+    "data_confronto": null,
+    "follow_up": null
+   },
+   {
+    "frase": 5,
+    "citazione": "Cuore di dimensioni nei limiti",
+    "entita": "Cuore di dimensioni nei limiti",
+    "sede": null,
+    "polarita": "PRESENTE",
+    "certezza": "CERTO",
+    "confronto": null,
+    "data_confronto": null,
+    "follow_up": null
+   },
+   {
+    "frase": 6,
+    "citazione": "Nodulo polmonare destro da caratterizzare con TC del torace",
+    "entita": "Nodulo polmonare destro",
+    "sede": null,
+    "polarita": "PRESENTE",
+    "certezza": "CERTO",
+    "confronto": null,
+    "data_confronto": null,
+    "follow_up": "TC del torace"
+   }
+  ],
+  "frasi_non_cliniche": [
+   {
+    "frase": 1,
+    "motivo": "TECNICA_ESAME"
+   }
+  ]
+ }
+}

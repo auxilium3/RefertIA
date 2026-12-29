@@ -1,0 +1,69 @@
+{
+ "referto": "paziente-01/06_rx-torace_2026-11-14.txt",
+ "richiesta_sha256": "7be5a74cce86bc9036437c40ae439b22d8ba4b426d7d85fd04f9ab76cd00d0c8",
+ "risposta": {
+  "reperti": [
+   {
+    "frase": 2,
+    "citazione": "Non si apprezzano lesioni pleuro-parenchimali a carattere di attività",
+    "entita": "lesioni pleuro-parenchimali",
+    "sede": null,
+    "polarita": "PRESENTE",
+    "certezza": "CERTO",
+    "confronto": null,
+    "data_confronto": null,
+    "follow_up": null
+   },
+   {
+    "frase": 3,
+    "citazione": "Sfumato addensamento in sede basale sx., di dubbia interpretazione",
+    "entita": "addensamento",
+    "sede": "sede basale sx.",
+    "polarita": "PRESENTE",
+    "certezza": "POSSIBILE",
+    "confronto": null,
+    "data_confronto": null,
+    "follow_up": null
+   },
+   {
+    "frase": 4,
+    "citazione": "Non si può escludere un piccolo versamento pleurico omolaterale",
+    "entita": "versamento pleurico",
+    "sede": null,
+    "polarita": "PRESENTE",
+    "certezza": "POSSIBILE",
+    "confronto": null,
+    "data_confronto": null,
+    "follow_up": null
+   },
+   {
+    "frase": 5,
+    "citazione": "Ombra cardiaca ai limiti superiori della norma",
+    "entita": "Ombra cardiaca ai limiti superiori della norma",
+    "sede": null,
+    "polarita": "PRESENTE",
+    "certezza": "CERTO",
+    "confronto": null,
+    "data_confronto": null,
+    "follow_up": null
+   },
+   {
+    "frase": 6,
+    "citazione": "Addensamento basale sinistro meritevole di approfondimento con TC",
+    "entita": "Addensamento basale sinistro",
+    "sede": null,
+    "polarita": "PRESENTE",
+    "certezza": "CERTO",
+    "confronto": null,
+    "data_confronto": null,
+    "follow_up": "approfondimento con TC"
+   }
+  ],
+  "frasi_non_cliniche": [
+   {
+    "frase": 1,
+    "motivo": "TECNICA_ESAME"
+   }
+  ]
+ }
+}

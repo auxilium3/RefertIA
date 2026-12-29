@@ -1,0 +1,91 @@
+{
+ "referto": "paziente-01/07_ecografia-renale_2026-11-14.txt",
+ "richiesta_sha256": "6f5bf042ccb38339522a939b8c672399ac1fd9db56cdb8d89c52f1fdcb70c2b6",
+ "risposta": {
+  "reperti": [
+   {
+    "frase": 2,
+    "citazione": "Reni in sede, di dimensioni regolari",
+    "entita": "Reni in sede",
+    "sede": null,
+    "polarita": "PRESENTE",
+    "certezza": "CERTO",
+    "confronto": null,
+    "data_confronto": null,
+    "follow_up": null
+   },
+   {
+    "frase": 3,
+    "citazione": "Idronefrosi di grado lieve a destra, di nuova comparsa rispetto alla TC del 12/09/2026",
+    "entita": "Idronefrosi di grado lieve",
+    "sede": "destra",
+    "polarita": "PRESENTE",
+    "certezza": "CERTO",
+    "confronto": "NUOVO",
+    "data_confronto": "2026-09-12",
+    "follow_up": null
+   },
+   {
+    "frase": 4,
+    "citazione": "Cisti corticale del rene sinistro, invariata",
+    "entita": "Cisti corticale",
+    "sede": "rene sinistro",
+    "polarita": "PRESENTE",
+    "certezza": "CERTO",
+    "confronto": "INVARIATO",
+    "data_confronto": null,
+    "follow_up": null
+   },
+   {
+    "frase": 5,
+    "citazione": "Non si visualizzano calcoli nei tratti esplorabili",
+    "entita": "calcoli",
+    "sede": null,
+    "polarita": "ASSENTE",
+    "certezza": "CERTO",
+    "confronto": null,
+    "data_confronto": null,
+    "follow_up": null
+   },
+   {
+    "frase": 6,
+    "citazione": "Vescica scarsamente distesa, non valutabile",
+    "entita": "Vescica scarsamente distesa",
+    "sede": null,
+    "polarita": "PRESENTE",
+    "certezza": "CERTO",
+    "confronto": null,
+    "data_confronto": null,
+    "follow_up": null
+   },
+   {
+    "frase": 7,
+    "citazione": "Lieve idronefrosi destra di nuova comparsa",
+    "entita": "idronefrosi destra",
+    "sede": null,
+    "polarita": "PRESENTE",
+    "certezza": "CERTO",
+    "confronto": "NUOVO",
+    "data_confronto": null,
+    "follow_up": null
+   },
+   {
+    "frase": 8,
+    "citazione": "Utile rivalutazione ecografica entro 7 giorni",
+    "entita": "rivalutazione ecografica",
+    "sede": null,
+    "polarita": "PRESENTE",
+    "certezza": "CERTO",
+    "confronto": null,
+    "data_confronto": null,
+    "follow_up": "rivalutazione ecografica entro 7 giorni"
+   }
+  ],
+  "frasi_non_cliniche": [
+   {
+    "frase": 1,
+    "motivo": "TECNICA_ESAME"
+   }
+  ]
+ }
+}

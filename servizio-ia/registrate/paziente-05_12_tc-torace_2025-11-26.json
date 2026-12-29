@@ -1,0 +1,113 @@
+{
+ "referto": "paziente-05/12_tc-torace_2025-11-26.txt",
+ "richiesta_sha256": "286de0cef4cf373f526de1e3c73002b3dc55ed45f40d201d4c54cd35f28deeae",
+ "risposta": {
+  "reperti": [
+   {
+    "frase": 2,
+    "citazione": "Non si rilevano linfonodi ingranditi in sede mediastinica",
+    "entita": "linfonodi ingranditi",
+    "sede": "sede mediastinica",
+    "polarita": "ASSENTE",
+    "certezza": "CERTO",
+    "confronto": null,
+    "data_confronto": null,
+    "follow_up": null
+   },
+   {
+    "frase": 3,
+    "citazione": "Non linfonodi mediastinici ingranditi",
+    "entita": "linfonodi mediastinici ingranditi",
+    "sede": null,
+    "polarita": "ASSENTE",
+    "certezza": "CERTO",
+    "confronto": null,
+    "data_confronto": null,
+    "follow_up": null
+   },
+   {
+    "frase": 4,
+    "citazione": "Non linfoadenopatie addominali",
+    "entita": "linfoadenopatie addominali",
+    "sede": null,
+    "polarita": "ASSENTE",
+    "certezza": "CERTO",
+    "confronto": null,
+    "data_confronto": null,
+    "follow_up": null
+   },
+   {
+    "frase": 5,
+    "citazione": "Nodulo polmonare di 6 mm al lobo superiore destro, a margini regolari",
+    "entita": "Nodulo polmonare di 6 mm",
+    "sede": "lobo superiore destro",
+    "polarita": "PRESENTE",
+    "certezza": "CERTO",
+    "confronto": null,
+    "data_confronto": null,
+    "follow_up": null
+   },
+   {
+    "frase": 6,
+    "citazione": "Fegato di dimensioni regolari, a densità omogenea",
+    "entita": "Fegato di dimensioni regolari",
+    "sede": null,
+    "polarita": "PRESENTE",
+    "certezza": "CERTO",
+    "confronto": null,
+    "data_confronto": null,
+    "follow_up": null
+   },
+   {
+    "frase": 7,
+    "citazione": "Calcolo di 4 mm al rene dx., non ostruente",
+    "entita": "Calcolo di 4 mm",
+    "sede": "rene dx.",
+    "polarita": "PRESENTE",
+    "certezza": "CERTO",
+    "confronto": null,
+    "data_confronto": null,
+    "follow_up": null
+   },
+   {
+    "frase": 8,
+    "citazione": "Non versamento libero in addome",
+    "entita": "versamento libero",
+    "sede": "addome",
+    "polarita": "ASSENTE",
+    "certezza": "CERTO",
+    "confronto": null,
+    "data_confronto": null,
+    "follow_up": null
+   },
+   {
+    "frase": 9,
+    "citazione": "Assenza di lesioni focali sospette a carico degli organi addominali",
+    "entita": "lesioni focali sospette",
+    "sede": "organi addominali",
+    "polarita": "ASSENTE",
+    "certezza": "CERTO",
+    "confronto": null,
+    "data_confronto": null,
+    "follow_up": null
+   },
+   {
+    "frase": 10,
+    "citazione": "Cisti corticale al rene sinistro",
+    "entita": "Cisti corticale",
+    "sede": "rene sinistro",
+    "polarita": "PRESENTE",
+    "certezza": "CERTO",
+    "confronto": null,
+    "data_confronto": null,
+    "follow_up": null
+   }
+  ],
+  "frasi_non_cliniche": [
+   {
+    "frase": 1,
+    "motivo": "TECNICA_ESAME"
+   }
+  ]
+ }
+}

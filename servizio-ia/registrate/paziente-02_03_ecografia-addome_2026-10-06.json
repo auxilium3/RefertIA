@@ -1,0 +1,157 @@
+{
+ "referto": "paziente-02/03_ecografia-addome_2026-10-06.txt",
+ "richiesta_sha256": "0d6bbcc21ce2ffa9a1c41826e666074b4c29126a0fc68b7124828b0e33061067",
+ "risposta": {
+  "reperti": [
+   {
+    "frase": 2,
+    "citazione": "Colecisti distesa, con multipli calcoli, il maggiore di 14 mm",
+    "entita": "Colecisti distesa",
+    "sede": null,
+    "polarita": "PRESENTE",
+    "certezza": "CERTO",
+    "confronto": null,
+    "data_confronto": null,
+    "follow_up": null
+   },
+   {
+    "frase": 2,
+    "citazione": "Colecisti distesa, con multipli calcoli, il maggiore di 14 mm",
+    "entita": "multipli calcoli, il maggiore di 14 mm",
+    "sede": "Colecisti",
+    "polarita": "PRESENTE",
+    "certezza": "CERTO",
+    "confronto": null,
+    "data_confronto": null,
+    "follow_up": null
+   },
+   {
+    "frase": 3,
+    "citazione": "Parete della colecisti ispessita, di 6 mm",
+    "entita": "Parete della colecisti ispessita, di 6 mm",
+    "sede": null,
+    "polarita": "PRESENTE",
+    "certezza": "CERTO",
+    "confronto": null,
+    "data_confronto": null,
+    "follow_up": null
+   },
+   {
+    "frase": 4,
+    "citazione": "Coledoco dilatato, con calibro di 9 mm (v.n. fino a 7 mm)",
+    "entita": "Coledoco dilatato, con calibro di 9 mm (v.n. fino a 7 mm)",
+    "sede": null,
+    "polarita": "PRESENTE",
+    "certezza": "CERTO",
+    "confronto": null,
+    "data_confronto": null,
+    "follow_up": null
+   },
+   {
+    "frase": 5,
+    "citazione": "Sospetta immagine litiasica al tratto distale del coledoco",
+    "entita": "immagine litiasica",
+    "sede": "tratto distale del coledoco",
+    "polarita": "PRESENTE",
+    "certezza": "CERTO",
+    "confronto": null,
+    "data_confronto": null,
+    "follow_up": null
+   },
+   {
+    "frase": 6,
+    "citazione": "Fegato a ecostruttura disomogenea, come da steatosi",
+    "entita": "Fegato a ecostruttura disomogenea",
+    "sede": null,
+    "polarita": "PRESENTE",
+    "certezza": "CERTO",
+    "confronto": null,
+    "data_confronto": null,
+    "follow_up": null
+   },
+   {
+    "frase": 6,
+    "citazione": "Fegato a ecostruttura disomogenea, come da steatosi",
+    "entita": "steatosi",
+    "sede": "Fegato",
+    "polarita": "PRESENTE",
+    "certezza": "PROBABILE",
+    "confronto": null,
+    "data_confronto": null,
+    "follow_up": null
+   },
+   {
+    "frase": 7,
+    "citazione": "Non si documentano lesioni focali epatiche",
+    "entita": "lesioni focali epatiche",
+    "sede": null,
+    "polarita": "PRESENTE",
+    "certezza": "CERTO",
+    "confronto": null,
+    "data_confronto": null,
+    "follow_up": null
+   },
+   {
+    "frase": 8,
+    "citazione": "Milza nei limiti, pancreas mal esplorabile per meteorismo",
+    "entita": "Milza nei limiti",
+    "sede": null,
+    "polarita": "PRESENTE",
+    "certezza": "CERTO",
+    "confronto": null,
+    "data_confronto": null,
+    "follow_up": null
+   },
+   {
+    "frase": 8,
+    "citazione": "Milza nei limiti, pancreas mal esplorabile per meteorismo",
+    "entita": "pancreas mal esplorabile per meteorismo",
+    "sede": null,
+    "polarita": "PRESENTE",
+    "certezza": "CERTO",
+    "confronto": null,
+    "data_confronto": null,
+    "follow_up": null
+   },
+   {
+    "frase": 9,
+    "citazione": "Colelitiasi con segni ecografici riferibili a colecistite acuta",
+    "entita": "Colelitiasi",
+    "sede": null,
+    "polarita": "PRESENTE",
+    "certezza": "CERTO",
+    "confronto": null,
+    "data_confronto": null,
+    "follow_up": null
+   },
+   {
+    "frase": 9,
+    "citazione": "Colelitiasi con segni ecografici riferibili a colecistite acuta",
+    "entita": "colecistite acuta",
+    "sede": null,
+    "polarita": "PRESENTE",
+    "certezza": "PROBABILE",
+    "confronto": null,
+    "data_confronto": null,
+    "follow_up": null
+   },
+   {
+    "frase": 10,
+    "citazione": "Dilatazione del coledoco, da approfondire con TC",
+    "entita": "Dilatazione del coledoco",
+    "sede": null,
+    "polarita": "PRESENTE",
+    "certezza": "CERTO",
+    "confronto": null,
+    "data_confronto": null,
+    "follow_up": "approfondimento con TC"
+   }
+  ],
+  "frasi_non_cliniche": [
+   {
+    "frase": 1,
+    "motivo": "TECNICA_ESAME"
+   }
+  ]
+ }
+}

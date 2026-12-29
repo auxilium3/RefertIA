@@ -1,0 +1,124 @@
+{
+ "referto": "paziente-05/06_tc-addome_2025-06-12.pdf",
+ "richiesta_sha256": "c505483f82bec5f013b4d9db3cf278bc45339d93983ee2765113628afc268f67",
+ "risposta": {
+  "reperti": [
+   {
+    "frase": 2,
+    "citazione": "Ombra cardiaca ai limiti superiori della norma",
+    "entita": "Ombra cardiaca ai limiti superiori della norma",
+    "sede": null,
+    "polarita": "PRESENTE",
+    "certezza": "CERTO",
+    "confronto": null,
+    "data_confronto": null,
+    "follow_up": null
+   },
+   {
+    "frase": 3,
+    "citazione": "Cuore di dimensioni nei limiti",
+    "entita": "Cuore di dimensioni nei limiti",
+    "sede": null,
+    "polarita": "PRESENTE",
+    "certezza": "CERTO",
+    "confronto": null,
+    "data_confronto": null,
+    "follow_up": null
+   },
+   {
+    "frase": 4,
+    "citazione": "Non trombi nelle arterie polmonari principali",
+    "entita": "trombi",
+    "sede": "arterie polmonari principali",
+    "polarita": "ASSENTE",
+    "certezza": "CERTO",
+    "confronto": null,
+    "data_confronto": null,
+    "follow_up": null
+   },
+   {
+    "frase": 5,
+    "citazione": "Parete della colecisti ispessita, di 6 mm",
+    "entita": "Parete della colecisti ispessita, di 6 mm",
+    "sede": null,
+    "polarita": "PRESENTE",
+    "certezza": "CERTO",
+    "confronto": null,
+    "data_confronto": null,
+    "follow_up": null
+   },
+   {
+    "frase": 6,
+    "citazione": "Cisti corticale del rene sinistro, invariata",
+    "entita": "Cisti corticale",
+    "sede": "rene sinistro",
+    "polarita": "PRESENTE",
+    "certezza": "CERTO",
+    "confronto": "INVARIATO",
+    "data_confronto": null,
+    "follow_up": null
+   },
+   {
+    "frase": 7,
+    "citazione": "Cuore di dimensioni nei limiti",
+    "entita": "Cuore di dimensioni nei limiti",
+    "sede": null,
+    "polarita": "PRESENTE",
+    "certezza": "CERTO",
+    "confronto": null,
+    "data_confronto": null,
+    "follow_up": null
+   },
+   {
+    "frase": 8,
+    "citazione": "Calcolo al rene dx., stabile",
+    "entita": "Calcolo",
+    "sede": "rene dx.",
+    "polarita": "PRESENTE",
+    "certezza": "CERTO",
+    "confronto": "INVARIATO",
+    "data_confronto": null,
+    "follow_up": null
+   },
+   {
+    "frase": 9,
+    "citazione": "Utile rivalutazione ecografica entro 7 giorni",
+    "entita": "rivalutazione ecografica",
+    "sede": null,
+    "polarita": "PRESENTE",
+    "certezza": "CERTO",
+    "confronto": null,
+    "data_confronto": null,
+    "follow_up": "rivalutazione ecografica entro 7 giorni"
+   },
+   {
+    "frase": 10,
+    "citazione": "Colelitiasi con segni ecografici riferibili a colecistite acuta",
+    "entita": "Colelitiasi",
+    "sede": null,
+    "polarita": "PRESENTE",
+    "certezza": "CERTO",
+    "confronto": null,
+    "data_confronto": null,
+    "follow_up": null
+   },
+   {
+    "frase": 10,
+    "citazione": "Colelitiasi con segni ecografici riferibili a colecistite acuta",
+    "entita": "colecistite acuta",
+    "sede": null,
+    "polarita": "PRESENTE",
+    "certezza": "PROBABILE",
+    "confronto": null,
+    "data_confronto": null,
+    "follow_up": null
+   }
+  ],
+  "frasi_non_cliniche": [
+   {
+    "frase": 1,
+    "motivo": "TECNICA_ESAME"
+   }
+  ]
+ }
+}

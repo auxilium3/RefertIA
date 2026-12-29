@@ -1,0 +1,146 @@
+{
+ "referto": "paziente-01/02_tc-addome_2026-09-12.pdf",
+ "richiesta_sha256": "33f7a19b4bf4ba8a658b8f7f4887ccd7c8f85dbf38ee0f81e1c7acfa55e6aa8f",
+ "risposta": {
+  "reperti": [
+   {
+    "frase": 2,
+    "citazione": "Fegato di dimensioni regolari, a densità omogenea",
+    "entita": "Fegato di dimensioni regolari",
+    "sede": null,
+    "polarita": "PRESENTE",
+    "certezza": "CERTO",
+    "confronto": null,
+    "data_confronto": null,
+    "follow_up": null
+   },
+   {
+    "frase": 3,
+    "citazione": "Non si apprezzano lesioni focali epatiche",
+    "entita": "lesioni focali epatiche",
+    "sede": null,
+    "polarita": "ASSENTE",
+    "certezza": "CERTO",
+    "confronto": null,
+    "data_confronto": null,
+    "follow_up": null
+   },
+   {
+    "frase": 4,
+    "citazione": "Colecisti distesa, priva di calcoli",
+    "entita": "Colecisti distesa",
+    "sede": null,
+    "polarita": "PRESENTE",
+    "certezza": "CERTO",
+    "confronto": null,
+    "data_confronto": null,
+    "follow_up": null
+   },
+   {
+    "frase": 4,
+    "citazione": "Colecisti distesa, priva di calcoli",
+    "entita": "calcoli",
+    "sede": "Colecisti",
+    "polarita": "ASSENTE",
+    "certezza": "CERTO",
+    "confronto": null,
+    "data_confronto": null,
+    "follow_up": null
+   },
+   {
+    "frase": 5,
+    "citazione": "Assenza di dilatazione delle vie biliari",
+    "entita": "dilatazione delle vie biliari",
+    "sede": null,
+    "polarita": "ASSENTE",
+    "certezza": "CERTO",
+    "confronto": null,
+    "data_confronto": null,
+    "follow_up": null
+   },
+   {
+    "frase": 6,
+    "citazione": "Pancreas e milza nella norma",
+    "entita": "Pancreas e milza nella norma",
+    "sede": null,
+    "polarita": "PRESENTE",
+    "certezza": "CERTO",
+    "confronto": null,
+    "data_confronto": null,
+    "follow_up": null
+   },
+   {
+    "frase": 7,
+    "citazione": "Reni in sede, senza segni di idronefrosi",
+    "entita": "Reni in sede",
+    "sede": null,
+    "polarita": "PRESENTE",
+    "certezza": "CERTO",
+    "confronto": null,
+    "data_confronto": null,
+    "follow_up": null
+   },
+   {
+    "frase": 7,
+    "citazione": "Reni in sede, senza segni di idronefrosi",
+    "entita": "idronefrosi",
+    "sede": null,
+    "polarita": "ASSENTE",
+    "certezza": "CERTO",
+    "confronto": null,
+    "data_confronto": null,
+    "follow_up": null
+   },
+   {
+    "frase": 8,
+    "citazione": "Millimetrica cisti corticale al rene sinistro, di aspetto benigno",
+    "entita": "cisti corticale",
+    "sede": "rene sinistro",
+    "polarita": "PRESENTE",
+    "certezza": "CERTO",
+    "confronto": null,
+    "data_confronto": null,
+    "follow_up": null
+   },
+   {
+    "frase": 9,
+    "citazione": "Non versamento libero in addome",
+    "entita": "versamento libero",
+    "sede": "addome",
+    "polarita": "ASSENTE",
+    "certezza": "CERTO",
+    "confronto": null,
+    "data_confronto": null,
+    "follow_up": null
+   },
+   {
+    "frase": 10,
+    "citazione": "Assenza di lesioni focali sospette a carico degli organi addominali",
+    "entita": "lesioni focali sospette",
+    "sede": "organi addominali",
+    "polarita": "ASSENTE",
+    "certezza": "CERTO",
+    "confronto": null,
+    "data_confronto": null,
+    "follow_up": null
+   },
+   {
+    "frase": 11,
+    "citazione": "Cisti corticale al rene sinistro",
+    "entita": "Cisti corticale",
+    "sede": "rene sinistro",
+    "polarita": "PRESENTE",
+    "certezza": "CERTO",
+    "confronto": null,
+    "data_confronto": null,
+    "follow_up": null
+   }
+  ],
+  "frasi_non_cliniche": [
+   {
+    "frase": 1,
+    "motivo": "TECNICA_ESAME"
+   }
+  ]
+ }
+}

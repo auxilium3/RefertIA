@@ -1,0 +1,113 @@
+{
+ "referto": "paziente-05/10_ecografia-addome_2025-10-12.pdf",
+ "richiesta_sha256": "17fc0817edd43d50168b1a3980d7f47ea5c86cb41a8bcb6ce830cd04e4cfc5ea",
+ "risposta": {
+  "reperti": [
+   {
+    "frase": 2,
+    "citazione": "Assenza di linfoadenopatie ilari e mediastiniche",
+    "entita": "linfoadenopatie ilari e mediastiniche",
+    "sede": null,
+    "polarita": "ASSENTE",
+    "certezza": "CERTO",
+    "confronto": null,
+    "data_confronto": null,
+    "follow_up": null
+   },
+   {
+    "frase": 3,
+    "citazione": "Non si visualizzano calcoli nei tratti esplorabili",
+    "entita": "calcoli",
+    "sede": null,
+    "polarita": "ASSENTE",
+    "certezza": "CERTO",
+    "confronto": null,
+    "data_confronto": null,
+    "follow_up": null
+   },
+   {
+    "frase": 4,
+    "citazione": "Non calcoli residui nelle vie biliari",
+    "entita": "calcoli residui",
+    "sede": "vie biliari",
+    "polarita": "ASSENTE",
+    "certezza": "CERTO",
+    "confronto": null,
+    "data_confronto": null,
+    "follow_up": null
+   },
+   {
+    "frase": 5,
+    "citazione": "Non si può escludere un piccolo versamento pleurico omolaterale",
+    "entita": "versamento pleurico",
+    "sede": null,
+    "polarita": "PRESENTE",
+    "certezza": "POSSIBILE",
+    "confronto": null,
+    "data_confronto": null,
+    "follow_up": null
+   },
+   {
+    "frase": 6,
+    "citazione": "Cisti corticale del rene sinistro, invariata",
+    "entita": "Cisti corticale",
+    "sede": "rene sinistro",
+    "polarita": "PRESENTE",
+    "certezza": "CERTO",
+    "confronto": "INVARIATO",
+    "data_confronto": null,
+    "follow_up": null
+   },
+   {
+    "frase": 7,
+    "citazione": "Parete della colecisti ispessita, di 6 mm",
+    "entita": "Parete della colecisti ispessita, di 6 mm",
+    "sede": null,
+    "polarita": "PRESENTE",
+    "certezza": "CERTO",
+    "confronto": null,
+    "data_confronto": null,
+    "follow_up": null
+   },
+   {
+    "frase": 8,
+    "citazione": "Nodulo di 11 mm al lobo medio, a margini spiculati",
+    "entita": "Nodulo di 11 mm",
+    "sede": "lobo medio",
+    "polarita": "PRESENTE",
+    "certezza": "CERTO",
+    "confronto": null,
+    "data_confronto": null,
+    "follow_up": null
+   },
+   {
+    "frase": 9,
+    "citazione": "Risolta la dilatazione delle vie biliari",
+    "entita": "dilatazione delle vie biliari",
+    "sede": null,
+    "polarita": "ASSENTE",
+    "certezza": "CERTO",
+    "confronto": "RISOLTO",
+    "data_confronto": null,
+    "follow_up": null
+   },
+   {
+    "frase": 10,
+    "citazione": "Raccolta in loggia colecistica da rivalutare con ecografia a 15 giorni",
+    "entita": "Raccolta",
+    "sede": "loggia colecistica",
+    "polarita": "PRESENTE",
+    "certezza": "CERTO",
+    "confronto": null,
+    "data_confronto": null,
+    "follow_up": "ecografia a 15 giorni"
+   }
+  ],
+  "frasi_non_cliniche": [
+   {
+    "frase": 1,
+    "motivo": "TECNICA_ESAME"
+   }
+  ]
+ }
+}

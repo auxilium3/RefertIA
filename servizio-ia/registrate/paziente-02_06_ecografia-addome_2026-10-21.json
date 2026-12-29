@@ -1,0 +1,91 @@
+{
+ "referto": "paziente-02/06_ecografia-addome_2026-10-21.txt",
+ "richiesta_sha256": "c630a4e78fefcb228b0a3aae82f3faa2d41bef07fe76da19672c29bcfff92113",
+ "risposta": {
+  "reperti": [
+   {
+    "frase": 2,
+    "citazione": "Esiti di colecistectomia",
+    "entita": "Esiti di colecistectomia",
+    "sede": null,
+    "polarita": "PRESENTE",
+    "certezza": "CERTO",
+    "confronto": null,
+    "data_confronto": null,
+    "follow_up": null
+   },
+   {
+    "frase": 3,
+    "citazione": "Coledoco di 6 mm, ridotto rispetto alla TC del 09/10/2026",
+    "entita": "Coledoco di 6 mm",
+    "sede": null,
+    "polarita": "PRESENTE",
+    "certezza": "CERTO",
+    "confronto": "RIDOTTO",
+    "data_confronto": "2026-10-09",
+    "follow_up": null
+   },
+   {
+    "frase": 4,
+    "citazione": "Non calcoli residui nelle vie biliari",
+    "entita": "calcoli residui",
+    "sede": "vie biliari",
+    "polarita": "ASSENTE",
+    "certezza": "CERTO",
+    "confronto": null,
+    "data_confronto": null,
+    "follow_up": null
+   },
+   {
+    "frase": 5,
+    "citazione": "Piccola raccolta di 20 mm in loggia colecistica, di dubbio significato",
+    "entita": "raccolta di 20 mm",
+    "sede": "loggia colecistica",
+    "polarita": "PRESENTE",
+    "certezza": "POSSIBILE",
+    "confronto": null,
+    "data_confronto": null,
+    "follow_up": null
+   },
+   {
+    "frase": 6,
+    "citazione": "Fegato invariato rispetto al controllo precedente",
+    "entita": "Fegato",
+    "sede": null,
+    "polarita": "PRESENTE",
+    "certezza": "CERTO",
+    "confronto": "INVARIATO",
+    "data_confronto": null,
+    "follow_up": null
+   },
+   {
+    "frase": 7,
+    "citazione": "Risolta la dilatazione delle vie biliari",
+    "entita": "dilatazione delle vie biliari",
+    "sede": null,
+    "polarita": "ASSENTE",
+    "certezza": "CERTO",
+    "confronto": "RISOLTO",
+    "data_confronto": null,
+    "follow_up": null
+   },
+   {
+    "frase": 8,
+    "citazione": "Raccolta in loggia colecistica da rivalutare con ecografia a 15 giorni",
+    "entita": "Raccolta",
+    "sede": "loggia colecistica",
+    "polarita": "PRESENTE",
+    "certezza": "CERTO",
+    "confronto": null,
+    "data_confronto": null,
+    "follow_up": "ecografia a 15 giorni"
+   }
+  ],
+  "frasi_non_cliniche": [
+   {
+    "frase": 1,
+    "motivo": "TECNICA_ESAME"
+   }
+  ]
+ }
+}

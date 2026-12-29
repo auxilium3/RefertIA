@@ -1,0 +1,106 @@
+{
+ "referto": "paziente-01/01_tc-torace_2026-03-12.txt",
+ "richiesta_sha256": "3cd95399e22b44db5210f672aec442710b5d19bb8e5109d64ce1cb607a65ccd8",
+ "risposta": {
+  "reperti": [
+   {
+    "frase": 3,
+    "citazione": "Nodulo polmonare di 6 mm al lobo superiore destro, a margini regolari",
+    "entita": "Nodulo polmonare di 6 mm",
+    "sede": "lobo superiore destro",
+    "polarita": "PRESENTE",
+    "certezza": "CERTO",
+    "confronto": null,
+    "data_confronto": null,
+    "follow_up": null
+   },
+   {
+    "frase": 4,
+    "citazione": "Non si apprezzano addensamenti parenchimali né versamento pleurico",
+    "entita": "addensamenti parenchimali",
+    "sede": null,
+    "polarita": "ASSENTE",
+    "certezza": "CERTO",
+    "confronto": null,
+    "data_confronto": null,
+    "follow_up": null
+   },
+   {
+    "frase": 4,
+    "citazione": "Non si apprezzano addensamenti parenchimali né versamento pleurico",
+    "entita": "versamento pleurico",
+    "sede": null,
+    "polarita": "ASSENTE",
+    "certezza": "CERTO",
+    "confronto": null,
+    "data_confronto": null,
+    "follow_up": null
+   },
+   {
+    "frase": 5,
+    "citazione": "Trachea e bronchi principali pervi",
+    "entita": "Trachea e bronchi principali pervi",
+    "sede": null,
+    "polarita": "PRESENTE",
+    "certezza": "CERTO",
+    "confronto": null,
+    "data_confronto": null,
+    "follow_up": null
+   },
+   {
+    "frase": 6,
+    "citazione": "Non linfonodi mediastinici ingranditi",
+    "entita": "linfonodi mediastinici ingranditi",
+    "sede": null,
+    "polarita": "ASSENTE",
+    "certezza": "CERTO",
+    "confronto": null,
+    "data_confronto": null,
+    "follow_up": null
+   },
+   {
+    "frase": 7,
+    "citazione": "Cuore di dimensioni nei limiti",
+    "entita": "Cuore di dimensioni nei limiti",
+    "sede": null,
+    "polarita": "PRESENTE",
+    "certezza": "CERTO",
+    "confronto": null,
+    "data_confronto": null,
+    "follow_up": null
+   },
+   {
+    "frase": 8,
+    "citazione": "Nodulo polmonare di 6 mm al lobo superiore destro, di natura indeterminata",
+    "entita": "Nodulo polmonare di 6 mm",
+    "sede": "lobo superiore destro",
+    "polarita": "PRESENTE",
+    "certezza": "CERTO",
+    "confronto": null,
+    "data_confronto": null,
+    "follow_up": null
+   },
+   {
+    "frase": 9,
+    "citazione": "Si consiglia controllo TC del nodulo polmonare a 6 mesi",
+    "entita": "nodulo polmonare",
+    "sede": null,
+    "polarita": "PRESENTE",
+    "certezza": "CERTO",
+    "confronto": null,
+    "data_confronto": null,
+    "follow_up": "controllo TC a 6 mesi"
+   }
+  ],
+  "frasi_non_cliniche": [
+   {
+    "frase": 1,
+    "motivo": "TECNICA_ESAME"
+   },
+   {
+    "frase": 2,
+    "motivo": "TECNICA_ESAME"
+   }
+  ]
+ }
+}

@@ -1,0 +1,102 @@
+{
+ "referto": "paziente-03/06_ecografia-addome_2026-09-18.txt",
+ "richiesta_sha256": "da54c5a5608675c24d457f3766ebee1cc5dc612ce1c6a80ff754801f384d067b",
+ "risposta": {
+  "reperti": [
+   {
+    "frase": 2,
+    "citazione": "Formazione ipoecogena di 9 mm al VI segmento del fegato, di nuova comparsa",
+    "entita": "Formazione ipoecogena di 9 mm",
+    "sede": "VI segmento del fegato",
+    "polarita": "PRESENTE",
+    "certezza": "CERTO",
+    "confronto": "NUOVO",
+    "data_confronto": null,
+    "follow_up": null
+   },
+   {
+    "frase": 3,
+    "citazione": "Possibile lesione secondaria",
+    "entita": "lesione secondaria",
+    "sede": null,
+    "polarita": "PRESENTE",
+    "certezza": "POSSIBILE",
+    "confronto": null,
+    "data_confronto": null,
+    "follow_up": null
+   },
+   {
+    "frase": 4,
+    "citazione": "Ascite non rilevabile",
+    "entita": "Ascite",
+    "sede": null,
+    "polarita": "ASSENTE",
+    "certezza": "CERTO",
+    "confronto": null,
+    "data_confronto": null,
+    "follow_up": null
+   },
+   {
+    "frase": 5,
+    "citazione": "Calcolo al rene dx., stabile",
+    "entita": "Calcolo",
+    "sede": "rene dx.",
+    "polarita": "PRESENTE",
+    "certezza": "CERTO",
+    "confronto": "INVARIATO",
+    "data_confronto": null,
+    "follow_up": null
+   },
+   {
+    "frase": 6,
+    "citazione": "Colecisti distesa, senza calcoli",
+    "entita": "Colecisti distesa",
+    "sede": null,
+    "polarita": "PRESENTE",
+    "certezza": "CERTO",
+    "confronto": null,
+    "data_confronto": null,
+    "follow_up": null
+   },
+   {
+    "frase": 6,
+    "citazione": "Colecisti distesa, senza calcoli",
+    "entita": "calcoli",
+    "sede": "Colecisti",
+    "polarita": "ASSENTE",
+    "certezza": "CERTO",
+    "confronto": null,
+    "data_confronto": null,
+    "follow_up": null
+   },
+   {
+    "frase": 7,
+    "citazione": "Nuova lesione epatica di 9 mm",
+    "entita": "lesione epatica di 9 mm",
+    "sede": null,
+    "polarita": "PRESENTE",
+    "certezza": "CERTO",
+    "confronto": "NUOVO",
+    "data_confronto": null,
+    "follow_up": null
+   },
+   {
+    "frase": 8,
+    "citazione": "Si suggerisce RM del fegato con mezzo di contrasto",
+    "entita": "RM del fegato con mezzo di contrasto",
+    "sede": null,
+    "polarita": "PRESENTE",
+    "certezza": "CERTO",
+    "confronto": null,
+    "data_confronto": null,
+    "follow_up": "RM del fegato con mezzo di contrasto"
+   }
+  ],
+  "frasi_non_cliniche": [
+   {
+    "frase": 1,
+    "motivo": "TECNICA_ESAME"
+   }
+  ]
+ }
+}

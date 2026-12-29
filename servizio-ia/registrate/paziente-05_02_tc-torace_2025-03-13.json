@@ -1,0 +1,135 @@
+{
+ "referto": "paziente-05/02_tc-torace_2025-03-13.pdf",
+ "richiesta_sha256": "a89d5e7b9b71bd2ae72bf051bf599ef143f9133faf32e85b40b77e0839a0f677",
+ "risposta": {
+  "reperti": [
+   {
+    "frase": 2,
+    "citazione": "Formazione nodulare di 11 mm in campo medio destro",
+    "entita": "Formazione nodulare di 11 mm",
+    "sede": "campo medio destro",
+    "polarita": "PRESENTE",
+    "certezza": "CERTO",
+    "confronto": null,
+    "data_confronto": null,
+    "follow_up": null
+   },
+   {
+    "frase": 3,
+    "citazione": "Cisti corticale del rene sinistro, invariata",
+    "entita": "Cisti corticale",
+    "sede": "rene sinistro",
+    "polarita": "PRESENTE",
+    "certezza": "CERTO",
+    "confronto": "INVARIATO",
+    "data_confronto": null,
+    "follow_up": null
+   },
+   {
+    "frase": 4,
+    "citazione": "Assenza di dilatazione delle vie biliari",
+    "entita": "dilatazione delle vie biliari",
+    "sede": null,
+    "polarita": "ASSENTE",
+    "certezza": "CERTO",
+    "confronto": null,
+    "data_confronto": null,
+    "follow_up": null
+   },
+   {
+    "frase": 5,
+    "citazione": "Non si apprezzano addensamenti parenchimali né versamento pleurico",
+    "entita": "addensamenti parenchimali",
+    "sede": null,
+    "polarita": "ASSENTE",
+    "certezza": "CERTO",
+    "confronto": null,
+    "data_confronto": null,
+    "follow_up": null
+   },
+   {
+    "frase": 5,
+    "citazione": "Non si apprezzano addensamenti parenchimali né versamento pleurico",
+    "entita": "versamento pleurico",
+    "sede": null,
+    "polarita": "ASSENTE",
+    "certezza": "CERTO",
+    "confronto": null,
+    "data_confronto": null,
+    "follow_up": null
+   },
+   {
+    "frase": 6,
+    "citazione": "Ombra cardiaca ai limiti superiori della norma",
+    "entita": "Ombra cardiaca ai limiti superiori della norma",
+    "sede": null,
+    "polarita": "PRESENTE",
+    "certezza": "CERTO",
+    "confronto": null,
+    "data_confronto": null,
+    "follow_up": null
+   },
+   {
+    "frase": 7,
+    "citazione": "Colecisti distesa, con multipli calcoli, il maggiore di 14 mm",
+    "entita": "Colecisti distesa",
+    "sede": null,
+    "polarita": "PRESENTE",
+    "certezza": "CERTO",
+    "confronto": null,
+    "data_confronto": null,
+    "follow_up": null
+   },
+   {
+    "frase": 7,
+    "citazione": "Colecisti distesa, con multipli calcoli, il maggiore di 14 mm",
+    "entita": "multipli calcoli, il maggiore di 14 mm",
+    "sede": "Colecisti",
+    "polarita": "PRESENTE",
+    "certezza": "CERTO",
+    "confronto": null,
+    "data_confronto": null,
+    "follow_up": null
+   },
+   {
+    "frase": 8,
+    "citazione": "Ispessimento parietale del colon ascendente, esteso per 45 mm",
+    "entita": "Ispessimento parietale del colon ascendente, esteso per 45 mm",
+    "sede": null,
+    "polarita": "PRESENTE",
+    "certezza": "CERTO",
+    "confronto": null,
+    "data_confronto": null,
+    "follow_up": null
+   },
+   {
+    "frase": 9,
+    "citazione": "Cisti corticale al rene sinistro",
+    "entita": "Cisti corticale",
+    "sede": "rene sinistro",
+    "polarita": "PRESENTE",
+    "certezza": "CERTO",
+    "confronto": null,
+    "data_confronto": null,
+    "follow_up": null
+   },
+   {
+    "frase": 10,
+    "citazione": "Per il nodulo surrenalico sinistro si consiglia controllo a 12 mesi",
+    "entita": "nodulo surrenalico sinistro",
+    "sede": null,
+    "polarita": "PRESENTE",
+    "certezza": "CERTO",
+    "confronto": null,
+    "data_confronto": null,
+    "follow_up": "controllo a 12 mesi"
+   }
+  ],
+  "frasi_non_cliniche": [
+   {
+    "frase": 1,
+    "motivo": "TECNICA_ESAME"
+   }
+  ]
+ }
+}

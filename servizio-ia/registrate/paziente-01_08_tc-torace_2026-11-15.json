@@ -1,0 +1,106 @@
+{
+ "referto": "paziente-01/08_tc-torace_2026-11-15.pdf",
+ "richiesta_sha256": "f8b6eb4c7a399f9ad522bd7769b0178ba479a77c3557422e185339f7b6a06fa6",
+ "risposta": {
+  "reperti": [
+   {
+    "frase": 3,
+    "citazione": "Nodulo di 6 mm al lobo superiore destro, invariato rispetto alla TC del 12/03/2026; si consiglia controllo a 12 mesi",
+    "entita": "Nodulo di 6 mm",
+    "sede": "lobo superiore destro",
+    "polarita": "PRESENTE",
+    "certezza": "CERTO",
+    "confronto": "INVARIATO",
+    "data_confronto": "2026-03-12",
+    "follow_up": "controllo a 12 mesi"
+   },
+   {
+    "frase": 4,
+    "citazione": "Area di consolidazione al lobo inferiore sinistro, compatibile con focolaio flogistico",
+    "entita": "Area di consolidazione",
+    "sede": "lobo inferiore sinistro",
+    "polarita": "PRESENTE",
+    "certezza": "CERTO",
+    "confronto": null,
+    "data_confronto": null,
+    "follow_up": null
+   },
+   {
+    "frase": 4,
+    "citazione": "Area di consolidazione al lobo inferiore sinistro, compatibile con focolaio flogistico",
+    "entita": "focolaio flogistico",
+    "sede": "lobo inferiore sinistro",
+    "polarita": "PRESENTE",
+    "certezza": "PROBABILE",
+    "confronto": null,
+    "data_confronto": null,
+    "follow_up": null
+   },
+   {
+    "frase": 5,
+    "citazione": "Versamento pleurico sinistro di 12 mm di spessore",
+    "entita": "Versamento pleurico sinistro di 12 mm",
+    "sede": null,
+    "polarita": "PRESENTE",
+    "certezza": "CERTO",
+    "confronto": null,
+    "data_confronto": null,
+    "follow_up": null
+   },
+   {
+    "frase": 6,
+    "citazione": "Non si rilevano linfonodi ingranditi in sede mediastinica",
+    "entita": "linfonodi ingranditi",
+    "sede": "sede mediastinica",
+    "polarita": "ASSENTE",
+    "certezza": "CERTO",
+    "confronto": null,
+    "data_confronto": null,
+    "follow_up": null
+   },
+   {
+    "frase": 7,
+    "citazione": "Quadro compatibile con polmonite del lobo inferiore sinistro",
+    "entita": "polmonite",
+    "sede": "lobo inferiore sinistro",
+    "polarita": "PRESENTE",
+    "certezza": "PROBABILE",
+    "confronto": null,
+    "data_confronto": null,
+    "follow_up": null
+   },
+   {
+    "frase": 8,
+    "citazione": "Nodulo polmonare destro stabile",
+    "entita": "Nodulo polmonare destro",
+    "sede": null,
+    "polarita": "PRESENTE",
+    "certezza": "CERTO",
+    "confronto": "INVARIATO",
+    "data_confronto": null,
+    "follow_up": null
+   },
+   {
+    "frase": 10,
+    "citazione": "Si raccomanda controllo radiografico della polmonite a 30 giorni",
+    "entita": "polmonite",
+    "sede": null,
+    "polarita": "PRESENTE",
+    "certezza": "CERTO",
+    "confronto": null,
+    "data_confronto": null,
+    "follow_up": "controllo radiografico a 30 giorni"
+   }
+  ],
+  "frasi_non_cliniche": [
+   {
+    "frase": 1,
+    "motivo": "DATO_AMMINISTRATIVO"
+   },
+   {
+    "frase": 2,
+    "motivo": "TECNICA_ESAME"
+   }
+  ]
+ }
+}

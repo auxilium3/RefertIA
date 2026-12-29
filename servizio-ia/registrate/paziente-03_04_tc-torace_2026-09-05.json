@@ -1,0 +1,80 @@
+{
+ "referto": "paziente-03/04_tc-torace_2026-09-05.pdf",
+ "richiesta_sha256": "70f43f57e9460ed8f021efa064073c5b36d9ee5c96cf78917fd6c0c2f9114962",
+ "risposta": {
+  "reperti": [
+   {
+    "frase": 2,
+    "citazione": "Nodulo di 11 mm al lobo medio, a margini spiculati",
+    "entita": "Nodulo di 11 mm",
+    "sede": "lobo medio",
+    "polarita": "PRESENTE",
+    "certezza": "CERTO",
+    "confronto": null,
+    "data_confronto": null,
+    "follow_up": null
+   },
+   {
+    "frase": 3,
+    "citazione": "Non si può escludere la natura secondaria del nodulo",
+    "entita": "natura secondaria del nodulo",
+    "sede": null,
+    "polarita": "PRESENTE",
+    "certezza": "POSSIBILE",
+    "confronto": null,
+    "data_confronto": null,
+    "follow_up": null
+   },
+   {
+    "frase": 4,
+    "citazione": "Assenza di linfoadenopatie ilari e mediastiniche",
+    "entita": "linfoadenopatie ilari e mediastiniche",
+    "sede": null,
+    "polarita": "PRESENTE",
+    "certezza": "CERTO",
+    "confronto": null,
+    "data_confronto": null,
+    "follow_up": null
+   },
+   {
+    "frase": 5,
+    "citazione": "Enfisema centrolobulare di grado lieve",
+    "entita": "Enfisema centrolobulare di grado lieve",
+    "sede": null,
+    "polarita": "PRESENTE",
+    "certezza": "CERTO",
+    "confronto": null,
+    "data_confronto": null,
+    "follow_up": null
+   },
+   {
+    "frase": 6,
+    "citazione": "Non trombi nelle arterie polmonari principali",
+    "entita": "trombi",
+    "sede": "arterie polmonari principali",
+    "polarita": "ASSENTE",
+    "certezza": "CERTO",
+    "confronto": null,
+    "data_confronto": null,
+    "follow_up": null
+   },
+   {
+    "frase": 7,
+    "citazione": "Nodulo del lobo medio di 11 mm, invariato rispetto alla radiografia del 02/09/2026",
+    "entita": "Nodulo del lobo medio di 11 mm",
+    "sede": null,
+    "polarita": "PRESENTE",
+    "certezza": "CERTO",
+    "confronto": "INVARIATO",
+    "data_confronto": "2026-09-02",
+    "follow_up": null
+   }
+  ],
+  "frasi_non_cliniche": [
+   {
+    "frase": 1,
+    "motivo": "TECNICA_ESAME"
+   }
+  ]
+ }
+}

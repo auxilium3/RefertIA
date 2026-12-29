@@ -1,0 +1,146 @@
+{
+ "referto": "paziente-05/18_ecografia-addome_2026-05-01.pdf",
+ "richiesta_sha256": "eb4909bbfc4ebc4acc653e6c86337189bc0956fa9f28112570bd90ca450c02b5",
+ "risposta": {
+  "reperti": [
+   {
+    "frase": 2,
+    "citazione": "Parete della colecisti ispessita, di 6 mm",
+    "entita": "Parete della colecisti ispessita, di 6 mm",
+    "sede": null,
+    "polarita": "PRESENTE",
+    "certezza": "CERTO",
+    "confronto": null,
+    "data_confronto": null,
+    "follow_up": null
+   },
+   {
+    "frase": 3,
+    "citazione": "Pancreas di morfologia conservata, senza segni di pancreatite",
+    "entita": "Pancreas di morfologia conservata",
+    "sede": null,
+    "polarita": "PRESENTE",
+    "certezza": "CERTO",
+    "confronto": null,
+    "data_confronto": null,
+    "follow_up": null
+   },
+   {
+    "frase": 3,
+    "citazione": "Pancreas di morfologia conservata, senza segni di pancreatite",
+    "entita": "pancreatite",
+    "sede": null,
+    "polarita": "ASSENTE",
+    "certezza": "CERTO",
+    "confronto": null,
+    "data_confronto": null,
+    "follow_up": null
+   },
+   {
+    "frase": 4,
+    "citazione": "Seni costofrenici liberi",
+    "entita": "Seni costofrenici liberi",
+    "sede": null,
+    "polarita": "PRESENTE",
+    "certezza": "CERTO",
+    "confronto": null,
+    "data_confronto": null,
+    "follow_up": null
+   },
+   {
+    "frase": 5,
+    "citazione": "Coledoco dilatato, con calibro di 9 mm (v.n. fino a 7 mm)",
+    "entita": "Coledoco dilatato, con calibro di 9 mm (v.n. fino a 7 mm)",
+    "sede": null,
+    "polarita": "PRESENTE",
+    "certezza": "CERTO",
+    "confronto": null,
+    "data_confronto": null,
+    "follow_up": null
+   },
+   {
+    "frase": 6,
+    "citazione": "Non si visualizzano calcoli nei tratti esplorabili",
+    "entita": "calcoli",
+    "sede": null,
+    "polarita": "ASSENTE",
+    "certezza": "CERTO",
+    "confronto": null,
+    "data_confronto": null,
+    "follow_up": null
+   },
+   {
+    "frase": 7,
+    "citazione": "Ascite non rilevabile",
+    "entita": "Ascite",
+    "sede": null,
+    "polarita": "ASSENTE",
+    "certezza": "CERTO",
+    "confronto": null,
+    "data_confronto": null,
+    "follow_up": null
+   },
+   {
+    "frase": 8,
+    "citazione": "Reni in sede, senza segni di idronefrosi",
+    "entita": "Reni in sede",
+    "sede": null,
+    "polarita": "PRESENTE",
+    "certezza": "CERTO",
+    "confronto": null,
+    "data_confronto": null,
+    "follow_up": null
+   },
+   {
+    "frase": 8,
+    "citazione": "Reni in sede, senza segni di idronefrosi",
+    "entita": "idronefrosi",
+    "sede": null,
+    "polarita": "ASSENTE",
+    "certezza": "CERTO",
+    "confronto": null,
+    "data_confronto": null,
+    "follow_up": null
+   },
+   {
+    "frase": 9,
+    "citazione": "Colelitiasi con segni ecografici riferibili a colecistite acuta",
+    "entita": "Colelitiasi",
+    "sede": null,
+    "polarita": "PRESENTE",
+    "certezza": "CERTO",
+    "confronto": null,
+    "data_confronto": null,
+    "follow_up": null
+   },
+   {
+    "frase": 9,
+    "citazione": "Colelitiasi con segni ecografici riferibili a colecistite acuta",
+    "entita": "colecistite acuta",
+    "sede": null,
+    "polarita": "PRESENTE",
+    "certezza": "PROBABILE",
+    "confronto": null,
+    "data_confronto": null,
+    "follow_up": null
+   },
+   {
+    "frase": 10,
+    "citazione": "Per il nodulo surrenalico sinistro si consiglia controllo a 12 mesi",
+    "entita": "nodulo surrenalico sinistro",
+    "sede": null,
+    "polarita": "PRESENTE",
+    "certezza": "CERTO",
+    "confronto": null,
+    "data_confronto": null,
+    "follow_up": "controllo a 12 mesi"
+   }
+  ],
+  "frasi_non_cliniche": [
+   {
+    "frase": 1,
+    "motivo": "TECNICA_ESAME"
+   }
+  ]
+ }
+}

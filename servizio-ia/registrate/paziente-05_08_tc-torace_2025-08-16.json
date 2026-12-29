@@ -1,0 +1,146 @@
+{
+ "referto": "paziente-05/08_tc-torace_2025-08-16.txt",
+ "richiesta_sha256": "aa08a2983badefadf39ebbe1506a66d1281ecf4d48af9e12bb6bba74852e529e",
+ "risposta": {
+  "reperti": [
+   {
+    "frase": 2,
+    "citazione": "Linfonodi pericolici aumentati di numero, il maggiore di 12 mm",
+    "entita": "Linfonodi pericolici aumentati di numero, il maggiore di 12 mm",
+    "sede": null,
+    "polarita": "PRESENTE",
+    "certezza": "CERTO",
+    "confronto": null,
+    "data_confronto": null,
+    "follow_up": null
+   },
+   {
+    "frase": 3,
+    "citazione": "Area di consolidazione al lobo inferiore sinistro, compatibile con focolaio flogistico",
+    "entita": "Area di consolidazione",
+    "sede": "lobo inferiore sinistro",
+    "polarita": "PRESENTE",
+    "certezza": "CERTO",
+    "confronto": null,
+    "data_confronto": null,
+    "follow_up": null
+   },
+   {
+    "frase": 3,
+    "citazione": "Area di consolidazione al lobo inferiore sinistro, compatibile con focolaio flogistico",
+    "entita": "focolaio flogistico",
+    "sede": "lobo inferiore sinistro",
+    "polarita": "PRESENTE",
+    "certezza": "PROBABILE",
+    "confronto": null,
+    "data_confronto": null,
+    "follow_up": null
+   },
+   {
+    "frase": 4,
+    "citazione": "Ombra cardiaca ai limiti superiori della norma",
+    "entita": "Ombra cardiaca ai limiti superiori della norma",
+    "sede": null,
+    "polarita": "PRESENTE",
+    "certezza": "CERTO",
+    "confronto": null,
+    "data_confronto": null,
+    "follow_up": null
+   },
+   {
+    "frase": 5,
+    "citazione": "Ili polmonari nei limiti",
+    "entita": "Ili polmonari nei limiti",
+    "sede": null,
+    "polarita": "PRESENTE",
+    "certezza": "CERTO",
+    "confronto": null,
+    "data_confronto": null,
+    "follow_up": null
+   },
+   {
+    "frase": 6,
+    "citazione": "Colecisti a pareti ispessite, con minima falda liquida pericolecistica",
+    "entita": "Colecisti a pareti ispessite",
+    "sede": null,
+    "polarita": "PRESENTE",
+    "certezza": "CERTO",
+    "confronto": null,
+    "data_confronto": null,
+    "follow_up": null
+   },
+   {
+    "frase": 6,
+    "citazione": "Colecisti a pareti ispessite, con minima falda liquida pericolecistica",
+    "entita": "falda liquida pericolecistica",
+    "sede": null,
+    "polarita": "PRESENTE",
+    "certezza": "CERTO",
+    "confronto": null,
+    "data_confronto": null,
+    "follow_up": null
+   },
+   {
+    "frase": 7,
+    "citazione": "Non si apprezzano addensamenti parenchimali né versamento pleurico",
+    "entita": "addensamenti parenchimali",
+    "sede": null,
+    "polarita": "ASSENTE",
+    "certezza": "CERTO",
+    "confronto": null,
+    "data_confronto": null,
+    "follow_up": null
+   },
+   {
+    "frase": 7,
+    "citazione": "Non si apprezzano addensamenti parenchimali né versamento pleurico",
+    "entita": "versamento pleurico",
+    "sede": null,
+    "polarita": "ASSENTE",
+    "certezza": "CERTO",
+    "confronto": null,
+    "data_confronto": null,
+    "follow_up": null
+   },
+   {
+    "frase": 8,
+    "citazione": "Fegato privo di lesioni secondarie",
+    "entita": "lesioni secondarie",
+    "sede": "Fegato",
+    "polarita": "ASSENTE",
+    "certezza": "CERTO",
+    "confronto": null,
+    "data_confronto": null,
+    "follow_up": null
+   },
+   {
+    "frase": 9,
+    "citazione": "Nodulo polmonare destro da caratterizzare con TC del torace",
+    "entita": "Nodulo polmonare destro",
+    "sede": null,
+    "polarita": "PRESENTE",
+    "certezza": "CERTO",
+    "confronto": null,
+    "data_confronto": null,
+    "follow_up": "TC del torace"
+   },
+   {
+    "frase": 10,
+    "citazione": "Risolta la dilatazione delle vie biliari",
+    "entita": "dilatazione delle vie biliari",
+    "sede": null,
+    "polarita": "ASSENTE",
+    "certezza": "CERTO",
+    "confronto": "RISOLTO",
+    "data_confronto": null,
+    "follow_up": null
+   }
+  ],
+  "frasi_non_cliniche": [
+   {
+    "frase": 1,
+    "motivo": "TECNICA_ESAME"
+   }
+  ]
+ }
+}

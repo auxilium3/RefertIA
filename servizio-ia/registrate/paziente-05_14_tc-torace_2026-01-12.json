@@ -1,0 +1,135 @@
+{
+ "referto": "paziente-05/14_tc-torace_2026-01-12.pdf",
+ "richiesta_sha256": "ed7f0b8ce08a1affa89d5948d93bbfea1386ee2a9c412e52d095e56b9634ae85",
+ "risposta": {
+  "reperti": [
+   {
+    "frase": 2,
+    "citazione": "Piccola raccolta di 20 mm in loggia colecistica, di dubbio significato",
+    "entita": "raccolta di 20 mm",
+    "sede": "loggia colecistica",
+    "polarita": "PRESENTE",
+    "certezza": "POSSIBILE",
+    "confronto": null,
+    "data_confronto": null,
+    "follow_up": null
+   },
+   {
+    "frase": 3,
+    "citazione": "Non evidente versamento pleurico",
+    "entita": "versamento pleurico",
+    "sede": null,
+    "polarita": "ASSENTE",
+    "certezza": "CERTO",
+    "confronto": null,
+    "data_confronto": null,
+    "follow_up": null
+   },
+   {
+    "frase": 4,
+    "citazione": "Non trombi nelle arterie polmonari principali",
+    "entita": "trombi",
+    "sede": "arterie polmonari principali",
+    "polarita": "ASSENTE",
+    "certezza": "CERTO",
+    "confronto": null,
+    "data_confronto": null,
+    "follow_up": null
+   },
+   {
+    "frase": 5,
+    "citazione": "Assenza di dilatazione delle vie biliari",
+    "entita": "dilatazione delle vie biliari",
+    "sede": null,
+    "polarita": "ASSENTE",
+    "certezza": "CERTO",
+    "confronto": null,
+    "data_confronto": null,
+    "follow_up": null
+   },
+   {
+    "frase": 6,
+    "citazione": "Pancreas di morfologia conservata, senza segni di pancreatite",
+    "entita": "Pancreas di morfologia conservata",
+    "sede": null,
+    "polarita": "PRESENTE",
+    "certezza": "CERTO",
+    "confronto": null,
+    "data_confronto": null,
+    "follow_up": null
+   },
+   {
+    "frase": 6,
+    "citazione": "Pancreas di morfologia conservata, senza segni di pancreatite",
+    "entita": "pancreatite",
+    "sede": null,
+    "polarita": "ASSENTE",
+    "certezza": "CERTO",
+    "confronto": null,
+    "data_confronto": null,
+    "follow_up": null
+   },
+   {
+    "frase": 7,
+    "citazione": "Sfumato addensamento in sede basale sx., di dubbia interpretazione",
+    "entita": "addensamento",
+    "sede": "sede basale sx.",
+    "polarita": "PRESENTE",
+    "certezza": "POSSIBILE",
+    "confronto": null,
+    "data_confronto": null,
+    "follow_up": null
+   },
+   {
+    "frase": 8,
+    "citazione": "Fegato a ecostruttura disomogenea, come da steatosi",
+    "entita": "Fegato a ecostruttura disomogenea",
+    "sede": null,
+    "polarita": "PRESENTE",
+    "certezza": "CERTO",
+    "confronto": null,
+    "data_confronto": null,
+    "follow_up": null
+   },
+   {
+    "frase": 8,
+    "citazione": "Fegato a ecostruttura disomogenea, come da steatosi",
+    "entita": "steatosi",
+    "sede": "Fegato",
+    "polarita": "PRESENTE",
+    "certezza": "PROBABILE",
+    "confronto": null,
+    "data_confronto": null,
+    "follow_up": null
+   },
+   {
+    "frase": 9,
+    "citazione": "Addensamento basale sinistro meritevole di approfondimento con TC",
+    "entita": "Addensamento basale sinistro",
+    "sede": null,
+    "polarita": "PRESENTE",
+    "certezza": "CERTO",
+    "confronto": null,
+    "data_confronto": null,
+    "follow_up": "approfondimento con TC"
+   },
+   {
+    "frase": 10,
+    "citazione": "Risolta la dilatazione delle vie biliari",
+    "entita": "dilatazione delle vie biliari",
+    "sede": null,
+    "polarita": "ASSENTE",
+    "certezza": "CERTO",
+    "confronto": "RISOLTO",
+    "data_confronto": null,
+    "follow_up": null
+   }
+  ],
+  "frasi_non_cliniche": [
+   {
+    "frase": 1,
+    "motivo": "TECNICA_ESAME"
+   }
+  ]
+ }
+}

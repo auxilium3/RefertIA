@@ -1,0 +1,69 @@
+{
+ "referto": "paziente-02/02_rx-torace_2026-10-05.txt",
+ "richiesta_sha256": "1b44ce026ddfc86690f7cbf659537fd085a2c108c0eed85a456187e6bcd1072f",
+ "risposta": {
+  "reperti": [
+   {
+    "frase": 2,
+    "citazione": "Assenza di addensamenti parenchimali in atto",
+    "entita": "addensamenti parenchimali",
+    "sede": null,
+    "polarita": "ASSENTE",
+    "certezza": "CERTO",
+    "confronto": null,
+    "data_confronto": null,
+    "follow_up": null
+   },
+   {
+    "frase": 3,
+    "citazione": "Seni costofrenici liberi",
+    "entita": "Seni costofrenici liberi",
+    "sede": null,
+    "polarita": "PRESENTE",
+    "certezza": "CERTO",
+    "confronto": null,
+    "data_confronto": null,
+    "follow_up": null
+   },
+   {
+    "frase": 4,
+    "citazione": "Non evidente versamento pleurico",
+    "entita": "versamento pleurico",
+    "sede": null,
+    "polarita": "ASSENTE",
+    "certezza": "CERTO",
+    "confronto": null,
+    "data_confronto": null,
+    "follow_up": null
+   },
+   {
+    "frase": 5,
+    "citazione": "Cuore e mediastino nei limiti",
+    "entita": "Cuore e mediastino nei limiti",
+    "sede": null,
+    "polarita": "PRESENTE",
+    "certezza": "CERTO",
+    "confronto": null,
+    "data_confronto": null,
+    "follow_up": null
+   },
+   {
+    "frase": 6,
+    "citazione": "Non alterazioni pleuro-parenchimali a focolaio",
+    "entita": "alterazioni pleuro-parenchimali a focolaio",
+    "sede": null,
+    "polarita": "ASSENTE",
+    "certezza": "CERTO",
+    "confronto": null,
+    "data_confronto": null,
+    "follow_up": null
+   }
+  ],
+  "frasi_non_cliniche": [
+   {
+    "frase": 1,
+    "motivo": "TECNICA_ESAME"
+   }
+  ]
+ }
+}

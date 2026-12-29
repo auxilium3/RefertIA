@@ -1,0 +1,124 @@
+{
+ "referto": "paziente-05/16_tc-addome_2026-03-14.txt",
+ "richiesta_sha256": "8d6d2c9ec7fc0f077e2f1e1308c3bc878f0c268feecd8d739f9b049a3d4e3bd1",
+ "risposta": {
+  "reperti": [
+   {
+    "frase": 2,
+    "citazione": "Calcolo di 4 mm al rene dx., non ostruente",
+    "entita": "Calcolo di 4 mm",
+    "sede": "rene dx.",
+    "polarita": "PRESENTE",
+    "certezza": "CERTO",
+    "confronto": null,
+    "data_confronto": null,
+    "follow_up": null
+   },
+   {
+    "frase": 3,
+    "citazione": "Pancreas e milza nella norma",
+    "entita": "Pancreas e milza nella norma",
+    "sede": null,
+    "polarita": "PRESENTE",
+    "certezza": "CERTO",
+    "confronto": null,
+    "data_confronto": null,
+    "follow_up": null
+   },
+   {
+    "frase": 4,
+    "citazione": "Non si visualizzano calcoli nei tratti esplorabili",
+    "entita": "calcoli",
+    "sede": null,
+    "polarita": "ASSENTE",
+    "certezza": "CERTO",
+    "confronto": null,
+    "data_confronto": null,
+    "follow_up": null
+   },
+   {
+    "frase": 5,
+    "citazione": "Reni in sede, di dimensioni regolari",
+    "entita": "Reni in sede",
+    "sede": null,
+    "polarita": "PRESENTE",
+    "certezza": "CERTO",
+    "confronto": null,
+    "data_confronto": null,
+    "follow_up": null
+   },
+   {
+    "frase": 6,
+    "citazione": "Assenza di addensamenti parenchimali in atto",
+    "entita": "addensamenti parenchimali",
+    "sede": null,
+    "polarita": "ASSENTE",
+    "certezza": "CERTO",
+    "confronto": null,
+    "data_confronto": null,
+    "follow_up": null
+   },
+   {
+    "frase": 7,
+    "citazione": "Sfumato addensamento in sede basale sx., di dubbia interpretazione",
+    "entita": "addensamento",
+    "sede": "sede basale sx.",
+    "polarita": "PRESENTE",
+    "certezza": "POSSIBILE",
+    "confronto": null,
+    "data_confronto": null,
+    "follow_up": null
+   },
+   {
+    "frase": 8,
+    "citazione": "Fegato a ecostruttura disomogenea, come da steatosi",
+    "entita": "Fegato a ecostruttura disomogenea",
+    "sede": null,
+    "polarita": "PRESENTE",
+    "certezza": "CERTO",
+    "confronto": null,
+    "data_confronto": null,
+    "follow_up": null
+   },
+   {
+    "frase": 8,
+    "citazione": "Fegato a ecostruttura disomogenea, come da steatosi",
+    "entita": "steatosi",
+    "sede": "Fegato",
+    "polarita": "PRESENTE",
+    "certezza": "PROBABILE",
+    "confronto": null,
+    "data_confronto": null,
+    "follow_up": null
+   },
+   {
+    "frase": 9,
+    "citazione": "Utile rivalutazione ecografica entro 7 giorni",
+    "entita": "rivalutazione ecografica",
+    "sede": null,
+    "polarita": "PRESENTE",
+    "certezza": "CERTO",
+    "confronto": null,
+    "data_confronto": null,
+    "follow_up": "rivalutazione ecografica entro 7 giorni"
+   },
+   {
+    "frase": 10,
+    "citazione": "Per il nodulo surrenalico sinistro si consiglia controllo a 12 mesi",
+    "entita": "nodulo surrenalico sinistro",
+    "sede": null,
+    "polarita": "PRESENTE",
+    "certezza": "CERTO",
+    "confronto": null,
+    "data_confronto": null,
+    "follow_up": "controllo a 12 mesi"
+   }
+  ],
+  "frasi_non_cliniche": [
+   {
+    "frase": 1,
+    "motivo": "TECNICA_ESAME"
+   }
+  ]
+ }
+}
