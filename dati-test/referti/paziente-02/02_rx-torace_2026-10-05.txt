@@ -1,0 +1,18 @@
+Nota: documento sintetico, dati inventati a scopo didattico
+Struttura: Radiologia Esempio
+Paziente: Anna Verdi
+Codice fiscale: VRDNNA71M62X000J
+Data di nascita: 22/08/1971
+Esame: RX torace
+Data esame: 05/10/2026
+Medico radiologo: Dott.ssa Laura Esempio
+Firmato il: 05/10/2026 09:50
+
+TECNICA
+Proiezioni postero-anteriore e latero-laterale.
+
+REPERTI
+Assenza di addensamenti parenchimali in atto. Seni costofrenici liberi. Non evidente versamento pleurico. Cuore e mediastino nei limiti.
+
+CONCLUSIONI
+Non alterazioni pleuro-parenchimali a focolaio.

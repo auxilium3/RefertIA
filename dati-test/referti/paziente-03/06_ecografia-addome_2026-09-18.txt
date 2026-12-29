@@ -1,0 +1,18 @@
+Nota: documento sintetico, dati inventati a scopo didattico
+Struttura: Radiologia Esempio
+Paziente: Luca Bianchi
+Codice fiscale: BNCLCU65S03X000O
+Data di nascita: 03/11/1965
+Esame: Ecografia addome
+Data esame: 18/09/2026
+Medico radiologo: Dott.ssa Laura Esempio
+Firmato il: 18/09/2026 09:15
+
+TECNICA
+Esame eseguito a digiuno con sonda convex.
+
+REPERTI
+Formazione ipoecogena di 9 mm al VI segmento del fegato, di nuova comparsa. Possibile lesione secondaria. Ascite non rilevabile. Calcolo al rene dx., stabile. Colecisti distesa, senza calcoli.
+
+CONCLUSIONI
+Nuova lesione epatica di 9 mm. Si suggerisce RM del fegato con mezzo di contrasto.

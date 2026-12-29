@@ -1,0 +1,18 @@
+Nota;documento sintetico: dati inventati a scopo didattico
+Laboratorio;Laboratorio Alfa
+Paziente;Mario Rossi
+Codice fiscale;RSSMRA58E14X000T
+Data di nascita;14/05/1958
+Data prelievo;10/11/2026
+Medico responsabile;Dott. Bruno Esempio
+Firmato il;10/11/2026 13:05
+
+Esame;Risultato;Unità;Intervallo di riferimento;Indicatore
+Potassio;4,6;mmol/L;3,5 - 5,0;
+Sodio;139;mmol/L;136 - 145;
+Creatinina;1,0;mg/dL;0,7 - 1,2;
+Glucosio;112;mg/dL;70 - 100;H
+Proteina C reattiva;3,1;mg/L;< 5,0;
+Emoglobina;13,8;g/dL;13,0 - 17,5;
+Leucociti;8,4;10^3/µL;4,0 - 10,0;
+Piastrine;245;10^3/µL;150 - 400;

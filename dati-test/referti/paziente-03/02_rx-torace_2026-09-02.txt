@@ -1,0 +1,18 @@
+Nota: documento sintetico, dati inventati a scopo didattico
+Struttura: Radiologia Esempio
+Paziente: Luca Bianchi
+Codice fiscale: BNCLCU65S03X000O
+Data di nascita: 03/11/1965
+Esame: RX torace
+Data esame: 02/09/2026
+Medico radiologo: Dott. Piero Esempio
+Firmato il: 02/09/2026 11:00
+
+TECNICA
+Proiezioni postero-anteriore e latero-laterale.
+
+REPERTI
+Formazione nodulare di 11 mm in campo medio destro. Non versamento pleurico. Ili polmonari nei limiti. Cuore di dimensioni nei limiti.
+
+CONCLUSIONI
+Nodulo polmonare destro da caratterizzare con TC del torace.

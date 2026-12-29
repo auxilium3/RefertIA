@@ -1,0 +1,105 @@
+# Paziente B per lo studio con utenti: sei referti, difficoltà simile al paziente A.
+id: paziente-03
+uso: studio-B
+anagrafica: { nome: Luca, cognome: Bianchi, sesso: M, data_nascita: 1965-11-03 }
+imaging:
+- file: 02_rx-torace_2026-09-02.txt
+  esame: RX torace
+  data_esame: 2026-09-02
+  autore: "Dott. Piero Esempio"
+  data_firma: "2026-09-02 11:00"
+  TECNICA:
+  - { t: "Proiezioni postero-anteriore e latero-laterale.", nc: TECNICA_ESAME }
+  REPERTI:
+  - { t: "Formazione nodulare di 11 mm in campo medio destro.", r: [{ e: "Formazione nodulare di 11 mm", s: "campo medio destro" }] }
+  - { t: "Non versamento pleurico.", r: [{ e: "versamento pleurico", p: ASSENTE }] }
+  - { t: "Ili polmonari nei limiti.", r: [{ e: "Ili polmonari nei limiti" }] }
+  - { t: "Cuore di dimensioni nei limiti.", r: [{ e: "Cuore di dimensioni nei limiti" }] }
+  CONCLUSIONI:
+  - { t: "Nodulo polmonare destro da caratterizzare con TC del torace.", r: [{ e: "Nodulo polmonare destro", f: "TC del torace" }] }
+- file: 03_tc-addome_2026-09-04.pdf
+  esame: TC addome
+  data_esame: 2026-09-04
+  autore: "Dott.ssa Laura Esempio"
+  data_firma: "2026-09-04 15:45"
+  TECNICA:
+  - { t: "Il sig. Luca Bianchi, nato il 03/11/1965, è ricoverato presso il reparto richiedente.", nc: DATO_AMMINISTRATIVO }
+  - { t: "Esame eseguito prima e dopo somministrazione di mezzo di contrasto per via endovenosa.", nc: TECNICA_ESAME }
+  REPERTI:
+  - { t: "Ispessimento parietale del colon ascendente, esteso per 45 mm.", r: [{ e: "Ispessimento parietale del colon ascendente, esteso per 45 mm" }] }
+  # "aumentati di numero" non è un confronto con un esame precedente.
+  - { t: "Linfonodi pericolici aumentati di numero, il maggiore di 12 mm.", r: [{ e: "Linfonodi pericolici aumentati di numero, il maggiore di 12 mm" }] }
+  - { t: "Fegato privo di lesioni secondarie.", r: [{ e: "lesioni secondarie", s: "Fegato", p: ASSENTE }] }
+  - { t: "Non si apprezza versamento ascitico.", r: [{ e: "versamento ascitico", p: ASSENTE }] }
+  - { t: "Calcolo di 4 mm al rene dx., non ostruente.", r: [{ e: "Calcolo di 4 mm", s: "rene dx." }] }
+  - { t: "Pancreas e milza nella norma.", r: [{ e: "Pancreas e milza nella norma" }] }
+  CONCLUSIONI:
+  - { t: "Ispessimento del colon ascendente, sospetto per neoplasia.", r: [{ e: "Ispessimento del colon ascendente" }, { e: "neoplasia", s: "colon ascendente", c: POSSIBILE }] }
+  - { t: "Necessaria colonscopia con biopsia.", r: [{ e: "colonscopia con biopsia", f: "colonscopia con biopsia" }] }
+- file: 04_tc-torace_2026-09-05.pdf
+  esame: TC torace
+  data_esame: 2026-09-05
+  autore: "Dott. Piero Esempio"
+  data_firma: "2026-09-05 10:25"
+  TECNICA:
+  - { t: "Esame eseguito dopo somministrazione di mezzo di contrasto.", nc: TECNICA_ESAME }
+  REPERTI:
+  - { t: "Nodulo di 11 mm al lobo medio, a margini spiculati.", r: [{ e: "Nodulo di 11 mm", s: "lobo medio" }] }
+  - { t: "Non si può escludere la natura secondaria del nodulo.", r: [{ e: "natura secondaria del nodulo", c: POSSIBILE }] }
+  - { t: "Assenza di linfoadenopatie ilari e mediastiniche.", r: [{ e: "linfoadenopatie ilari e mediastiniche", p: ASSENTE }] }
+  - { t: "Enfisema centrolobulare di grado lieve.", r: [{ e: "Enfisema centrolobulare di grado lieve" }] }
+  - { t: "Non trombi nelle arterie polmonari principali.", r: [{ e: "trombi", s: "arterie polmonari principali", p: ASSENTE }] }
+  CONCLUSIONI:
+  - t: "Nodulo del lobo medio di 11 mm, invariato rispetto alla radiografia del 02/09/2026."
+    r: [{ e: "Nodulo del lobo medio di 11 mm", k: INVARIATO, d: 2026-09-02 }]
+  - { t: "Indicato controllo TC del nodulo a 3 mesi.", r: [{ e: "nodulo", f: "controllo TC a 3 mesi" }] }
+- file: 06_ecografia-addome_2026-09-18.txt
+  esame: Ecografia addome
+  data_esame: 2026-09-18
+  autore: "Dott.ssa Laura Esempio"
+  data_firma: "2026-09-18 09:15"
+  TECNICA:
+  - { t: "Esame eseguito a digiuno con sonda convex.", nc: TECNICA_ESAME }
+  REPERTI:
+  - { t: "Formazione ipoecogena di 9 mm al VI segmento del fegato, di nuova comparsa.", r: [{ e: "Formazione ipoecogena di 9 mm", s: "VI segmento del fegato", k: NUOVO }] }
+  - { t: "Possibile lesione secondaria.", r: [{ e: "lesione secondaria", c: POSSIBILE }] }
+  - { t: "Ascite non rilevabile.", r: [{ e: "Ascite", p: ASSENTE }] }
+  - { t: "Calcolo al rene dx., stabile.", r: [{ e: "Calcolo", s: "rene dx.", k: INVARIATO }] }
+  - { t: "Colecisti distesa, senza calcoli.", r: [{ e: "Colecisti distesa" }, { e: "calcoli", s: "Colecisti", p: ASSENTE }] }
+  CONCLUSIONI:
+  - { t: "Nuova lesione epatica di 9 mm.", r: [{ e: "lesione epatica di 9 mm", k: NUOVO }] }
+  - { t: "Si suggerisce RM del fegato con mezzo di contrasto.", r: [{ e: "RM del fegato con mezzo di contrasto", f: "RM del fegato con mezzo di contrasto" }] }
+laboratorio:
+- file: 01_laboratorio_2026-09-02.csv
+  modello: csv-virgola
+  laboratorio: Laboratorio Beta
+  data_esame: 2026-09-02
+  autore: "Dott.ssa Carla Esempio"
+  data_firma: "2026-09-02 12:10"
+  righe:
+  - ["Potassio", "4.4", "mmol/L", 3.5, 5.1, null]
+  - ["Sodio", "140", "mmol/L", 135, 145, null]
+  - ["Creatinina", "1.10", "mg/dL", 0.72, 1.25, null]
+  - ["Glucosio", "101", "mg/dL", 74, 106, null]
+  - ["ALT", "28", "U/L", null, 45, null]
+  - ["Proteina C reattiva", "22.0", "mg/L", null, 10.0, H, { fuori: true }]
+  - ["Emoglobina", "10.4", "g/dL", 13.5, 17.5, L, { fuori: true }]
+  - ["Leucociti", "7.2", "10^3/µL", 4.0, 11.0, null]
+  - ["Piastrine", "512", "10^3/µL", 150, 450, H, { fuori: true }]
+  - ["INR", "1.0", "INR", 0.8, 1.2, null]
+- file: 05_laboratorio_2026-09-06.csv
+  modello: csv-virgola
+  laboratorio: Laboratorio Beta
+  data_esame: 2026-09-06
+  autore: "Dott.ssa Carla Esempio"
+  data_firma: "2026-09-06 07:50"
+  righe:
+  - ["Potassio", "3.4", "mmol/L", 3.5, 5.1, L, { fuori: true }]
+  - ["Sodio", "138", "mmol/L", 135, 145, null]
+  - ["Creatinina", "1.30", "mg/dL", 0.72, 1.25, H, { fuori: true }]
+  - ["Proteina C reattiva", "35.0", "mg/L", null, 10.0, H, { fuori: true }]
+  # Due regole insieme: valore critico e calo di 3,6 g/dL in 4 giorni.
+  - ["Emoglobina", "6.8", "g/dL", 13.5, 17.5, L, { fuori: true, regole: [LAB-HB-01, LAB-HB-V01] }]
+  - ["Leucociti", "9.8", "10^3/µL", 4.0, 11.0, null]
+  - ["Piastrine", "498", "10^3/µL", 150, 450, H, { fuori: true }]
+  - ["INR", "1.1", "INR", 0.8, 1.2, null]

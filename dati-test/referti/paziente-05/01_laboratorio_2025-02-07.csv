@@ -1,0 +1,23 @@
+Nota;documento sintetico: dati inventati a scopo didattico
+Laboratorio;Laboratorio Alfa
+Paziente;Carla Neri
+Codice fiscale;NRECRL49B47X000B
+Data di nascita;07/02/1949
+Data prelievo;07/02/2025
+Medico responsabile;Dott. Bruno Esempio
+Firmato il;07/02/2025 12:44
+
+Esame;Risultato;Unità;Intervallo di riferimento;Indicatore
+Potassio;4,4;mmol/L;3,5 - 5,0;
+Sodio;138;mmol/L;136 - 145;
+Calcio;10,8;mg/dL;8,5 - 10,5;H
+Creatinina;0,6;mg/dL;0,5 - 0,9;
+Glucosio;94;mg/dL;70 - 100;
+Proteina C reattiva;3,6;mg/L;< 5,0;
+ALT;42,5;U/L;< 50;
+AST;21,2;U/L;< 40;
+Bilirubina totale;0,7;mg/dL;0,2 - 1,2;
+Emoglobina;14,1;g/dL;12,0 - 16,0;
+Leucociti;5,1;10^3/µL;4,0 - 10,0;
+Piastrine;259;10^3/µL;150 - 400;
+INR;1,0;INR;0,8 - 1,2;

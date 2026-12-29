@@ -1,0 +1,54 @@
+# Casi limite: ogni file prova un comportamento previsto da un requisito.
+# Le date distano almeno 10 giorni, così le regole di variazione (7 giorni) non interferiscono.
+id: paziente-04
+uso: casi-limite
+anagrafica: { nome: Paola, cognome: Gialli, sesso: F, data_nascita: 1980-01-30 }
+imaging: []
+laboratorio:
+- file: 01_controlli-L1-L5.csv
+  requisito: RF-LAB-04
+  modello: csv-punto-e-virgola
+  laboratorio: Laboratorio Alfa
+  data_esame: 2026-11-02
+  autore: "Dott. Bruno Esempio"
+  data_firma: "2026-11-02 11:00"
+  righe:
+  - ["Leucociti", "7.1", "10^3/µL", 4.0, 10.0, null, { falliti: [L1], celle_extra: 1 }]
+  - ["Parametro sperimentale X", "12", "U/L", 10, 20, null, { falliti: [L2] }]
+  - ["Emoglobina", "130", "g/dL", 12.0, 16.0, H, { fuori: true, falliti: [L3], regole: [] }]
+  - ["Potassio", "4.5", "mmol/L", 3.0, 6.0, null, { falliti: [L4] }]
+  - ["Sodio", "140", "mmol/L", 136, 145, H, { falliti: [L5] }]
+  - ["Creatinina", "0.8", "mg/dL", 0.5, 0.9, null]
+  - ["Proteina C reattiva", "< 0.5", "mg/L", null, 5.0, null]
+- file: 02_riga-illeggibile.csv
+  requisito: RF-LAB-02
+  modello: csv-punto-e-virgola
+  laboratorio: Laboratorio Alfa
+  data_esame: 2026-11-12
+  autore: "Dott. Bruno Esempio"
+  data_firma: "2026-11-12 11:00"
+  righe:
+  - ["Potassio", "4.2", "mmol/L", 3.5, 5.0, null]
+  - ["Piastrine", "###", "10^3/µL", 150, 400, null, { illeggibile: true }]
+  - ["Emoglobina", "13.1", "g/dL", 12.0, 16.0, null]
+- file: 03_unita-diversa-dalla-regola.csv
+  requisito: RF-GRA-04
+  modello: csv-punto-e-virgola
+  laboratorio: Laboratorio Alfa
+  data_esame: 2026-11-22
+  autore: "Dott. Bruno Esempio"
+  data_firma: "2026-11-22 11:00"
+  righe:
+  # Unità ammessa dal dizionario ma diversa da quella di LAB-K-02: nessuna conversione, nessun livello.
+  - ["Potassio", "6.9", "mEq/L", 3.5, 5.0, H, { fuori: true, unita_non_corrispondente: true }]
+- file: 04_colonne-non-previste.csv
+  requisito: RF-LAB-03
+  modello: csv-punto-e-virgola
+  laboratorio: Laboratorio Alfa
+  data_esame: 2026-12-02
+  autore: "Dott. Bruno Esempio"
+  data_firma: "2026-12-02 11:00"
+  non_interpretato: true
+  righe:
+  - ["Potassio", "4.3", "mmol/L", 3.5, 5.0, null]
+  - ["Sodio", "141", "mmol/L", 136, 145, null]

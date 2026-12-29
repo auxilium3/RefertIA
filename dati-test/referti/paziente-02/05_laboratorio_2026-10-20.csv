@@ -1,0 +1,19 @@
+nota,documento sintetico: dati inventati a scopo didattico
+laboratorio,Laboratorio Beta
+paziente,Anna Verdi
+codice_fiscale,VRDNNA71M62X000J
+data_nascita,1971-08-22
+data_prelievo,2026-10-20
+medico_responsabile,Dott.ssa Carla Esempio
+firmato_il,2026-10-20 08:55
+
+loinc,parametro,valore,unita,minimo,massimo,indicatore
+2823-3,Potassio,2.6,mmol/L,3.5,5.1,basso
+2951-2,Sodio,133,mmol/L,135,145,basso
+2160-0,Creatinina,0.90,mg/dL,0.57,1.11,
+1742-6,ALT,44,U/L,,45,
+1920-8,AST,31,U/L,,35,
+1975-2,Bilirubina totale,0.9,mg/dL,0.3,1.2,
+1988-5,Proteina C reattiva,8.0,mg/L,,10.0,
+718-7,Emoglobina,10.2,g/dL,12.0,15.5,basso
+6690-2,Leucociti,7.6,10^3/µL,4.0,11.0,

@@ -1,0 +1,123 @@
+{
+  "file": "06_rx-torace_2026-11-14.txt",
+  "tipo": "IMAGING",
+  "esame": "RX torace",
+  "data_esame": "2026-11-14",
+  "autore": "Dott.ssa Laura Esempio",
+  "data_firma": "2026-11-14T10:20",
+  "frasi": [
+    {
+      "numero": 1,
+      "sezione": "TECNICA",
+      "testo": "Esame eseguito al letto del paziente in singola proiezione antero-posteriore.",
+      "copertura": "NON_CLINICA",
+      "motivo": "TECNICA_ESAME",
+      "reperti": []
+    },
+    {
+      "numero": 2,
+      "sezione": "REPERTI",
+      "testo": "Non si apprezzano lesioni pleuro-parenchimali a carattere di attività.",
+      "copertura": "COPERTA",
+      "motivo": null,
+      "reperti": [
+        {
+          "entita": "lesioni pleuro-parenchimali",
+          "sede": null,
+          "polarita": "ASSENTE",
+          "certezza": "CERTO",
+          "confronto": null,
+          "data_confronto": null,
+          "follow_up": null,
+          "citazione": "Non si apprezzano lesioni pleuro-parenchimali a carattere di attività",
+          "inizio_in_frase": 0,
+          "fine_in_frase": 69
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "sezione": "REPERTI",
+      "testo": "Sfumato addensamento in sede basale sx., di dubbia interpretazione.",
+      "copertura": "COPERTA",
+      "motivo": null,
+      "reperti": [
+        {
+          "entita": "addensamento",
+          "sede": "sede basale sx.",
+          "polarita": "PRESENTE",
+          "certezza": "POSSIBILE",
+          "confronto": null,
+          "data_confronto": null,
+          "follow_up": null,
+          "citazione": "Sfumato addensamento in sede basale sx., di dubbia interpretazione",
+          "inizio_in_frase": 0,
+          "fine_in_frase": 66
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "sezione": "REPERTI",
+      "testo": "Non si può escludere un piccolo versamento pleurico omolaterale.",
+      "copertura": "COPERTA",
+      "motivo": null,
+      "reperti": [
+        {
+          "entita": "versamento pleurico",
+          "sede": null,
+          "polarita": "PRESENTE",
+          "certezza": "POSSIBILE",
+          "confronto": null,
+          "data_confronto": null,
+          "follow_up": null,
+          "citazione": "Non si può escludere un piccolo versamento pleurico omolaterale",
+          "inizio_in_frase": 0,
+          "fine_in_frase": 63
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "sezione": "REPERTI",
+      "testo": "Ombra cardiaca ai limiti superiori della norma.",
+      "copertura": "COPERTA",
+      "motivo": null,
+      "reperti": [
+        {
+          "entita": "Ombra cardiaca ai limiti superiori della norma",
+          "sede": null,
+          "polarita": "PRESENTE",
+          "certezza": "CERTO",
+          "confronto": null,
+          "data_confronto": null,
+          "follow_up": null,
+          "citazione": "Ombra cardiaca ai limiti superiori della norma",
+          "inizio_in_frase": 0,
+          "fine_in_frase": 46
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "sezione": "CONCLUSIONI",
+      "testo": "Addensamento basale sinistro meritevole di approfondimento con TC.",
+      "copertura": "COPERTA",
+      "motivo": null,
+      "reperti": [
+        {
+          "entita": "Addensamento basale sinistro",
+          "sede": null,
+          "polarita": "PRESENTE",
+          "certezza": "CERTO",
+          "confronto": null,
+          "data_confronto": null,
+          "follow_up": "approfondimento con TC",
+          "citazione": "Addensamento basale sinistro meritevole di approfondimento con TC",
+          "inizio_in_frase": 0,
+          "fine_in_frase": 65
+        }
+      ]
+    }
+  ]
+}

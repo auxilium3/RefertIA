@@ -1,0 +1,430 @@
+{
+  "resourceType": "Bundle",
+  "type": "collection",
+  "timestamp": "2026-11-13T12:40:00+01:00",
+  "entry": [
+    {
+      "fullUrl": "urn:uuid:7b15cff5-81d2-50ad-b0ca-1b55665f48ee",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "7b15cff5-81d2-50ad-b0ca-1b55665f48ee",
+        "meta": {
+          "tag": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+              "code": "HTEST",
+              "display": "test health data"
+            }
+          ]
+        },
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory",
+                "display": "Laboratory"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "2823-3",
+              "display": "Potassium [Moles/volume] in Serum or Plasma"
+            }
+          ],
+          "text": "Potassio"
+        },
+        "subject": {
+          "identifier": {
+            "value": "RSSMRA58E14X000T"
+          },
+          "display": "Mario Rossi"
+        },
+        "effectiveDateTime": "2026-11-13",
+        "issued": "2026-11-13T12:40:00+01:00",
+        "performer": [
+          {
+            "display": "Dott. Bruno Esempio"
+          },
+          {
+            "type": "Organization",
+            "display": "Laboratorio Alfa"
+          }
+        ],
+        "valueQuantity": {
+          "value": 5.4,
+          "unit": "mmol/L",
+          "system": "http://unitsofmeasure.org",
+          "code": "mmol/L"
+        },
+        "interpretation": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+                "code": "H",
+                "display": "High"
+              }
+            ]
+          }
+        ],
+        "referenceRange": [
+          {
+            "low": {
+              "value": 3.5,
+              "unit": "mmol/L",
+              "system": "http://unitsofmeasure.org",
+              "code": "mmol/L"
+            },
+            "high": {
+              "value": 5.0,
+              "unit": "mmol/L",
+              "system": "http://unitsofmeasure.org",
+              "code": "mmol/L"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:eae497ab-9771-50cd-9663-928f5a2767da",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "eae497ab-9771-50cd-9663-928f5a2767da",
+        "meta": {
+          "tag": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+              "code": "HTEST",
+              "display": "test health data"
+            }
+          ]
+        },
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory",
+                "display": "Laboratory"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "2951-2",
+              "display": "Sodium [Moles/volume] in Serum or Plasma"
+            }
+          ],
+          "text": "Sodio"
+        },
+        "subject": {
+          "identifier": {
+            "value": "RSSMRA58E14X000T"
+          },
+          "display": "Mario Rossi"
+        },
+        "effectiveDateTime": "2026-11-13",
+        "issued": "2026-11-13T12:40:00+01:00",
+        "performer": [
+          {
+            "display": "Dott. Bruno Esempio"
+          },
+          {
+            "type": "Organization",
+            "display": "Laboratorio Alfa"
+          }
+        ],
+        "valueQuantity": {
+          "value": 137.0,
+          "unit": "mmol/L",
+          "system": "http://unitsofmeasure.org",
+          "code": "mmol/L"
+        },
+        "referenceRange": [
+          {
+            "low": {
+              "value": 136.0,
+              "unit": "mmol/L",
+              "system": "http://unitsofmeasure.org",
+              "code": "mmol/L"
+            },
+            "high": {
+              "value": 145.0,
+              "unit": "mmol/L",
+              "system": "http://unitsofmeasure.org",
+              "code": "mmol/L"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:cadc4272-e1a1-584e-9385-58218ab4fbb5",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "cadc4272-e1a1-584e-9385-58218ab4fbb5",
+        "meta": {
+          "tag": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+              "code": "HTEST",
+              "display": "test health data"
+            }
+          ]
+        },
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory",
+                "display": "Laboratory"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "2160-0",
+              "display": "Creatinine [Mass/volume] in Serum or Plasma"
+            }
+          ],
+          "text": "Creatinina"
+        },
+        "subject": {
+          "identifier": {
+            "value": "RSSMRA58E14X000T"
+          },
+          "display": "Mario Rossi"
+        },
+        "effectiveDateTime": "2026-11-13",
+        "issued": "2026-11-13T12:40:00+01:00",
+        "performer": [
+          {
+            "display": "Dott. Bruno Esempio"
+          },
+          {
+            "type": "Organization",
+            "display": "Laboratorio Alfa"
+          }
+        ],
+        "valueQuantity": {
+          "value": 1.6,
+          "unit": "mg/dL",
+          "system": "http://unitsofmeasure.org",
+          "code": "mg/dL"
+        },
+        "interpretation": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+                "code": "H",
+                "display": "High"
+              }
+            ]
+          }
+        ],
+        "referenceRange": [
+          {
+            "low": {
+              "value": 0.7,
+              "unit": "mg/dL",
+              "system": "http://unitsofmeasure.org",
+              "code": "mg/dL"
+            },
+            "high": {
+              "value": 1.2,
+              "unit": "mg/dL",
+              "system": "http://unitsofmeasure.org",
+              "code": "mg/dL"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:5e6b6650-44ed-5f73-915e-77cef11e4a14",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "5e6b6650-44ed-5f73-915e-77cef11e4a14",
+        "meta": {
+          "tag": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+              "code": "HTEST",
+              "display": "test health data"
+            }
+          ]
+        },
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory",
+                "display": "Laboratory"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "6690-2",
+              "display": "Leukocytes [#/volume] in Blood by Automated count"
+            }
+          ],
+          "text": "Leucociti"
+        },
+        "subject": {
+          "identifier": {
+            "value": "RSSMRA58E14X000T"
+          },
+          "display": "Mario Rossi"
+        },
+        "effectiveDateTime": "2026-11-13",
+        "issued": "2026-11-13T12:40:00+01:00",
+        "performer": [
+          {
+            "display": "Dott. Bruno Esempio"
+          },
+          {
+            "type": "Organization",
+            "display": "Laboratorio Alfa"
+          }
+        ],
+        "valueQuantity": {
+          "value": 11.8,
+          "unit": "10^3/µL",
+          "system": "http://unitsofmeasure.org",
+          "code": "10*3/uL"
+        },
+        "interpretation": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+                "code": "H",
+                "display": "High"
+              }
+            ]
+          }
+        ],
+        "referenceRange": [
+          {
+            "low": {
+              "value": 4.0,
+              "unit": "10^3/µL",
+              "system": "http://unitsofmeasure.org",
+              "code": "10*3/uL"
+            },
+            "high": {
+              "value": 10.0,
+              "unit": "10^3/µL",
+              "system": "http://unitsofmeasure.org",
+              "code": "10*3/uL"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:66443092-fdf4-531b-80b4-34ac6ab73d4c",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "66443092-fdf4-531b-80b4-34ac6ab73d4c",
+        "meta": {
+          "tag": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+              "code": "HTEST",
+              "display": "test health data"
+            }
+          ]
+        },
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory",
+                "display": "Laboratory"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "1988-5",
+              "display": "C reactive protein [Mass/volume] in Serum or Plasma"
+            }
+          ],
+          "text": "Proteina C reattiva"
+        },
+        "subject": {
+          "identifier": {
+            "value": "RSSMRA58E14X000T"
+          },
+          "display": "Mario Rossi"
+        },
+        "effectiveDateTime": "2026-11-13",
+        "issued": "2026-11-13T12:40:00+01:00",
+        "performer": [
+          {
+            "display": "Dott. Bruno Esempio"
+          },
+          {
+            "type": "Organization",
+            "display": "Laboratorio Alfa"
+          }
+        ],
+        "valueQuantity": {
+          "value": 48.0,
+          "unit": "mg/L",
+          "system": "http://unitsofmeasure.org",
+          "code": "mg/L"
+        },
+        "interpretation": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+                "code": "H",
+                "display": "High"
+              }
+            ]
+          }
+        ],
+        "referenceRange": [
+          {
+            "high": {
+              "value": 5.0,
+              "unit": "mg/L",
+              "system": "http://unitsofmeasure.org",
+              "code": "mg/L"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

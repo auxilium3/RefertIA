@@ -1,0 +1,135 @@
+{
+  "file": "01_controlli-L1-L5.csv",
+  "tipo": "LABORATORIO",
+  "modello": "csv-punto-e-virgola",
+  "laboratorio": "Laboratorio Alfa",
+  "requisito": "RF-LAB-04",
+  "data_esame": "2026-11-02",
+  "autore": "Dott. Bruno Esempio",
+  "data_firma": "2026-11-02T11:00",
+  "stato_atteso": "COMPLETATA",
+  "righe": [
+    {
+      "riga": 1,
+      "parametro": "Leucociti",
+      "loinc": "6690-2",
+      "leggibile": true,
+      "operatore": null,
+      "valore": 7.1,
+      "unita": "10^3/µL",
+      "range_min": 4.0,
+      "range_max": 10.0,
+      "indicatore": null,
+      "fuori_intervallo": false,
+      "regole": [],
+      "controlli_falliti": [
+        "L1"
+      ],
+      "unita_diversa_dalla_regola": false
+    },
+    {
+      "riga": 2,
+      "parametro": "Parametro sperimentale X",
+      "loinc": null,
+      "leggibile": true,
+      "operatore": null,
+      "valore": 12.0,
+      "unita": "U/L",
+      "range_min": 10,
+      "range_max": 20,
+      "indicatore": null,
+      "fuori_intervallo": false,
+      "regole": [],
+      "controlli_falliti": [
+        "L2"
+      ],
+      "unita_diversa_dalla_regola": false
+    },
+    {
+      "riga": 3,
+      "parametro": "Emoglobina",
+      "loinc": "718-7",
+      "leggibile": true,
+      "operatore": null,
+      "valore": 130.0,
+      "unita": "g/dL",
+      "range_min": 12.0,
+      "range_max": 16.0,
+      "indicatore": "H",
+      "fuori_intervallo": true,
+      "regole": [],
+      "controlli_falliti": [
+        "L3"
+      ],
+      "unita_diversa_dalla_regola": false
+    },
+    {
+      "riga": 4,
+      "parametro": "Potassio",
+      "loinc": "2823-3",
+      "leggibile": true,
+      "operatore": null,
+      "valore": 4.5,
+      "unita": "mmol/L",
+      "range_min": 3.0,
+      "range_max": 6.0,
+      "indicatore": null,
+      "fuori_intervallo": false,
+      "regole": [],
+      "controlli_falliti": [
+        "L4"
+      ],
+      "unita_diversa_dalla_regola": false
+    },
+    {
+      "riga": 5,
+      "parametro": "Sodio",
+      "loinc": "2951-2",
+      "leggibile": true,
+      "operatore": null,
+      "valore": 140.0,
+      "unita": "mmol/L",
+      "range_min": 136,
+      "range_max": 145,
+      "indicatore": "H",
+      "fuori_intervallo": false,
+      "regole": [],
+      "controlli_falliti": [
+        "L5"
+      ],
+      "unita_diversa_dalla_regola": false
+    },
+    {
+      "riga": 6,
+      "parametro": "Creatinina",
+      "loinc": "2160-0",
+      "leggibile": true,
+      "operatore": null,
+      "valore": 0.8,
+      "unita": "mg/dL",
+      "range_min": 0.5,
+      "range_max": 0.9,
+      "indicatore": null,
+      "fuori_intervallo": false,
+      "regole": [],
+      "controlli_falliti": [],
+      "unita_diversa_dalla_regola": false
+    },
+    {
+      "riga": 7,
+      "parametro": "Proteina C reattiva",
+      "loinc": "1988-5",
+      "leggibile": true,
+      "operatore": "<",
+      "valore": 0.5,
+      "unita": "mg/L",
+      "range_min": null,
+      "range_max": 5.0,
+      "indicatore": null,
+      "fuori_intervallo": false,
+      "regole": [],
+      "controlli_falliti": [],
+      "unita_diversa_dalla_regola": false
+    }
+  ]
+}

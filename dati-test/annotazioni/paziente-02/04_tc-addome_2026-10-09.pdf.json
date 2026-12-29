@@ -1,0 +1,234 @@
+{
+  "file": "04_tc-addome_2026-10-09.pdf",
+  "tipo": "IMAGING",
+  "esame": "TC addome",
+  "data_esame": "2026-10-09",
+  "autore": "Dott.ssa Laura Esempio",
+  "data_firma": "2026-10-09T17:20",
+  "frasi": [
+    {
+      "numero": 1,
+      "sezione": "TECNICA",
+      "testo": "Esame eseguito dopo somministrazione di mezzo di contrasto in fase portale.",
+      "copertura": "NON_CLINICA",
+      "motivo": "TECNICA_ESAME",
+      "reperti": []
+    },
+    {
+      "numero": 2,
+      "sezione": "REPERTI",
+      "testo": "Calcolo di 8 mm nel coledoco distale.",
+      "copertura": "COPERTA",
+      "motivo": null,
+      "reperti": [
+        {
+          "entita": "Calcolo di 8 mm",
+          "sede": "coledoco distale",
+          "polarita": "PRESENTE",
+          "certezza": "CERTO",
+          "confronto": null,
+          "data_confronto": null,
+          "follow_up": null,
+          "citazione": "Calcolo di 8 mm nel coledoco distale",
+          "inizio_in_frase": 0,
+          "fine_in_frase": 36
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "sezione": "REPERTI",
+      "testo": "Dilatazione del coledoco, aumentata rispetto all'ecografia del 06/10/2026.",
+      "copertura": "COPERTA",
+      "motivo": null,
+      "reperti": [
+        {
+          "entita": "Dilatazione del coledoco",
+          "sede": null,
+          "polarita": "PRESENTE",
+          "certezza": "CERTO",
+          "confronto": "AUMENTATO",
+          "data_confronto": "2026-10-06",
+          "follow_up": null,
+          "citazione": "Dilatazione del coledoco, aumentata rispetto all'ecografia del 06/10/2026",
+          "inizio_in_frase": 0,
+          "fine_in_frase": 73
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "sezione": "REPERTI",
+      "testo": "Colecisti a pareti ispessite, con minima falda liquida pericolecistica.",
+      "copertura": "COPERTA",
+      "motivo": null,
+      "reperti": [
+        {
+          "entita": "Colecisti a pareti ispessite",
+          "sede": null,
+          "polarita": "PRESENTE",
+          "certezza": "CERTO",
+          "confronto": null,
+          "data_confronto": null,
+          "follow_up": null,
+          "citazione": "Colecisti a pareti ispessite, con minima falda liquida pericolecistica",
+          "inizio_in_frase": 0,
+          "fine_in_frase": 70
+        },
+        {
+          "entita": "falda liquida pericolecistica",
+          "sede": null,
+          "polarita": "PRESENTE",
+          "certezza": "CERTO",
+          "confronto": null,
+          "data_confronto": null,
+          "follow_up": null,
+          "citazione": "Colecisti a pareti ispessite, con minima falda liquida pericolecistica",
+          "inizio_in_frase": 0,
+          "fine_in_frase": 70
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "sezione": "REPERTI",
+      "testo": "Pancreas di morfologia conservata, senza segni di pancreatite.",
+      "copertura": "COPERTA",
+      "motivo": null,
+      "reperti": [
+        {
+          "entita": "Pancreas di morfologia conservata",
+          "sede": null,
+          "polarita": "PRESENTE",
+          "certezza": "CERTO",
+          "confronto": null,
+          "data_confronto": null,
+          "follow_up": null,
+          "citazione": "Pancreas di morfologia conservata, senza segni di pancreatite",
+          "inizio_in_frase": 0,
+          "fine_in_frase": 61
+        },
+        {
+          "entita": "pancreatite",
+          "sede": null,
+          "polarita": "ASSENTE",
+          "certezza": "CERTO",
+          "confronto": null,
+          "data_confronto": null,
+          "follow_up": null,
+          "citazione": "Pancreas di morfologia conservata, senza segni di pancreatite",
+          "inizio_in_frase": 0,
+          "fine_in_frase": 61
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "sezione": "REPERTI",
+      "testo": "Nodulo surrenalico sinistro di 15 mm, verosimilmente riferibile ad adenoma.",
+      "copertura": "COPERTA",
+      "motivo": null,
+      "reperti": [
+        {
+          "entita": "Nodulo surrenalico sinistro di 15 mm",
+          "sede": null,
+          "polarita": "PRESENTE",
+          "certezza": "CERTO",
+          "confronto": null,
+          "data_confronto": null,
+          "follow_up": null,
+          "citazione": "Nodulo surrenalico sinistro di 15 mm, verosimilmente riferibile ad adenoma",
+          "inizio_in_frase": 0,
+          "fine_in_frase": 74
+        },
+        {
+          "entita": "adenoma",
+          "sede": null,
+          "polarita": "PRESENTE",
+          "certezza": "PROBABILE",
+          "confronto": null,
+          "data_confronto": null,
+          "follow_up": null,
+          "citazione": "Nodulo surrenalico sinistro di 15 mm, verosimilmente riferibile ad adenoma",
+          "inizio_in_frase": 0,
+          "fine_in_frase": 74
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "sezione": "REPERTI",
+      "testo": "Non linfoadenopatie addominali.",
+      "copertura": "COPERTA",
+      "motivo": null,
+      "reperti": [
+        {
+          "entita": "linfoadenopatie addominali",
+          "sede": null,
+          "polarita": "ASSENTE",
+          "certezza": "CERTO",
+          "confronto": null,
+          "data_confronto": null,
+          "follow_up": null,
+          "citazione": "Non linfoadenopatie addominali",
+          "inizio_in_frase": 0,
+          "fine_in_frase": 30
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "sezione": "CONCLUSIONI",
+      "testo": "Calcolosi del coledoco con dilatazione delle vie biliari.",
+      "copertura": "COPERTA",
+      "motivo": null,
+      "reperti": [
+        {
+          "entita": "Calcolosi del coledoco",
+          "sede": null,
+          "polarita": "PRESENTE",
+          "certezza": "CERTO",
+          "confronto": null,
+          "data_confronto": null,
+          "follow_up": null,
+          "citazione": "Calcolosi del coledoco con dilatazione delle vie biliari",
+          "inizio_in_frase": 0,
+          "fine_in_frase": 56
+        },
+        {
+          "entita": "dilatazione delle vie biliari",
+          "sede": null,
+          "polarita": "PRESENTE",
+          "certezza": "CERTO",
+          "confronto": null,
+          "data_confronto": null,
+          "follow_up": null,
+          "citazione": "Calcolosi del coledoco con dilatazione delle vie biliari",
+          "inizio_in_frase": 0,
+          "fine_in_frase": 56
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "sezione": "CONCLUSIONI",
+      "testo": "Per il nodulo surrenalico sinistro si consiglia controllo a 12 mesi.",
+      "copertura": "COPERTA",
+      "motivo": null,
+      "reperti": [
+        {
+          "entita": "nodulo surrenalico sinistro",
+          "sede": null,
+          "polarita": "PRESENTE",
+          "certezza": "CERTO",
+          "confronto": null,
+          "data_confronto": null,
+          "follow_up": "controllo a 12 mesi",
+          "citazione": "Per il nodulo surrenalico sinistro si consiglia controllo a 12 mesi",
+          "inizio_in_frase": 0,
+          "fine_in_frase": 67
+        }
+      ]
+    }
+  ]
+}

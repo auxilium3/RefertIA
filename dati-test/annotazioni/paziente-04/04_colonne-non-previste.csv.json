@@ -1,0 +1,45 @@
+{
+  "file": "04_colonne-non-previste.csv",
+  "tipo": "LABORATORIO",
+  "modello": "csv-punto-e-virgola",
+  "laboratorio": "Laboratorio Alfa",
+  "requisito": "RF-LAB-03",
+  "data_esame": "2026-12-02",
+  "autore": "Dott. Bruno Esempio",
+  "data_firma": "2026-12-02T11:00",
+  "stato_atteso": "NON_INTERPRETATO",
+  "righe": [
+    {
+      "riga": 1,
+      "parametro": "Potassio",
+      "loinc": "2823-3",
+      "leggibile": true,
+      "operatore": null,
+      "valore": 4.3,
+      "unita": "mmol/L",
+      "range_min": 3.5,
+      "range_max": 5.0,
+      "indicatore": null,
+      "fuori_intervallo": false,
+      "regole": [],
+      "controlli_falliti": [],
+      "unita_diversa_dalla_regola": false
+    },
+    {
+      "riga": 2,
+      "parametro": "Sodio",
+      "loinc": "2951-2",
+      "leggibile": true,
+      "operatore": null,
+      "valore": 141.0,
+      "unita": "mmol/L",
+      "range_min": 136,
+      "range_max": 145,
+      "indicatore": null,
+      "fuori_intervallo": false,
+      "regole": [],
+      "controlli_falliti": [],
+      "unita_diversa_dalla_regola": false
+    }
+  ]
+}

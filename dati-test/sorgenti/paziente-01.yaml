@@ -1,0 +1,142 @@
+# Paziente della demo: otto referti (DP 7.5).
+id: paziente-01
+uso: demo
+anagrafica: { nome: Mario, cognome: Rossi, sesso: M, data_nascita: 1958-05-14 }
+imaging:
+- file: 01_tc-torace_2026-03-12.txt
+  esame: TC torace
+  data_esame: 2026-03-12
+  autore: "Dott.ssa Laura Esempio"
+  data_firma: "2026-03-12 11:40"
+  TECNICA:
+  - { t: "Esame eseguito in condizioni basali, senza somministrazione di mezzo di contrasto.", nc: TECNICA_ESAME }
+  - { t: "Ricostruzioni multiplanari sui piani assiale, coronale e sagittale.", nc: TECNICA_ESAME }
+  REPERTI:
+  - t: "Nodulo polmonare di 6 mm al lobo superiore destro, a margini regolari."
+    r: [{ e: "Nodulo polmonare di 6 mm", s: "lobo superiore destro" }]
+  - t: "Non si apprezzano addensamenti parenchimali né versamento pleurico."
+    r: [{ e: "addensamenti parenchimali", p: ASSENTE }, { e: "versamento pleurico", p: ASSENTE }]
+  - { t: "Trachea e bronchi principali pervi.", r: [{ e: "Trachea e bronchi principali pervi" }] }
+  - { t: "Non linfonodi mediastinici ingranditi.", r: [{ e: "linfonodi mediastinici ingranditi", p: ASSENTE }] }
+  - { t: "Cuore di dimensioni nei limiti.", r: [{ e: "Cuore di dimensioni nei limiti" }] }
+  CONCLUSIONI:
+  - t: "Nodulo polmonare di 6 mm al lobo superiore destro, di natura indeterminata."
+    r: [{ e: "Nodulo polmonare di 6 mm", s: "lobo superiore destro" }]
+  - t: "Si consiglia controllo TC del nodulo polmonare a 6 mesi."
+    r: [{ e: "nodulo polmonare", f: "controllo TC a 6 mesi" }]
+- file: 02_tc-addome_2026-09-12.pdf
+  esame: TC addome
+  data_esame: 2026-09-12
+  autore: "Dott. Piero Esempio"
+  data_firma: "2026-09-12 16:05"
+  TECNICA:
+  - { t: "Esame eseguito prima e dopo somministrazione di mezzo di contrasto iodato per via endovenosa.", nc: TECNICA_ESAME }
+  REPERTI:
+  - { t: "Fegato di dimensioni regolari, a densità omogenea.", r: [{ e: "Fegato di dimensioni regolari" }] }
+  - { t: "Non si apprezzano lesioni focali epatiche.", r: [{ e: "lesioni focali epatiche", p: ASSENTE }] }
+  - { t: "Colecisti distesa, priva di calcoli.", r: [{ e: "Colecisti distesa" }, { e: "calcoli", s: "Colecisti", p: ASSENTE }] }
+  - { t: "Assenza di dilatazione delle vie biliari.", r: [{ e: "dilatazione delle vie biliari", p: ASSENTE }] }
+  - { t: "Pancreas e milza nella norma.", r: [{ e: "Pancreas e milza nella norma" }] }
+  - { t: "Reni in sede, senza segni di idronefrosi.", r: [{ e: "Reni in sede" }, { e: "idronefrosi", p: ASSENTE }] }
+  - { t: "Millimetrica cisti corticale al rene sinistro, di aspetto benigno.", r: [{ e: "cisti corticale", s: "rene sinistro" }] }
+  - { t: "Non versamento libero in addome.", r: [{ e: "versamento libero", s: "addome", p: ASSENTE }] }
+  CONCLUSIONI:
+  - { t: "Assenza di lesioni focali sospette a carico degli organi addominali.", r: [{ e: "lesioni focali sospette", s: "organi addominali", p: ASSENTE }] }
+  - { t: "Cisti corticale al rene sinistro.", r: [{ e: "Cisti corticale", s: "rene sinistro" }] }
+- file: 06_rx-torace_2026-11-14.txt
+  esame: RX torace
+  data_esame: 2026-11-14
+  autore: "Dott.ssa Laura Esempio"
+  data_firma: "2026-11-14 10:20"
+  TECNICA:
+  - { t: "Esame eseguito al letto del paziente in singola proiezione antero-posteriore.", nc: TECNICA_ESAME }
+  REPERTI:
+  - { t: "Non si apprezzano lesioni pleuro-parenchimali a carattere di attività.", r: [{ e: "lesioni pleuro-parenchimali", p: ASSENTE }] }
+  - { t: "Sfumato addensamento in sede basale sx., di dubbia interpretazione.", r: [{ e: "addensamento", s: "sede basale sx.", c: POSSIBILE }] }
+  - { t: "Non si può escludere un piccolo versamento pleurico omolaterale.", r: [{ e: "versamento pleurico", c: POSSIBILE }] }
+  - { t: "Ombra cardiaca ai limiti superiori della norma.", r: [{ e: "Ombra cardiaca ai limiti superiori della norma" }] }
+  CONCLUSIONI:
+  - { t: "Addensamento basale sinistro meritevole di approfondimento con TC.", r: [{ e: "Addensamento basale sinistro", f: "approfondimento con TC" }] }
+- file: 07_ecografia-renale_2026-11-14.txt
+  esame: Ecografia renale
+  data_esame: 2026-11-14
+  autore: "Dott. Piero Esempio"
+  data_firma: "2026-11-14 15:30"
+  TECNICA:
+  - { t: "Esame eseguito con sonda convex.", nc: TECNICA_ESAME }
+  REPERTI:
+  - { t: "Reni in sede, di dimensioni regolari.", r: [{ e: "Reni in sede" }] }
+  - t: "Idronefrosi di grado lieve a destra, di nuova comparsa rispetto alla TC del 12/09/2026."
+    r: [{ e: "Idronefrosi di grado lieve", s: "destra", k: NUOVO, d: 2026-09-12 }]
+  - { t: "Cisti corticale del rene sinistro, invariata.", r: [{ e: "Cisti corticale", s: "rene sinistro", k: INVARIATO }] }
+  - { t: "Non si visualizzano calcoli nei tratti esplorabili.", r: [{ e: "calcoli", p: ASSENTE }] }
+  - { t: "Vescica scarsamente distesa, non valutabile.", r: [{ e: "Vescica scarsamente distesa" }] }
+  CONCLUSIONI:
+  - { t: "Lieve idronefrosi destra di nuova comparsa.", r: [{ e: "idronefrosi destra", k: NUOVO }] }
+  - { t: "Utile rivalutazione ecografica entro 7 giorni.", r: [{ e: "rivalutazione ecografica", f: "rivalutazione ecografica entro 7 giorni" }] }
+- file: 08_tc-torace_2026-11-15.pdf
+  esame: TC torace
+  data_esame: 2026-11-15
+  autore: "Dott.ssa Laura Esempio"
+  data_firma: "2026-11-15 12:15"
+  TECNICA:
+  - { t: "Il sig. Mario Rossi, nato il 14/05/1958, è ricoverato presso il reparto richiedente.", nc: DATO_AMMINISTRATIVO }
+  - { t: "Esame eseguito senza mezzo di contrasto.", nc: TECNICA_ESAME }
+  REPERTI:
+  - t: "Nodulo di 6 mm al lobo superiore destro, invariato rispetto alla TC del 12/03/2026; si consiglia controllo a 12 mesi."
+    r: [{ e: "Nodulo di 6 mm", s: "lobo superiore destro", k: INVARIATO, d: 2026-03-12, f: "controllo a 12 mesi" }]
+  - t: "Area di consolidazione al lobo inferiore sinistro, compatibile con focolaio flogistico."
+    r: [{ e: "Area di consolidazione", s: "lobo inferiore sinistro" }, { e: "focolaio flogistico", s: "lobo inferiore sinistro", c: PROBABILE }]
+  - { t: "Versamento pleurico sinistro di 12 mm di spessore.", r: [{ e: "Versamento pleurico sinistro di 12 mm" }] }
+  - { t: "Non si rilevano linfonodi ingranditi in sede mediastinica.", r: [{ e: "linfonodi ingranditi", s: "sede mediastinica", p: ASSENTE }] }
+  CONCLUSIONI:
+  - { t: "Quadro compatibile con polmonite del lobo inferiore sinistro.", r: [{ e: "polmonite", s: "lobo inferiore sinistro", c: PROBABILE }] }
+  - { t: "Nodulo polmonare destro stabile.", r: [{ e: "Nodulo polmonare destro", k: INVARIATO }] }
+  - { t: "Versamento pleurico sinistro di entità lieve.", r: [{ e: "Versamento pleurico sinistro" }] }
+  - { t: "Si raccomanda controllo radiografico della polmonite a 30 giorni.", r: [{ e: "polmonite", f: "controllo radiografico a 30 giorni" }] }
+laboratorio:
+- file: 03_laboratorio_2026-11-10.csv
+  modello: csv-punto-e-virgola
+  laboratorio: Laboratorio Alfa
+  data_esame: 2026-11-10
+  autore: "Dott. Bruno Esempio"
+  data_firma: "2026-11-10 13:05"
+  # parametro, valore, unità, min, max, indicatore | attesi: fuori intervallo, regole, controlli falliti
+  righe:
+  - ["Potassio", "4.6", "mmol/L", 3.5, 5.0, null]
+  - ["Sodio", "139", "mmol/L", 136, 145, null]
+  - ["Creatinina", "1.0", "mg/dL", 0.7, 1.2, null]
+  - ["Glucosio", "112", "mg/dL", 70, 100, H, { fuori: true }]
+  - ["Proteina C reattiva", "3.1", "mg/L", null, 5.0, null]
+  - ["Emoglobina", "13.8", "g/dL", 13.0, 17.5, null]
+  - ["Leucociti", "8.4", "10^3/µL", 4.0, 10.0, null]
+  - ["Piastrine", "245", "10^3/µL", 150, 400, null]
+- file: 04_laboratorio_2026-11-13.json
+  modello: fhir
+  laboratorio: Laboratorio Alfa
+  data_esame: 2026-11-13
+  autore: "Dott. Bruno Esempio"
+  data_firma: "2026-11-13 12:40"
+  righe:
+  - ["Potassio", "5.4", "mmol/L", 3.5, 5.0, H, { fuori: true }]
+  - ["Sodio", "137", "mmol/L", 136, 145, null]
+  - ["Creatinina", "1.6", "mg/dL", 0.7, 1.2, H, { fuori: true, regole: [LAB-CREA-V01] }]
+  - ["Leucociti", "11.8", "10^3/µL", 4.0, 10.0, H, { fuori: true }]
+  - ["Proteina C reattiva", "48.0", "mg/L", null, 5.0, H, { fuori: true }]
+- file: 05_laboratorio_2026-11-14.pdf
+  modello: pdf-tabella
+  laboratorio: Laboratorio Alfa
+  data_esame: 2026-11-14
+  autore: "Dott. Bruno Esempio"
+  data_firma: "2026-11-14 09:10"
+  righe:
+  - ["Potassio", "6.8", "mmol/L", 3.5, 5.0, H, { fuori: true, regole: [LAB-K-02] }]
+  - ["Sodio", "134", "mmol/L", 136, 145, L, { fuori: true }]
+  - ["Calcio", "8.9", "mg/dL", 8.5, 10.5, null]
+  - ["Creatinina", "2.5", "mg/dL", 0.7, 1.2, H, { fuori: true, regole: [LAB-CREA-V01] }]
+  - ["Glucosio", "138", "mg/dL", 70, 100, H, { fuori: true }]
+  - ["ALT", "32", "U/L", null, 50, null]
+  - ["Proteina C reattiva", "126.0", "mg/L", null, 5.0, H, { fuori: true }]
+  - ["Emoglobina", "12.1", "g/dL", 13.0, 17.5, L, { fuori: true }]
+  - ["Leucociti", "14.9", "10^3/µL", 4.0, 10.0, H, { fuori: true }]
+  - ["Piastrine", "231", "10^3/µL", 150, 400, null]

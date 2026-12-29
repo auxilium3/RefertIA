@@ -1,0 +1,18 @@
+Nota: documento sintetico, dati inventati a scopo didattico
+Struttura: Radiologia Esempio
+Paziente: Carla Neri
+Codice fiscale: NRECRL49B47X000B
+Data di nascita: 07/02/1949
+Esame: TC addome
+Data esame: 14/03/2026
+Medico radiologo: Dott.ssa Laura Esempio
+Firmato il: 14/03/2026 14:01
+
+TECNICA
+Esame eseguito prima e dopo somministrazione di mezzo di contrasto per via endovenosa.
+
+REPERTI
+Calcolo di 4 mm al rene dx., non ostruente. Pancreas e milza nella norma. Non si visualizzano calcoli nei tratti esplorabili. Reni in sede, di dimensioni regolari. Assenza di addensamenti parenchimali in atto. Sfumato addensamento in sede basale sx., di dubbia interpretazione. Fegato a ecostruttura disomogenea, come da steatosi.
+
+CONCLUSIONI
+Utile rivalutazione ecografica entro 7 giorni. Per il nodulo surrenalico sinistro si consiglia controllo a 12 mesi.

@@ -1,0 +1,23 @@
+nota,documento sintetico: dati inventati a scopo didattico
+laboratorio,Laboratorio Beta
+paziente,Carla Neri
+codice_fiscale,NRECRL49B47X000B
+data_nascita,1949-02-07
+data_prelievo,2026-05-22
+medico_responsabile,Dott. Bruno Esempio
+firmato_il,2026-05-22 14:03
+
+loinc,parametro,valore,unita,minimo,massimo,indicatore
+2823-3,Potassio,5.2,mmol/L,3.5,5.1,alto
+2951-2,Sodio,143,mmol/L,135,145,
+17861-6,Calcio,10.2,mg/dL,8.6,10.2,
+2160-0,Creatinina,0.8,mg/dL,0.57,1.11,
+2345-7,Glucosio,78,mg/dL,74,106,
+1988-5,Proteina C reattiva,3.1,mg/L,,10.0,
+1742-6,ALT,9.5,U/L,,45,
+1920-8,AST,32.9,U/L,,35,
+1975-2,Bilirubina totale,0.4,mg/dL,0.3,1.2,
+718-7,Emoglobina,15.5,g/dL,12.0,15.5,
+6690-2,Leucociti,11.9,10^3/µL,4.0,11.0,alto
+777-3,Piastrine,333,10^3/µL,150,450,
+6301-6,INR,1.2,INR,0.8,1.2,

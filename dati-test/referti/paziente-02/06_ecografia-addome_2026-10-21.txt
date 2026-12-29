@@ -1,0 +1,18 @@
+Nota: documento sintetico, dati inventati a scopo didattico
+Struttura: Radiologia Esempio
+Paziente: Anna Verdi
+Codice fiscale: VRDNNA71M62X000J
+Data di nascita: 22/08/1971
+Esame: Ecografia addome
+Data esame: 21/10/2026
+Medico radiologo: Dott. Piero Esempio
+Firmato il: 21/10/2026 11:10
+
+TECNICA
+Esame eseguito con sonda convex.
+
+REPERTI
+Esiti di colecistectomia. Coledoco di 6 mm, ridotto rispetto alla TC del 09/10/2026. Non calcoli residui nelle vie biliari. Piccola raccolta di 20 mm in loggia colecistica, di dubbio significato. Fegato invariato rispetto al controllo precedente.
+
+CONCLUSIONI
+Risolta la dilatazione delle vie biliari. Raccolta in loggia colecistica da rivalutare con ecografia a 15 giorni.

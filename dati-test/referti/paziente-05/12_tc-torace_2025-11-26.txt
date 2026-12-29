@@ -1,0 +1,18 @@
+Nota: documento sintetico, dati inventati a scopo didattico
+Struttura: Radiologia Esempio
+Paziente: Carla Neri
+Codice fiscale: NRECRL49B47X000B
+Data di nascita: 07/02/1949
+Esame: TC torace
+Data esame: 26/11/2025
+Medico radiologo: Dott.ssa Laura Esempio
+Firmato il: 26/11/2025 15:40
+
+TECNICA
+Proiezioni postero-anteriore e latero-laterale.
+
+REPERTI
+Non si rilevano linfonodi ingranditi in sede mediastinica. Non linfonodi mediastinici ingranditi. Non linfoadenopatie addominali. Nodulo polmonare di 6 mm al lobo superiore destro, a margini regolari. Fegato di dimensioni regolari, a densità omogenea. Calcolo di 4 mm al rene dx., non ostruente. Non versamento libero in addome.
+
+CONCLUSIONI
+Assenza di lesioni focali sospette a carico degli organi addominali. Cisti corticale al rene sinistro.

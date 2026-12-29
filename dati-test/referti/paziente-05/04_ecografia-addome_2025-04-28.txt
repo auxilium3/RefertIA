@@ -1,0 +1,18 @@
+Nota: documento sintetico, dati inventati a scopo didattico
+Struttura: Radiologia Esempio
+Paziente: Carla Neri
+Codice fiscale: NRECRL49B47X000B
+Data di nascita: 07/02/1949
+Esame: Ecografia addome
+Data esame: 28/04/2025
+Medico radiologo: Dott.ssa Laura Esempio
+Firmato il: 28/04/2025 17:55
+
+TECNICA
+Proiezioni postero-anteriore e latero-laterale.
+
+REPERTI
+Pancreas e milza nella norma. Ili polmonari nei limiti. Cisti corticale del rene sinistro, invariata. Seni costofrenici liberi. Non si apprezzano lesioni focali epatiche. Colecisti distesa, senza calcoli. Sospetta immagine litiasica al tratto distale del coledoco.
+
+CONCLUSIONI
+Dilatazione del coledoco, da approfondire con TC. Nodulo polmonare destro stabile.

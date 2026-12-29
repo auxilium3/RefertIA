@@ -1,0 +1,206 @@
+{
+  "file": "08_tc-torace_2026-11-15.pdf",
+  "tipo": "IMAGING",
+  "esame": "TC torace",
+  "data_esame": "2026-11-15",
+  "autore": "Dott.ssa Laura Esempio",
+  "data_firma": "2026-11-15T12:15",
+  "frasi": [
+    {
+      "numero": 1,
+      "sezione": "TECNICA",
+      "testo": "Il sig. Mario Rossi, nato il 14/05/1958, è ricoverato presso il reparto richiedente.",
+      "copertura": "NON_CLINICA",
+      "motivo": "DATO_AMMINISTRATIVO",
+      "reperti": []
+    },
+    {
+      "numero": 2,
+      "sezione": "TECNICA",
+      "testo": "Esame eseguito senza mezzo di contrasto.",
+      "copertura": "NON_CLINICA",
+      "motivo": "TECNICA_ESAME",
+      "reperti": []
+    },
+    {
+      "numero": 3,
+      "sezione": "REPERTI",
+      "testo": "Nodulo di 6 mm al lobo superiore destro, invariato rispetto alla TC del 12/03/2026; si consiglia controllo a 12 mesi.",
+      "copertura": "COPERTA",
+      "motivo": null,
+      "reperti": [
+        {
+          "entita": "Nodulo di 6 mm",
+          "sede": "lobo superiore destro",
+          "polarita": "PRESENTE",
+          "certezza": "CERTO",
+          "confronto": "INVARIATO",
+          "data_confronto": "2026-03-12",
+          "follow_up": "controllo a 12 mesi",
+          "citazione": "Nodulo di 6 mm al lobo superiore destro, invariato rispetto alla TC del 12/03/2026; si consiglia controllo a 12 mesi",
+          "inizio_in_frase": 0,
+          "fine_in_frase": 116
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "sezione": "REPERTI",
+      "testo": "Area di consolidazione al lobo inferiore sinistro, compatibile con focolaio flogistico.",
+      "copertura": "COPERTA",
+      "motivo": null,
+      "reperti": [
+        {
+          "entita": "Area di consolidazione",
+          "sede": "lobo inferiore sinistro",
+          "polarita": "PRESENTE",
+          "certezza": "CERTO",
+          "confronto": null,
+          "data_confronto": null,
+          "follow_up": null,
+          "citazione": "Area di consolidazione al lobo inferiore sinistro, compatibile con focolaio flogistico",
+          "inizio_in_frase": 0,
+          "fine_in_frase": 86
+        },
+        {
+          "entita": "focolaio flogistico",
+          "sede": "lobo inferiore sinistro",
+          "polarita": "PRESENTE",
+          "certezza": "PROBABILE",
+          "confronto": null,
+          "data_confronto": null,
+          "follow_up": null,
+          "citazione": "Area di consolidazione al lobo inferiore sinistro, compatibile con focolaio flogistico",
+          "inizio_in_frase": 0,
+          "fine_in_frase": 86
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "sezione": "REPERTI",
+      "testo": "Versamento pleurico sinistro di 12 mm di spessore.",
+      "copertura": "COPERTA",
+      "motivo": null,
+      "reperti": [
+        {
+          "entita": "Versamento pleurico sinistro di 12 mm",
+          "sede": null,
+          "polarita": "PRESENTE",
+          "certezza": "CERTO",
+          "confronto": null,
+          "data_confronto": null,
+          "follow_up": null,
+          "citazione": "Versamento pleurico sinistro di 12 mm di spessore",
+          "inizio_in_frase": 0,
+          "fine_in_frase": 49
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "sezione": "REPERTI",
+      "testo": "Non si rilevano linfonodi ingranditi in sede mediastinica.",
+      "copertura": "COPERTA",
+      "motivo": null,
+      "reperti": [
+        {
+          "entita": "linfonodi ingranditi",
+          "sede": "sede mediastinica",
+          "polarita": "ASSENTE",
+          "certezza": "CERTO",
+          "confronto": null,
+          "data_confronto": null,
+          "follow_up": null,
+          "citazione": "Non si rilevano linfonodi ingranditi in sede mediastinica",
+          "inizio_in_frase": 0,
+          "fine_in_frase": 57
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "sezione": "CONCLUSIONI",
+      "testo": "Quadro compatibile con polmonite del lobo inferiore sinistro.",
+      "copertura": "COPERTA",
+      "motivo": null,
+      "reperti": [
+        {
+          "entita": "polmonite",
+          "sede": "lobo inferiore sinistro",
+          "polarita": "PRESENTE",
+          "certezza": "PROBABILE",
+          "confronto": null,
+          "data_confronto": null,
+          "follow_up": null,
+          "citazione": "Quadro compatibile con polmonite del lobo inferiore sinistro",
+          "inizio_in_frase": 0,
+          "fine_in_frase": 60
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "sezione": "CONCLUSIONI",
+      "testo": "Nodulo polmonare destro stabile.",
+      "copertura": "COPERTA",
+      "motivo": null,
+      "reperti": [
+        {
+          "entita": "Nodulo polmonare destro",
+          "sede": null,
+          "polarita": "PRESENTE",
+          "certezza": "CERTO",
+          "confronto": "INVARIATO",
+          "data_confronto": null,
+          "follow_up": null,
+          "citazione": "Nodulo polmonare destro stabile",
+          "inizio_in_frase": 0,
+          "fine_in_frase": 31
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "sezione": "CONCLUSIONI",
+      "testo": "Versamento pleurico sinistro di entità lieve.",
+      "copertura": "COPERTA",
+      "motivo": null,
+      "reperti": [
+        {
+          "entita": "Versamento pleurico sinistro",
+          "sede": null,
+          "polarita": "PRESENTE",
+          "certezza": "CERTO",
+          "confronto": null,
+          "data_confronto": null,
+          "follow_up": null,
+          "citazione": "Versamento pleurico sinistro di entità lieve",
+          "inizio_in_frase": 0,
+          "fine_in_frase": 44
+        }
+      ]
+    },
+    {
+      "numero": 10,
+      "sezione": "CONCLUSIONI",
+      "testo": "Si raccomanda controllo radiografico della polmonite a 30 giorni.",
+      "copertura": "COPERTA",
+      "motivo": null,
+      "reperti": [
+        {
+          "entita": "polmonite",
+          "sede": null,
+          "polarita": "PRESENTE",
+          "certezza": "CERTO",
+          "confronto": null,
+          "data_confronto": null,
+          "follow_up": "controllo radiografico a 30 giorni",
+          "citazione": "Si raccomanda controllo radiografico della polmonite a 30 giorni",
+          "inizio_in_frase": 0,
+          "fine_in_frase": 64
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+Nota: documento sintetico, dati inventati a scopo didattico
+Struttura: Radiologia Esempio
+Paziente: Mario Rossi
+Codice fiscale: RSSMRA58E14X000T
+Data di nascita: 14/05/1958
+Esame: RX torace
+Data esame: 14/11/2026
+Medico radiologo: Dott.ssa Laura Esempio
+Firmato il: 14/11/2026 10:20
+
+TECNICA
+Esame eseguito al letto del paziente in singola proiezione antero-posteriore.
+
+REPERTI
+Non si apprezzano lesioni pleuro-parenchimali a carattere di attività. Sfumato addensamento in sede basale sx., di dubbia interpretazione. Non si può escludere un piccolo versamento pleurico omolaterale. Ombra cardiaca ai limiti superiori della norma.
+
+CONCLUSIONI
+Addensamento basale sinistro meritevole di approfondimento con TC.

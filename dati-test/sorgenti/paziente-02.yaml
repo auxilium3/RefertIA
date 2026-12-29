@@ -1,0 +1,112 @@
+# Paziente A per lo studio con utenti: sei referti.
+id: paziente-02
+uso: studio-A
+anagrafica: { nome: Anna, cognome: Verdi, sesso: F, data_nascita: 1971-08-22 }
+imaging:
+- file: 02_rx-torace_2026-10-05.txt
+  esame: RX torace
+  data_esame: 2026-10-05
+  autore: "Dott.ssa Laura Esempio"
+  data_firma: "2026-10-05 09:50"
+  TECNICA:
+  - { t: "Proiezioni postero-anteriore e latero-laterale.", nc: TECNICA_ESAME }
+  REPERTI:
+  - { t: "Assenza di addensamenti parenchimali in atto.", r: [{ e: "addensamenti parenchimali", p: ASSENTE }] }
+  - { t: "Seni costofrenici liberi.", r: [{ e: "Seni costofrenici liberi" }] }
+  - { t: "Non evidente versamento pleurico.", r: [{ e: "versamento pleurico", p: ASSENTE }] }
+  - { t: "Cuore e mediastino nei limiti.", r: [{ e: "Cuore e mediastino nei limiti" }] }
+  CONCLUSIONI:
+  - { t: "Non alterazioni pleuro-parenchimali a focolaio.", r: [{ e: "alterazioni pleuro-parenchimali a focolaio", p: ASSENTE }] }
+- file: 03_ecografia-addome_2026-10-06.txt
+  esame: Ecografia addome
+  data_esame: 2026-10-06
+  autore: "Dott. Piero Esempio"
+  data_firma: "2026-10-06 10:35"
+  TECNICA:
+  - { t: "Esame eseguito a digiuno con sonda convex.", nc: TECNICA_ESAME }
+  REPERTI:
+  - t: "Colecisti distesa, con multipli calcoli, il maggiore di 14 mm."
+    r: [{ e: "Colecisti distesa" }, { e: "multipli calcoli, il maggiore di 14 mm", s: "Colecisti" }]
+  - { t: "Parete della colecisti ispessita, di 6 mm.", r: [{ e: "Parete della colecisti ispessita, di 6 mm" }] }
+  - { t: "Coledoco dilatato, con calibro di 9 mm (v.n. fino a 7 mm).", r: [{ e: "Coledoco dilatato, con calibro di 9 mm (v.n. fino a 7 mm)" }] }
+  - { t: "Sospetta immagine litiasica al tratto distale del coledoco.", r: [{ e: "immagine litiasica", s: "tratto distale del coledoco", c: POSSIBILE }] }
+  - t: "Fegato a ecostruttura disomogenea, come da steatosi."
+    r: [{ e: "Fegato a ecostruttura disomogenea" }, { e: "steatosi", s: "Fegato", c: PROBABILE }]
+  - { t: "Non si documentano lesioni focali epatiche.", r: [{ e: "lesioni focali epatiche", p: ASSENTE }] }
+  - t: "Milza nei limiti, pancreas mal esplorabile per meteorismo."
+    r: [{ e: "Milza nei limiti" }, { e: "pancreas mal esplorabile per meteorismo" }]
+  CONCLUSIONI:
+  - t: "Colelitiasi con segni ecografici riferibili a colecistite acuta."
+    r: [{ e: "Colelitiasi" }, { e: "colecistite acuta", c: PROBABILE }]
+  - { t: "Dilatazione del coledoco, da approfondire con TC.", r: [{ e: "Dilatazione del coledoco", f: "approfondimento con TC" }] }
+- file: 04_tc-addome_2026-10-09.pdf
+  esame: TC addome
+  data_esame: 2026-10-09
+  autore: "Dott.ssa Laura Esempio"
+  data_firma: "2026-10-09 17:20"
+  TECNICA:
+  - { t: "Esame eseguito dopo somministrazione di mezzo di contrasto in fase portale.", nc: TECNICA_ESAME }
+  REPERTI:
+  - { t: "Calcolo di 8 mm nel coledoco distale.", r: [{ e: "Calcolo di 8 mm", s: "coledoco distale" }] }
+  - t: "Dilatazione del coledoco, aumentata rispetto all'ecografia del 06/10/2026."
+    r: [{ e: "Dilatazione del coledoco", k: AUMENTATO, d: 2026-10-06 }]
+  - t: "Colecisti a pareti ispessite, con minima falda liquida pericolecistica."
+    r: [{ e: "Colecisti a pareti ispessite" }, { e: "falda liquida pericolecistica" }]
+  - { t: "Pancreas di morfologia conservata, senza segni di pancreatite.", r: [{ e: "Pancreas di morfologia conservata" }, { e: "pancreatite", p: ASSENTE }] }
+  - t: "Nodulo surrenalico sinistro di 15 mm, verosimilmente riferibile ad adenoma."
+    r: [{ e: "Nodulo surrenalico sinistro di 15 mm" }, { e: "adenoma", c: PROBABILE }]
+  - { t: "Non linfoadenopatie addominali.", r: [{ e: "linfoadenopatie addominali", p: ASSENTE }] }
+  CONCLUSIONI:
+  - { t: "Calcolosi del coledoco con dilatazione delle vie biliari.", r: [{ e: "Calcolosi del coledoco" }, { e: "dilatazione delle vie biliari" }] }
+  - { t: "Per il nodulo surrenalico sinistro si consiglia controllo a 12 mesi.", r: [{ e: "nodulo surrenalico sinistro", f: "controllo a 12 mesi" }] }
+- file: 06_ecografia-addome_2026-10-21.txt
+  esame: Ecografia addome
+  data_esame: 2026-10-21
+  autore: "Dott. Piero Esempio"
+  data_firma: "2026-10-21 11:10"
+  TECNICA:
+  - { t: "Esame eseguito con sonda convex.", nc: TECNICA_ESAME }
+  REPERTI:
+  - { t: "Esiti di colecistectomia.", r: [{ e: "Esiti di colecistectomia" }] }
+  - { t: "Coledoco di 6 mm, ridotto rispetto alla TC del 09/10/2026.", r: [{ e: "Coledoco di 6 mm", k: RIDOTTO, d: 2026-10-09 }] }
+  - { t: "Non calcoli residui nelle vie biliari.", r: [{ e: "calcoli residui", s: "vie biliari", p: ASSENTE }] }
+  - { t: "Piccola raccolta di 20 mm in loggia colecistica, di dubbio significato.", r: [{ e: "raccolta di 20 mm", s: "loggia colecistica", c: POSSIBILE }] }
+  - { t: "Fegato invariato rispetto al controllo precedente.", r: [{ e: "Fegato", k: INVARIATO }] }
+  CONCLUSIONI:
+  - { t: "Risolta la dilatazione delle vie biliari.", r: [{ e: "dilatazione delle vie biliari", p: ASSENTE, k: RISOLTO }] }
+  - { t: "Raccolta in loggia colecistica da rivalutare con ecografia a 15 giorni.", r: [{ e: "Raccolta", s: "loggia colecistica", f: "ecografia a 15 giorni" }] }
+laboratorio:
+- file: 01_laboratorio_2026-10-05.csv
+  modello: csv-virgola
+  laboratorio: Laboratorio Beta
+  data_esame: 2026-10-05
+  autore: "Dott.ssa Carla Esempio"
+  data_firma: "2026-10-05 12:30"
+  righe:
+  - ["Potassio", "4.1", "mmol/L", 3.5, 5.1, null]
+  - ["Creatinina", "0.80", "mg/dL", 0.57, 1.11, null]
+  - ["ALT", "212", "U/L", null, 45, H, { fuori: true }]
+  - ["AST", "148", "U/L", null, 35, H, { fuori: true }]
+  - ["Bilirubina totale", "3.4", "mg/dL", 0.3, 1.2, H, { fuori: true }]
+  - ["Proteina C reattiva", "64.0", "mg/L", null, 10.0, H, { fuori: true }]
+  - ["Emoglobina", "12.6", "g/dL", 12.0, 15.5, null]
+  - ["Leucociti", "13.9", "10^3/µL", 4.0, 11.0, H, { fuori: true }]
+  - ["Piastrine", "288", "10^3/µL", 150, 450, null]
+  - ["INR", "1.1", "INR", 0.8, 1.2, null]
+- file: 05_laboratorio_2026-10-20.csv
+  modello: csv-virgola
+  laboratorio: Laboratorio Beta
+  data_esame: 2026-10-20
+  autore: "Dott.ssa Carla Esempio"
+  data_firma: "2026-10-20 08:55"
+  righe:
+  - ["Potassio", "2.6", "mmol/L", 3.5, 5.1, L, { fuori: true, regole: [LAB-K-02] }]
+  - ["Sodio", "133", "mmol/L", 135, 145, L, { fuori: true }]
+  - ["Creatinina", "0.90", "mg/dL", 0.57, 1.11, null]
+  - ["ALT", "44", "U/L", null, 45, null]
+  - ["AST", "31", "U/L", null, 35, null]
+  - ["Bilirubina totale", "0.9", "mg/dL", 0.3, 1.2, null]
+  - ["Proteina C reattiva", "8.0", "mg/L", null, 10.0, null]
+  # Il calo di 2,4 g/dL supera la soglia di LAB-HB-V01, ma in 15 giorni: la regola non si applica.
+  - ["Emoglobina", "10.2", "g/dL", 12.0, 15.5, L, { fuori: true }]
+  - ["Leucociti", "7.6", "10^3/µL", 4.0, 11.0, null]

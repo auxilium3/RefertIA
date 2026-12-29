@@ -1,0 +1,18 @@
+Nota: documento sintetico, dati inventati a scopo didattico
+Struttura: Radiologia Esempio
+Paziente: Mario Rossi
+Codice fiscale: RSSMRA58E14X000T
+Data di nascita: 14/05/1958
+Esame: Ecografia renale
+Data esame: 14/11/2026
+Medico radiologo: Dott. Piero Esempio
+Firmato il: 14/11/2026 15:30
+
+TECNICA
+Esame eseguito con sonda convex.
+
+REPERTI
+Reni in sede, di dimensioni regolari. Idronefrosi di grado lieve a destra, di nuova comparsa rispetto alla TC del 12/09/2026. Cisti corticale del rene sinistro, invariata. Non si visualizzano calcoli nei tratti esplorabili. Vescica scarsamente distesa, non valutabile.
+
+CONCLUSIONI
+Lieve idronefrosi destra di nuova comparsa. Utile rivalutazione ecografica entro 7 giorni.

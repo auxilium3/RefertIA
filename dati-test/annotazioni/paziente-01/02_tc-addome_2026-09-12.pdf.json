@@ -1,0 +1,252 @@
+{
+  "file": "02_tc-addome_2026-09-12.pdf",
+  "tipo": "IMAGING",
+  "esame": "TC addome",
+  "data_esame": "2026-09-12",
+  "autore": "Dott. Piero Esempio",
+  "data_firma": "2026-09-12T16:05",
+  "frasi": [
+    {
+      "numero": 1,
+      "sezione": "TECNICA",
+      "testo": "Esame eseguito prima e dopo somministrazione di mezzo di contrasto iodato per via endovenosa.",
+      "copertura": "NON_CLINICA",
+      "motivo": "TECNICA_ESAME",
+      "reperti": []
+    },
+    {
+      "numero": 2,
+      "sezione": "REPERTI",
+      "testo": "Fegato di dimensioni regolari, a densità omogenea.",
+      "copertura": "COPERTA",
+      "motivo": null,
+      "reperti": [
+        {
+          "entita": "Fegato di dimensioni regolari",
+          "sede": null,
+          "polarita": "PRESENTE",
+          "certezza": "CERTO",
+          "confronto": null,
+          "data_confronto": null,
+          "follow_up": null,
+          "citazione": "Fegato di dimensioni regolari, a densità omogenea",
+          "inizio_in_frase": 0,
+          "fine_in_frase": 49
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "sezione": "REPERTI",
+      "testo": "Non si apprezzano lesioni focali epatiche.",
+      "copertura": "COPERTA",
+      "motivo": null,
+      "reperti": [
+        {
+          "entita": "lesioni focali epatiche",
+          "sede": null,
+          "polarita": "ASSENTE",
+          "certezza": "CERTO",
+          "confronto": null,
+          "data_confronto": null,
+          "follow_up": null,
+          "citazione": "Non si apprezzano lesioni focali epatiche",
+          "inizio_in_frase": 0,
+          "fine_in_frase": 41
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "sezione": "REPERTI",
+      "testo": "Colecisti distesa, priva di calcoli.",
+      "copertura": "COPERTA",
+      "motivo": null,
+      "reperti": [
+        {
+          "entita": "Colecisti distesa",
+          "sede": null,
+          "polarita": "PRESENTE",
+          "certezza": "CERTO",
+          "confronto": null,
+          "data_confronto": null,
+          "follow_up": null,
+          "citazione": "Colecisti distesa, priva di calcoli",
+          "inizio_in_frase": 0,
+          "fine_in_frase": 35
+        },
+        {
+          "entita": "calcoli",
+          "sede": "Colecisti",
+          "polarita": "ASSENTE",
+          "certezza": "CERTO",
+          "confronto": null,
+          "data_confronto": null,
+          "follow_up": null,
+          "citazione": "Colecisti distesa, priva di calcoli",
+          "inizio_in_frase": 0,
+          "fine_in_frase": 35
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "sezione": "REPERTI",
+      "testo": "Assenza di dilatazione delle vie biliari.",
+      "copertura": "COPERTA",
+      "motivo": null,
+      "reperti": [
+        {
+          "entita": "dilatazione delle vie biliari",
+          "sede": null,
+          "polarita": "ASSENTE",
+          "certezza": "CERTO",
+          "confronto": null,
+          "data_confronto": null,
+          "follow_up": null,
+          "citazione": "Assenza di dilatazione delle vie biliari",
+          "inizio_in_frase": 0,
+          "fine_in_frase": 40
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "sezione": "REPERTI",
+      "testo": "Pancreas e milza nella norma.",
+      "copertura": "COPERTA",
+      "motivo": null,
+      "reperti": [
+        {
+          "entita": "Pancreas e milza nella norma",
+          "sede": null,
+          "polarita": "PRESENTE",
+          "certezza": "CERTO",
+          "confronto": null,
+          "data_confronto": null,
+          "follow_up": null,
+          "citazione": "Pancreas e milza nella norma",
+          "inizio_in_frase": 0,
+          "fine_in_frase": 28
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "sezione": "REPERTI",
+      "testo": "Reni in sede, senza segni di idronefrosi.",
+      "copertura": "COPERTA",
+      "motivo": null,
+      "reperti": [
+        {
+          "entita": "Reni in sede",
+          "sede": null,
+          "polarita": "PRESENTE",
+          "certezza": "CERTO",
+          "confronto": null,
+          "data_confronto": null,
+          "follow_up": null,
+          "citazione": "Reni in sede, senza segni di idronefrosi",
+          "inizio_in_frase": 0,
+          "fine_in_frase": 40
+        },
+        {
+          "entita": "idronefrosi",
+          "sede": null,
+          "polarita": "ASSENTE",
+          "certezza": "CERTO",
+          "confronto": null,
+          "data_confronto": null,
+          "follow_up": null,
+          "citazione": "Reni in sede, senza segni di idronefrosi",
+          "inizio_in_frase": 0,
+          "fine_in_frase": 40
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "sezione": "REPERTI",
+      "testo": "Millimetrica cisti corticale al rene sinistro, di aspetto benigno.",
+      "copertura": "COPERTA",
+      "motivo": null,
+      "reperti": [
+        {
+          "entita": "cisti corticale",
+          "sede": "rene sinistro",
+          "polarita": "PRESENTE",
+          "certezza": "CERTO",
+          "confronto": null,
+          "data_confronto": null,
+          "follow_up": null,
+          "citazione": "Millimetrica cisti corticale al rene sinistro, di aspetto benigno",
+          "inizio_in_frase": 0,
+          "fine_in_frase": 65
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "sezione": "REPERTI",
+      "testo": "Non versamento libero in addome.",
+      "copertura": "COPERTA",
+      "motivo": null,
+      "reperti": [
+        {
+          "entita": "versamento libero",
+          "sede": "addome",
+          "polarita": "ASSENTE",
+          "certezza": "CERTO",
+          "confronto": null,
+          "data_confronto": null,
+          "follow_up": null,
+          "citazione": "Non versamento libero in addome",
+          "inizio_in_frase": 0,
+          "fine_in_frase": 31
+        }
+      ]
+    },
+    {
+      "numero": 10,
+      "sezione": "CONCLUSIONI",
+      "testo": "Assenza di lesioni focali sospette a carico degli organi addominali.",
+      "copertura": "COPERTA",
+      "motivo": null,
+      "reperti": [
+        {
+          "entita": "lesioni focali sospette",
+          "sede": "organi addominali",
+          "polarita": "ASSENTE",
+          "certezza": "CERTO",
+          "confronto": null,
+          "data_confronto": null,
+          "follow_up": null,
+          "citazione": "Assenza di lesioni focali sospette a carico degli organi addominali",
+          "inizio_in_frase": 0,
+          "fine_in_frase": 67
+        }
+      ]
+    },
+    {
+      "numero": 11,
+      "sezione": "CONCLUSIONI",
+      "testo": "Cisti corticale al rene sinistro.",
+      "copertura": "COPERTA",
+      "motivo": null,
+      "reperti": [
+        {
+          "entita": "Cisti corticale",
+          "sede": "rene sinistro",
+          "polarita": "PRESENTE",
+          "certezza": "CERTO",
+          "confronto": null,
+          "data_confronto": null,
+          "follow_up": null,
+          "citazione": "Cisti corticale al rene sinistro",
+          "inizio_in_frase": 0,
+          "fine_in_frase": 32
+        }
+      ]
+    }
+  ]
+}

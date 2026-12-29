@@ -1,0 +1,17 @@
+Nota;documento sintetico: dati inventati a scopo didattico
+Laboratorio;Laboratorio Alfa
+Paziente;Paola Gialli
+Codice fiscale;GLLPLA80A70X000Y
+Data di nascita;30/01/1980
+Data prelievo;02/11/2026
+Medico responsabile;Dott. Bruno Esempio
+Firmato il;02/11/2026 11:00
+
+Esame;Risultato;Unità;Intervallo di riferimento;Indicatore
+Leucociti;7,1;10^3/µL;4,0 - 10,0;;
+Parametro sperimentale X;12;U/L;10 - 20;
+Emoglobina;130;g/dL;12,0 - 16,0;H
+Potassio;4,5;mmol/L;3,0 - 6,0;
+Sodio;140;mmol/L;136 - 145;H
+Creatinina;0,8;mg/dL;0,5 - 0,9;
+Proteina C reattiva;< 0,5;mg/L;< 5,0;

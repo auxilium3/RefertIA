@@ -1,0 +1,29 @@
+{
+  "file": "03_unita-diversa-dalla-regola.csv",
+  "tipo": "LABORATORIO",
+  "modello": "csv-punto-e-virgola",
+  "laboratorio": "Laboratorio Alfa",
+  "requisito": "RF-GRA-04",
+  "data_esame": "2026-11-22",
+  "autore": "Dott. Bruno Esempio",
+  "data_firma": "2026-11-22T11:00",
+  "stato_atteso": "COMPLETATA",
+  "righe": [
+    {
+      "riga": 1,
+      "parametro": "Potassio",
+      "loinc": "2823-3",
+      "leggibile": true,
+      "operatore": null,
+      "valore": 6.9,
+      "unita": "mEq/L",
+      "range_min": 3.5,
+      "range_max": 5.0,
+      "indicatore": "H",
+      "fuori_intervallo": true,
+      "regole": [],
+      "controlli_falliti": [],
+      "unita_diversa_dalla_regola": true
+    }
+  ]
+}

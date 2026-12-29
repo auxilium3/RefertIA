@@ -1,0 +1,123 @@
+{
+  "file": "02_rx-torace_2026-09-02.txt",
+  "tipo": "IMAGING",
+  "esame": "RX torace",
+  "data_esame": "2026-09-02",
+  "autore": "Dott. Piero Esempio",
+  "data_firma": "2026-09-02T11:00",
+  "frasi": [
+    {
+      "numero": 1,
+      "sezione": "TECNICA",
+      "testo": "Proiezioni postero-anteriore e latero-laterale.",
+      "copertura": "NON_CLINICA",
+      "motivo": "TECNICA_ESAME",
+      "reperti": []
+    },
+    {
+      "numero": 2,
+      "sezione": "REPERTI",
+      "testo": "Formazione nodulare di 11 mm in campo medio destro.",
+      "copertura": "COPERTA",
+      "motivo": null,
+      "reperti": [
+        {
+          "entita": "Formazione nodulare di 11 mm",
+          "sede": "campo medio destro",
+          "polarita": "PRESENTE",
+          "certezza": "CERTO",
+          "confronto": null,
+          "data_confronto": null,
+          "follow_up": null,
+          "citazione": "Formazione nodulare di 11 mm in campo medio destro",
+          "inizio_in_frase": 0,
+          "fine_in_frase": 50
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "sezione": "REPERTI",
+      "testo": "Non versamento pleurico.",
+      "copertura": "COPERTA",
+      "motivo": null,
+      "reperti": [
+        {
+          "entita": "versamento pleurico",
+          "sede": null,
+          "polarita": "ASSENTE",
+          "certezza": "CERTO",
+          "confronto": null,
+          "data_confronto": null,
+          "follow_up": null,
+          "citazione": "Non versamento pleurico",
+          "inizio_in_frase": 0,
+          "fine_in_frase": 23
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "sezione": "REPERTI",
+      "testo": "Ili polmonari nei limiti.",
+      "copertura": "COPERTA",
+      "motivo": null,
+      "reperti": [
+        {
+          "entita": "Ili polmonari nei limiti",
+          "sede": null,
+          "polarita": "PRESENTE",
+          "certezza": "CERTO",
+          "confronto": null,
+          "data_confronto": null,
+          "follow_up": null,
+          "citazione": "Ili polmonari nei limiti",
+          "inizio_in_frase": 0,
+          "fine_in_frase": 24
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "sezione": "REPERTI",
+      "testo": "Cuore di dimensioni nei limiti.",
+      "copertura": "COPERTA",
+      "motivo": null,
+      "reperti": [
+        {
+          "entita": "Cuore di dimensioni nei limiti",
+          "sede": null,
+          "polarita": "PRESENTE",
+          "certezza": "CERTO",
+          "confronto": null,
+          "data_confronto": null,
+          "follow_up": null,
+          "citazione": "Cuore di dimensioni nei limiti",
+          "inizio_in_frase": 0,
+          "fine_in_frase": 30
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "sezione": "CONCLUSIONI",
+      "testo": "Nodulo polmonare destro da caratterizzare con TC del torace.",
+      "copertura": "COPERTA",
+      "motivo": null,
+      "reperti": [
+        {
+          "entita": "Nodulo polmonare destro",
+          "sede": null,
+          "polarita": "PRESENTE",
+          "certezza": "CERTO",
+          "confronto": null,
+          "data_confronto": null,
+          "follow_up": "TC del torace",
+          "citazione": "Nodulo polmonare destro da caratterizzare con TC del torace",
+          "inizio_in_frase": 0,
+          "fine_in_frase": 59
+        }
+      ]
+    }
+  ]
+}

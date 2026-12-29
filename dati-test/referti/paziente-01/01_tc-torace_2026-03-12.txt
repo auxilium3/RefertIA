@@ -1,0 +1,18 @@
+Nota: documento sintetico, dati inventati a scopo didattico
+Struttura: Radiologia Esempio
+Paziente: Mario Rossi
+Codice fiscale: RSSMRA58E14X000T
+Data di nascita: 14/05/1958
+Esame: TC torace
+Data esame: 12/03/2026
+Medico radiologo: Dott.ssa Laura Esempio
+Firmato il: 12/03/2026 11:40
+
+TECNICA
+Esame eseguito in condizioni basali, senza somministrazione di mezzo di contrasto. Ricostruzioni multiplanari sui piani assiale, coronale e sagittale.
+
+REPERTI
+Nodulo polmonare di 6 mm al lobo superiore destro, a margini regolari. Non si apprezzano addensamenti parenchimali né versamento pleurico. Trachea e bronchi principali pervi. Non linfonodi mediastinici ingranditi. Cuore di dimensioni nei limiti.
+
+CONCLUSIONI
+Nodulo polmonare di 6 mm al lobo superiore destro, di natura indeterminata. Si consiglia controllo TC del nodulo polmonare a 6 mesi.

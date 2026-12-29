@@ -1,0 +1,18 @@
+nota,documento sintetico: dati inventati a scopo didattico
+laboratorio,Laboratorio Beta
+paziente,Luca Bianchi
+codice_fiscale,BNCLCU65S03X000O
+data_nascita,1965-11-03
+data_prelievo,2026-09-06
+medico_responsabile,Dott.ssa Carla Esempio
+firmato_il,2026-09-06 07:50
+
+loinc,parametro,valore,unita,minimo,massimo,indicatore
+2823-3,Potassio,3.4,mmol/L,3.5,5.1,basso
+2951-2,Sodio,138,mmol/L,135,145,
+2160-0,Creatinina,1.30,mg/dL,0.72,1.25,alto
+1988-5,Proteina C reattiva,35.0,mg/L,,10.0,alto
+718-7,Emoglobina,6.8,g/dL,13.5,17.5,basso
+6690-2,Leucociti,9.8,10^3/µL,4.0,11.0,
+777-3,Piastrine,498,10^3/µL,150,450,alto
+6301-6,INR,1.1,INR,0.8,1.2,

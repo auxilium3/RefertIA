@@ -1,0 +1,96 @@
+[
+  {
+    "id": "paziente-01",
+    "uso": "demo",
+    "nome": "Mario",
+    "cognome": "Rossi",
+    "codice_fiscale": "RSSMRA58E14X000T",
+    "data_nascita": "1958-05-14",
+    "referti": [
+      "01_tc-torace_2026-03-12.txt",
+      "02_tc-addome_2026-09-12.pdf",
+      "03_laboratorio_2026-11-10.csv",
+      "04_laboratorio_2026-11-13.json",
+      "05_laboratorio_2026-11-14.pdf",
+      "06_rx-torace_2026-11-14.txt",
+      "07_ecografia-renale_2026-11-14.txt",
+      "08_tc-torace_2026-11-15.pdf"
+    ]
+  },
+  {
+    "id": "paziente-02",
+    "uso": "studio-A",
+    "nome": "Anna",
+    "cognome": "Verdi",
+    "codice_fiscale": "VRDNNA71M62X000J",
+    "data_nascita": "1971-08-22",
+    "referti": [
+      "01_laboratorio_2026-10-05.csv",
+      "02_rx-torace_2026-10-05.txt",
+      "03_ecografia-addome_2026-10-06.txt",
+      "04_tc-addome_2026-10-09.pdf",
+      "05_laboratorio_2026-10-20.csv",
+      "06_ecografia-addome_2026-10-21.txt"
+    ]
+  },
+  {
+    "id": "paziente-03",
+    "uso": "studio-B",
+    "nome": "Luca",
+    "cognome": "Bianchi",
+    "codice_fiscale": "BNCLCU65S03X000O",
+    "data_nascita": "1965-11-03",
+    "referti": [
+      "01_laboratorio_2026-09-02.csv",
+      "02_rx-torace_2026-09-02.txt",
+      "03_tc-addome_2026-09-04.pdf",
+      "04_tc-torace_2026-09-05.pdf",
+      "05_laboratorio_2026-09-06.csv",
+      "06_ecografia-addome_2026-09-18.txt"
+    ]
+  },
+  {
+    "id": "paziente-04",
+    "uso": "casi-limite",
+    "nome": "Paola",
+    "cognome": "Gialli",
+    "codice_fiscale": "GLLPLA80A70X000Y",
+    "data_nascita": "1980-01-30",
+    "referti": [
+      "01_controlli-L1-L5.csv",
+      "02_riga-illeggibile.csv",
+      "03_unita-diversa-dalla-regola.csv",
+      "04_colonne-non-previste.csv"
+    ]
+  },
+  {
+    "id": "paziente-05",
+    "uso": "prestazioni",
+    "nome": "Carla",
+    "cognome": "Neri",
+    "codice_fiscale": "NRECRL49B47X000B",
+    "data_nascita": "1949-02-07",
+    "referti": [
+      "01_laboratorio_2025-02-07.csv",
+      "02_tc-torace_2025-03-13.pdf",
+      "03_laboratorio_2025-04-04.csv",
+      "04_ecografia-addome_2025-04-28.txt",
+      "05_laboratorio_2025-05-22.pdf",
+      "06_tc-addome_2025-06-12.pdf",
+      "07_laboratorio_2025-07-12.json",
+      "08_tc-torace_2025-08-16.txt",
+      "09_laboratorio_2025-09-11.csv",
+      "10_ecografia-addome_2025-10-12.pdf",
+      "11_laboratorio_2025-11-02.csv",
+      "12_tc-torace_2025-11-26.txt",
+      "13_laboratorio_2025-12-18.csv",
+      "14_tc-torace_2026-01-12.pdf",
+      "15_laboratorio_2026-02-10.pdf",
+      "16_tc-addome_2026-03-14.txt",
+      "17_laboratorio_2026-04-04.json",
+      "18_ecografia-addome_2026-05-01.pdf",
+      "19_laboratorio_2026-05-22.csv",
+      "20_ecografia-addome_2026-06-13.txt"
+    ]
+  }
+]

@@ -1,0 +1,6 @@
+# Per generare e controllare i dati di prova
+PyYAML==6.0.3
+reportlab==5.1.3
+pdfplumber==0.11.11
+pydantic==2.13.5
+fhir.resources==8.4.0

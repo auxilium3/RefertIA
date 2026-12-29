@@ -1,0 +1,18 @@
+Nota: documento sintetico, dati inventati a scopo didattico
+Struttura: Radiologia Esempio
+Paziente: Carla Neri
+Codice fiscale: NRECRL49B47X000B
+Data di nascita: 07/02/1949
+Esame: TC torace
+Data esame: 16/08/2025
+Medico radiologo: Dott.ssa Laura Esempio
+Firmato il: 16/08/2025 09:52
+
+TECNICA
+Esame eseguito a digiuno con sonda convex.
+
+REPERTI
+Linfonodi pericolici aumentati di numero, il maggiore di 12 mm. Area di consolidazione al lobo inferiore sinistro, compatibile con focolaio flogistico. Ombra cardiaca ai limiti superiori della norma. Ili polmonari nei limiti. Colecisti a pareti ispessite, con minima falda liquida pericolecistica. Non si apprezzano addensamenti parenchimali né versamento pleurico. Fegato privo di lesioni secondarie.
+
+CONCLUSIONI
+Nodulo polmonare destro da caratterizzare con TC del torace. Risolta la dilatazione delle vie biliari.

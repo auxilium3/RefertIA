@@ -1,0 +1,18 @@
+Nota: documento sintetico, dati inventati a scopo didattico
+Struttura: Radiologia Esempio
+Paziente: Anna Verdi
+Codice fiscale: VRDNNA71M62X000J
+Data di nascita: 22/08/1971
+Esame: Ecografia addome
+Data esame: 06/10/2026
+Medico radiologo: Dott. Piero Esempio
+Firmato il: 06/10/2026 10:35
+
+TECNICA
+Esame eseguito a digiuno con sonda convex.
+
+REPERTI
+Colecisti distesa, con multipli calcoli, il maggiore di 14 mm. Parete della colecisti ispessita, di 6 mm. Coledoco dilatato, con calibro di 9 mm (v.n. fino a 7 mm). Sospetta immagine litiasica al tratto distale del coledoco. Fegato a ecostruttura disomogenea, come da steatosi. Non si documentano lesioni focali epatiche. Milza nei limiti, pancreas mal esplorabile per meteorismo.
+
+CONCLUSIONI
+Colelitiasi con segni ecografici riferibili a colecistite acuta. Dilatazione del coledoco, da approfondire con TC.

@@ -1,0 +1,185 @@
+{
+  "file": "01_tc-torace_2026-03-12.txt",
+  "tipo": "IMAGING",
+  "esame": "TC torace",
+  "data_esame": "2026-03-12",
+  "autore": "Dott.ssa Laura Esempio",
+  "data_firma": "2026-03-12T11:40",
+  "frasi": [
+    {
+      "numero": 1,
+      "sezione": "TECNICA",
+      "testo": "Esame eseguito in condizioni basali, senza somministrazione di mezzo di contrasto.",
+      "copertura": "NON_CLINICA",
+      "motivo": "TECNICA_ESAME",
+      "reperti": []
+    },
+    {
+      "numero": 2,
+      "sezione": "TECNICA",
+      "testo": "Ricostruzioni multiplanari sui piani assiale, coronale e sagittale.",
+      "copertura": "NON_CLINICA",
+      "motivo": "TECNICA_ESAME",
+      "reperti": []
+    },
+    {
+      "numero": 3,
+      "sezione": "REPERTI",
+      "testo": "Nodulo polmonare di 6 mm al lobo superiore destro, a margini regolari.",
+      "copertura": "COPERTA",
+      "motivo": null,
+      "reperti": [
+        {
+          "entita": "Nodulo polmonare di 6 mm",
+          "sede": "lobo superiore destro",
+          "polarita": "PRESENTE",
+          "certezza": "CERTO",
+          "confronto": null,
+          "data_confronto": null,
+          "follow_up": null,
+          "citazione": "Nodulo polmonare di 6 mm al lobo superiore destro, a margini regolari",
+          "inizio_in_frase": 0,
+          "fine_in_frase": 69
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "sezione": "REPERTI",
+      "testo": "Non si apprezzano addensamenti parenchimali né versamento pleurico.",
+      "copertura": "COPERTA",
+      "motivo": null,
+      "reperti": [
+        {
+          "entita": "addensamenti parenchimali",
+          "sede": null,
+          "polarita": "ASSENTE",
+          "certezza": "CERTO",
+          "confronto": null,
+          "data_confronto": null,
+          "follow_up": null,
+          "citazione": "Non si apprezzano addensamenti parenchimali né versamento pleurico",
+          "inizio_in_frase": 0,
+          "fine_in_frase": 66
+        },
+        {
+          "entita": "versamento pleurico",
+          "sede": null,
+          "polarita": "ASSENTE",
+          "certezza": "CERTO",
+          "confronto": null,
+          "data_confronto": null,
+          "follow_up": null,
+          "citazione": "Non si apprezzano addensamenti parenchimali né versamento pleurico",
+          "inizio_in_frase": 0,
+          "fine_in_frase": 66
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "sezione": "REPERTI",
+      "testo": "Trachea e bronchi principali pervi.",
+      "copertura": "COPERTA",
+      "motivo": null,
+      "reperti": [
+        {
+          "entita": "Trachea e bronchi principali pervi",
+          "sede": null,
+          "polarita": "PRESENTE",
+          "certezza": "CERTO",
+          "confronto": null,
+          "data_confronto": null,
+          "follow_up": null,
+          "citazione": "Trachea e bronchi principali pervi",
+          "inizio_in_frase": 0,
+          "fine_in_frase": 34
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "sezione": "REPERTI",
+      "testo": "Non linfonodi mediastinici ingranditi.",
+      "copertura": "COPERTA",
+      "motivo": null,
+      "reperti": [
+        {
+          "entita": "linfonodi mediastinici ingranditi",
+          "sede": null,
+          "polarita": "ASSENTE",
+          "certezza": "CERTO",
+          "confronto": null,
+          "data_confronto": null,
+          "follow_up": null,
+          "citazione": "Non linfonodi mediastinici ingranditi",
+          "inizio_in_frase": 0,
+          "fine_in_frase": 37
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "sezione": "REPERTI",
+      "testo": "Cuore di dimensioni nei limiti.",
+      "copertura": "COPERTA",
+      "motivo": null,
+      "reperti": [
+        {
+          "entita": "Cuore di dimensioni nei limiti",
+          "sede": null,
+          "polarita": "PRESENTE",
+          "certezza": "CERTO",
+          "confronto": null,
+          "data_confronto": null,
+          "follow_up": null,
+          "citazione": "Cuore di dimensioni nei limiti",
+          "inizio_in_frase": 0,
+          "fine_in_frase": 30
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "sezione": "CONCLUSIONI",
+      "testo": "Nodulo polmonare di 6 mm al lobo superiore destro, di natura indeterminata.",
+      "copertura": "COPERTA",
+      "motivo": null,
+      "reperti": [
+        {
+          "entita": "Nodulo polmonare di 6 mm",
+          "sede": "lobo superiore destro",
+          "polarita": "PRESENTE",
+          "certezza": "CERTO",
+          "confronto": null,
+          "data_confronto": null,
+          "follow_up": null,
+          "citazione": "Nodulo polmonare di 6 mm al lobo superiore destro, di natura indeterminata",
+          "inizio_in_frase": 0,
+          "fine_in_frase": 74
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "sezione": "CONCLUSIONI",
+      "testo": "Si consiglia controllo TC del nodulo polmonare a 6 mesi.",
+      "copertura": "COPERTA",
+      "motivo": null,
+      "reperti": [
+        {
+          "entita": "nodulo polmonare",
+          "sede": null,
+          "polarita": "PRESENTE",
+          "certezza": "CERTO",
+          "confronto": null,
+          "data_confronto": null,
+          "follow_up": "controllo TC a 6 mesi",
+          "citazione": "Si consiglia controllo TC del nodulo polmonare a 6 mesi",
+          "inizio_in_frase": 0,
+          "fine_in_frase": 55
+        }
+      ]
+    }
+  ]
+}

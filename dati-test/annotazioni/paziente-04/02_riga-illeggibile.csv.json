@@ -1,0 +1,61 @@
+{
+  "file": "02_riga-illeggibile.csv",
+  "tipo": "LABORATORIO",
+  "modello": "csv-punto-e-virgola",
+  "laboratorio": "Laboratorio Alfa",
+  "requisito": "RF-LAB-02",
+  "data_esame": "2026-11-12",
+  "autore": "Dott. Bruno Esempio",
+  "data_firma": "2026-11-12T11:00",
+  "stato_atteso": "COMPLETATA",
+  "righe": [
+    {
+      "riga": 1,
+      "parametro": "Potassio",
+      "loinc": "2823-3",
+      "leggibile": true,
+      "operatore": null,
+      "valore": 4.2,
+      "unita": "mmol/L",
+      "range_min": 3.5,
+      "range_max": 5.0,
+      "indicatore": null,
+      "fuori_intervallo": false,
+      "regole": [],
+      "controlli_falliti": [],
+      "unita_diversa_dalla_regola": false
+    },
+    {
+      "riga": 2,
+      "parametro": "Piastrine",
+      "loinc": "777-3",
+      "leggibile": false,
+      "operatore": null,
+      "valore": null,
+      "unita": "10^3/µL",
+      "range_min": 150,
+      "range_max": 400,
+      "indicatore": null,
+      "fuori_intervallo": false,
+      "regole": [],
+      "controlli_falliti": [],
+      "unita_diversa_dalla_regola": false
+    },
+    {
+      "riga": 3,
+      "parametro": "Emoglobina",
+      "loinc": "718-7",
+      "leggibile": true,
+      "operatore": null,
+      "valore": 13.1,
+      "unita": "g/dL",
+      "range_min": 12.0,
+      "range_max": 16.0,
+      "indicatore": null,
+      "fuori_intervallo": false,
+      "regole": [],
+      "controlli_falliti": [],
+      "unita_diversa_dalla_regola": false
+    }
+  ]
+}

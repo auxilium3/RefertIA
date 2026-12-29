@@ -1,0 +1,206 @@
+{
+  "file": "03_tc-addome_2026-09-04.pdf",
+  "tipo": "IMAGING",
+  "esame": "TC addome",
+  "data_esame": "2026-09-04",
+  "autore": "Dott.ssa Laura Esempio",
+  "data_firma": "2026-09-04T15:45",
+  "frasi": [
+    {
+      "numero": 1,
+      "sezione": "TECNICA",
+      "testo": "Il sig. Luca Bianchi, nato il 03/11/1965, è ricoverato presso il reparto richiedente.",
+      "copertura": "NON_CLINICA",
+      "motivo": "DATO_AMMINISTRATIVO",
+      "reperti": []
+    },
+    {
+      "numero": 2,
+      "sezione": "TECNICA",
+      "testo": "Esame eseguito prima e dopo somministrazione di mezzo di contrasto per via endovenosa.",
+      "copertura": "NON_CLINICA",
+      "motivo": "TECNICA_ESAME",
+      "reperti": []
+    },
+    {
+      "numero": 3,
+      "sezione": "REPERTI",
+      "testo": "Ispessimento parietale del colon ascendente, esteso per 45 mm.",
+      "copertura": "COPERTA",
+      "motivo": null,
+      "reperti": [
+        {
+          "entita": "Ispessimento parietale del colon ascendente, esteso per 45 mm",
+          "sede": null,
+          "polarita": "PRESENTE",
+          "certezza": "CERTO",
+          "confronto": null,
+          "data_confronto": null,
+          "follow_up": null,
+          "citazione": "Ispessimento parietale del colon ascendente, esteso per 45 mm",
+          "inizio_in_frase": 0,
+          "fine_in_frase": 61
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "sezione": "REPERTI",
+      "testo": "Linfonodi pericolici aumentati di numero, il maggiore di 12 mm.",
+      "copertura": "COPERTA",
+      "motivo": null,
+      "reperti": [
+        {
+          "entita": "Linfonodi pericolici aumentati di numero, il maggiore di 12 mm",
+          "sede": null,
+          "polarita": "PRESENTE",
+          "certezza": "CERTO",
+          "confronto": null,
+          "data_confronto": null,
+          "follow_up": null,
+          "citazione": "Linfonodi pericolici aumentati di numero, il maggiore di 12 mm",
+          "inizio_in_frase": 0,
+          "fine_in_frase": 62
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "sezione": "REPERTI",
+      "testo": "Fegato privo di lesioni secondarie.",
+      "copertura": "COPERTA",
+      "motivo": null,
+      "reperti": [
+        {
+          "entita": "lesioni secondarie",
+          "sede": "Fegato",
+          "polarita": "ASSENTE",
+          "certezza": "CERTO",
+          "confronto": null,
+          "data_confronto": null,
+          "follow_up": null,
+          "citazione": "Fegato privo di lesioni secondarie",
+          "inizio_in_frase": 0,
+          "fine_in_frase": 34
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "sezione": "REPERTI",
+      "testo": "Non si apprezza versamento ascitico.",
+      "copertura": "COPERTA",
+      "motivo": null,
+      "reperti": [
+        {
+          "entita": "versamento ascitico",
+          "sede": null,
+          "polarita": "ASSENTE",
+          "certezza": "CERTO",
+          "confronto": null,
+          "data_confronto": null,
+          "follow_up": null,
+          "citazione": "Non si apprezza versamento ascitico",
+          "inizio_in_frase": 0,
+          "fine_in_frase": 35
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "sezione": "REPERTI",
+      "testo": "Calcolo di 4 mm al rene dx., non ostruente.",
+      "copertura": "COPERTA",
+      "motivo": null,
+      "reperti": [
+        {
+          "entita": "Calcolo di 4 mm",
+          "sede": "rene dx.",
+          "polarita": "PRESENTE",
+          "certezza": "CERTO",
+          "confronto": null,
+          "data_confronto": null,
+          "follow_up": null,
+          "citazione": "Calcolo di 4 mm al rene dx., non ostruente",
+          "inizio_in_frase": 0,
+          "fine_in_frase": 42
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "sezione": "REPERTI",
+      "testo": "Pancreas e milza nella norma.",
+      "copertura": "COPERTA",
+      "motivo": null,
+      "reperti": [
+        {
+          "entita": "Pancreas e milza nella norma",
+          "sede": null,
+          "polarita": "PRESENTE",
+          "certezza": "CERTO",
+          "confronto": null,
+          "data_confronto": null,
+          "follow_up": null,
+          "citazione": "Pancreas e milza nella norma",
+          "inizio_in_frase": 0,
+          "fine_in_frase": 28
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "sezione": "CONCLUSIONI",
+      "testo": "Ispessimento del colon ascendente, sospetto per neoplasia.",
+      "copertura": "COPERTA",
+      "motivo": null,
+      "reperti": [
+        {
+          "entita": "Ispessimento del colon ascendente",
+          "sede": null,
+          "polarita": "PRESENTE",
+          "certezza": "CERTO",
+          "confronto": null,
+          "data_confronto": null,
+          "follow_up": null,
+          "citazione": "Ispessimento del colon ascendente, sospetto per neoplasia",
+          "inizio_in_frase": 0,
+          "fine_in_frase": 57
+        },
+        {
+          "entita": "neoplasia",
+          "sede": "colon ascendente",
+          "polarita": "PRESENTE",
+          "certezza": "POSSIBILE",
+          "confronto": null,
+          "data_confronto": null,
+          "follow_up": null,
+          "citazione": "Ispessimento del colon ascendente, sospetto per neoplasia",
+          "inizio_in_frase": 0,
+          "fine_in_frase": 57
+        }
+      ]
+    },
+    {
+      "numero": 10,
+      "sezione": "CONCLUSIONI",
+      "testo": "Necessaria colonscopia con biopsia.",
+      "copertura": "COPERTA",
+      "motivo": null,
+      "reperti": [
+        {
+          "entita": "colonscopia con biopsia",
+          "sede": null,
+          "polarita": "PRESENTE",
+          "certezza": "CERTO",
+          "confronto": null,
+          "data_confronto": null,
+          "follow_up": "colonscopia con biopsia",
+          "citazione": "Necessaria colonscopia con biopsia",
+          "inizio_in_frase": 0,
+          "fine_in_frase": 34
+        }
+      ]
+    }
+  ]
+}

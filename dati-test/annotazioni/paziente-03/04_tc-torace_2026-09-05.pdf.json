@@ -1,0 +1,165 @@
+{
+  "file": "04_tc-torace_2026-09-05.pdf",
+  "tipo": "IMAGING",
+  "esame": "TC torace",
+  "data_esame": "2026-09-05",
+  "autore": "Dott. Piero Esempio",
+  "data_firma": "2026-09-05T10:25",
+  "frasi": [
+    {
+      "numero": 1,
+      "sezione": "TECNICA",
+      "testo": "Esame eseguito dopo somministrazione di mezzo di contrasto.",
+      "copertura": "NON_CLINICA",
+      "motivo": "TECNICA_ESAME",
+      "reperti": []
+    },
+    {
+      "numero": 2,
+      "sezione": "REPERTI",
+      "testo": "Nodulo di 11 mm al lobo medio, a margini spiculati.",
+      "copertura": "COPERTA",
+      "motivo": null,
+      "reperti": [
+        {
+          "entita": "Nodulo di 11 mm",
+          "sede": "lobo medio",
+          "polarita": "PRESENTE",
+          "certezza": "CERTO",
+          "confronto": null,
+          "data_confronto": null,
+          "follow_up": null,
+          "citazione": "Nodulo di 11 mm al lobo medio, a margini spiculati",
+          "inizio_in_frase": 0,
+          "fine_in_frase": 50
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "sezione": "REPERTI",
+      "testo": "Non si può escludere la natura secondaria del nodulo.",
+      "copertura": "COPERTA",
+      "motivo": null,
+      "reperti": [
+        {
+          "entita": "natura secondaria del nodulo",
+          "sede": null,
+          "polarita": "PRESENTE",
+          "certezza": "POSSIBILE",
+          "confronto": null,
+          "data_confronto": null,
+          "follow_up": null,
+          "citazione": "Non si può escludere la natura secondaria del nodulo",
+          "inizio_in_frase": 0,
+          "fine_in_frase": 52
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "sezione": "REPERTI",
+      "testo": "Assenza di linfoadenopatie ilari e mediastiniche.",
+      "copertura": "COPERTA",
+      "motivo": null,
+      "reperti": [
+        {
+          "entita": "linfoadenopatie ilari e mediastiniche",
+          "sede": null,
+          "polarita": "ASSENTE",
+          "certezza": "CERTO",
+          "confronto": null,
+          "data_confronto": null,
+          "follow_up": null,
+          "citazione": "Assenza di linfoadenopatie ilari e mediastiniche",
+          "inizio_in_frase": 0,
+          "fine_in_frase": 48
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "sezione": "REPERTI",
+      "testo": "Enfisema centrolobulare di grado lieve.",
+      "copertura": "COPERTA",
+      "motivo": null,
+      "reperti": [
+        {
+          "entita": "Enfisema centrolobulare di grado lieve",
+          "sede": null,
+          "polarita": "PRESENTE",
+          "certezza": "CERTO",
+          "confronto": null,
+          "data_confronto": null,
+          "follow_up": null,
+          "citazione": "Enfisema centrolobulare di grado lieve",
+          "inizio_in_frase": 0,
+          "fine_in_frase": 38
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "sezione": "REPERTI",
+      "testo": "Non trombi nelle arterie polmonari principali.",
+      "copertura": "COPERTA",
+      "motivo": null,
+      "reperti": [
+        {
+          "entita": "trombi",
+          "sede": "arterie polmonari principali",
+          "polarita": "ASSENTE",
+          "certezza": "CERTO",
+          "confronto": null,
+          "data_confronto": null,
+          "follow_up": null,
+          "citazione": "Non trombi nelle arterie polmonari principali",
+          "inizio_in_frase": 0,
+          "fine_in_frase": 45
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "sezione": "CONCLUSIONI",
+      "testo": "Nodulo del lobo medio di 11 mm, invariato rispetto alla radiografia del 02/09/2026.",
+      "copertura": "COPERTA",
+      "motivo": null,
+      "reperti": [
+        {
+          "entita": "Nodulo del lobo medio di 11 mm",
+          "sede": null,
+          "polarita": "PRESENTE",
+          "certezza": "CERTO",
+          "confronto": "INVARIATO",
+          "data_confronto": "2026-09-02",
+          "follow_up": null,
+          "citazione": "Nodulo del lobo medio di 11 mm, invariato rispetto alla radiografia del 02/09/2026",
+          "inizio_in_frase": 0,
+          "fine_in_frase": 82
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "sezione": "CONCLUSIONI",
+      "testo": "Indicato controllo TC del nodulo a 3 mesi.",
+      "copertura": "COPERTA",
+      "motivo": null,
+      "reperti": [
+        {
+          "entita": "nodulo",
+          "sede": null,
+          "polarita": "PRESENTE",
+          "certezza": "CERTO",
+          "confronto": null,
+          "data_confronto": null,
+          "follow_up": "controllo TC a 3 mesi",
+          "citazione": "Indicato controllo TC del nodulo a 3 mesi",
+          "inizio_in_frase": 0,
+          "fine_in_frase": 41
+        }
+      ]
+    }
+  ]
+}

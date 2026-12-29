@@ -1,0 +1,18 @@
+Nota: documento sintetico, dati inventati a scopo didattico
+Struttura: Radiologia Esempio
+Paziente: Carla Neri
+Codice fiscale: NRECRL49B47X000B
+Data di nascita: 07/02/1949
+Esame: Ecografia addome
+Data esame: 13/06/2026
+Medico radiologo: Dott.ssa Laura Esempio
+Firmato il: 13/06/2026 15:44
+
+TECNICA
+Esame eseguito al letto del paziente in singola proiezione antero-posteriore.
+
+REPERTI
+Non linfonodi mediastinici ingranditi. Assenza di linfoadenopatie ilari e mediastiniche. Non si apprezzano lesioni focali epatiche. Non si può escludere un piccolo versamento pleurico omolaterale. Possibile lesione secondaria. Non versamento libero in addome. Non si documentano lesioni focali epatiche.
+
+CONCLUSIONI
+Addensamento basale sinistro meritevole di approfondimento con TC. Si consiglia controllo TC del nodulo polmonare a 6 mesi.

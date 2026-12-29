@@ -1,0 +1,12 @@
+Nota;documento sintetico: dati inventati a scopo didattico
+Laboratorio;Laboratorio Alfa
+Paziente;Paola Gialli
+Codice fiscale;GLLPLA80A70X000Y
+Data di nascita;30/01/1980
+Data prelievo;02/12/2026
+Medico responsabile;Dott. Bruno Esempio
+Firmato il;02/12/2026 11:00
+
+Esame;Intervallo di riferimento;Risultato;Indicatore;Unità
+Potassio;3,5 - 5,0;4,3;;mmol/L
+Sodio;136 - 145;141;;mmol/L

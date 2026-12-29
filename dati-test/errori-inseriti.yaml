@@ -1,0 +1,19 @@
+# Errori inseriti di proposito nelle risposte registrate, per la demo e per lo studio con utenti
+# (DP, lacuna G5). I pazienti A e B dello studio hanno quattro errori ciascuno, degli stessi tipi.
+# modifica: attributi sbagliati; ometti: il reperto non viene restituito.
+paziente-01/06_rx-torace_2026-11-14.txt:
+  - { frase: 2, entita: "lesioni pleuro-parenchimali", modifica: { polarita: PRESENTE }, tipo: negazione invertita, atteso: V3 }
+paziente-01/08_tc-torace_2026-11-15.pdf:
+  - { frase: 9, entita: "Versamento pleurico sinistro", ometti: true, tipo: reperto omesso, atteso: copertura }
+paziente-02/03_ecografia-addome_2026-10-06.txt:
+  - { frase: 7, entita: "lesioni focali epatiche", modifica: { polarita: PRESENTE }, tipo: negazione invertita, atteso: V3 }
+  - { frase: 5, entita: "immagine litiasica", modifica: { certezza: CERTO }, tipo: incertezza persa, atteso: V3 }
+paziente-02/04_tc-addome_2026-10-09.pdf:
+  - { frase: 2, entita: "Calcolo di 8 mm", modifica: { sede: "coledoco prossimale" }, tipo: sede sbagliata, atteso: V2 }
+  - { frase: 9, entita: "nodulo surrenalico sinistro", ometti: true, tipo: follow-up omesso, atteso: copertura }
+paziente-03/03_tc-addome_2026-09-04.pdf:
+  - { frase: 7, entita: "Calcolo di 4 mm", modifica: { sede: "rene sx." }, tipo: sede sbagliata, atteso: V2 }
+  - { frase: 9, entita: "neoplasia", modifica: { certezza: CERTO }, tipo: incertezza persa, atteso: V3 }
+paziente-03/04_tc-torace_2026-09-05.pdf:
+  - { frase: 4, entita: "linfoadenopatie ilari e mediastiniche", modifica: { polarita: PRESENTE }, tipo: negazione invertita, atteso: V3 }
+  - { frase: 8, entita: "nodulo", ometti: true, tipo: follow-up omesso, atteso: copertura }

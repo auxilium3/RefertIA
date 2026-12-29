@@ -1,0 +1,255 @@
+{
+  "file": "03_ecografia-addome_2026-10-06.txt",
+  "tipo": "IMAGING",
+  "esame": "Ecografia addome",
+  "data_esame": "2026-10-06",
+  "autore": "Dott. Piero Esempio",
+  "data_firma": "2026-10-06T10:35",
+  "frasi": [
+    {
+      "numero": 1,
+      "sezione": "TECNICA",
+      "testo": "Esame eseguito a digiuno con sonda convex.",
+      "copertura": "NON_CLINICA",
+      "motivo": "TECNICA_ESAME",
+      "reperti": []
+    },
+    {
+      "numero": 2,
+      "sezione": "REPERTI",
+      "testo": "Colecisti distesa, con multipli calcoli, il maggiore di 14 mm.",
+      "copertura": "COPERTA",
+      "motivo": null,
+      "reperti": [
+        {
+          "entita": "Colecisti distesa",
+          "sede": null,
+          "polarita": "PRESENTE",
+          "certezza": "CERTO",
+          "confronto": null,
+          "data_confronto": null,
+          "follow_up": null,
+          "citazione": "Colecisti distesa, con multipli calcoli, il maggiore di 14 mm",
+          "inizio_in_frase": 0,
+          "fine_in_frase": 61
+        },
+        {
+          "entita": "multipli calcoli, il maggiore di 14 mm",
+          "sede": "Colecisti",
+          "polarita": "PRESENTE",
+          "certezza": "CERTO",
+          "confronto": null,
+          "data_confronto": null,
+          "follow_up": null,
+          "citazione": "Colecisti distesa, con multipli calcoli, il maggiore di 14 mm",
+          "inizio_in_frase": 0,
+          "fine_in_frase": 61
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "sezione": "REPERTI",
+      "testo": "Parete della colecisti ispessita, di 6 mm.",
+      "copertura": "COPERTA",
+      "motivo": null,
+      "reperti": [
+        {
+          "entita": "Parete della colecisti ispessita, di 6 mm",
+          "sede": null,
+          "polarita": "PRESENTE",
+          "certezza": "CERTO",
+          "confronto": null,
+          "data_confronto": null,
+          "follow_up": null,
+          "citazione": "Parete della colecisti ispessita, di 6 mm",
+          "inizio_in_frase": 0,
+          "fine_in_frase": 41
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "sezione": "REPERTI",
+      "testo": "Coledoco dilatato, con calibro di 9 mm (v.n. fino a 7 mm).",
+      "copertura": "COPERTA",
+      "motivo": null,
+      "reperti": [
+        {
+          "entita": "Coledoco dilatato, con calibro di 9 mm (v.n. fino a 7 mm)",
+          "sede": null,
+          "polarita": "PRESENTE",
+          "certezza": "CERTO",
+          "confronto": null,
+          "data_confronto": null,
+          "follow_up": null,
+          "citazione": "Coledoco dilatato, con calibro di 9 mm (v.n. fino a 7 mm)",
+          "inizio_in_frase": 0,
+          "fine_in_frase": 57
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "sezione": "REPERTI",
+      "testo": "Sospetta immagine litiasica al tratto distale del coledoco.",
+      "copertura": "COPERTA",
+      "motivo": null,
+      "reperti": [
+        {
+          "entita": "immagine litiasica",
+          "sede": "tratto distale del coledoco",
+          "polarita": "PRESENTE",
+          "certezza": "POSSIBILE",
+          "confronto": null,
+          "data_confronto": null,
+          "follow_up": null,
+          "citazione": "Sospetta immagine litiasica al tratto distale del coledoco",
+          "inizio_in_frase": 0,
+          "fine_in_frase": 58
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "sezione": "REPERTI",
+      "testo": "Fegato a ecostruttura disomogenea, come da steatosi.",
+      "copertura": "COPERTA",
+      "motivo": null,
+      "reperti": [
+        {
+          "entita": "Fegato a ecostruttura disomogenea",
+          "sede": null,
+          "polarita": "PRESENTE",
+          "certezza": "CERTO",
+          "confronto": null,
+          "data_confronto": null,
+          "follow_up": null,
+          "citazione": "Fegato a ecostruttura disomogenea, come da steatosi",
+          "inizio_in_frase": 0,
+          "fine_in_frase": 51
+        },
+        {
+          "entita": "steatosi",
+          "sede": "Fegato",
+          "polarita": "PRESENTE",
+          "certezza": "PROBABILE",
+          "confronto": null,
+          "data_confronto": null,
+          "follow_up": null,
+          "citazione": "Fegato a ecostruttura disomogenea, come da steatosi",
+          "inizio_in_frase": 0,
+          "fine_in_frase": 51
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "sezione": "REPERTI",
+      "testo": "Non si documentano lesioni focali epatiche.",
+      "copertura": "COPERTA",
+      "motivo": null,
+      "reperti": [
+        {
+          "entita": "lesioni focali epatiche",
+          "sede": null,
+          "polarita": "ASSENTE",
+          "certezza": "CERTO",
+          "confronto": null,
+          "data_confronto": null,
+          "follow_up": null,
+          "citazione": "Non si documentano lesioni focali epatiche",
+          "inizio_in_frase": 0,
+          "fine_in_frase": 42
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "sezione": "REPERTI",
+      "testo": "Milza nei limiti, pancreas mal esplorabile per meteorismo.",
+      "copertura": "COPERTA",
+      "motivo": null,
+      "reperti": [
+        {
+          "entita": "Milza nei limiti",
+          "sede": null,
+          "polarita": "PRESENTE",
+          "certezza": "CERTO",
+          "confronto": null,
+          "data_confronto": null,
+          "follow_up": null,
+          "citazione": "Milza nei limiti, pancreas mal esplorabile per meteorismo",
+          "inizio_in_frase": 0,
+          "fine_in_frase": 57
+        },
+        {
+          "entita": "pancreas mal esplorabile per meteorismo",
+          "sede": null,
+          "polarita": "PRESENTE",
+          "certezza": "CERTO",
+          "confronto": null,
+          "data_confronto": null,
+          "follow_up": null,
+          "citazione": "Milza nei limiti, pancreas mal esplorabile per meteorismo",
+          "inizio_in_frase": 0,
+          "fine_in_frase": 57
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "sezione": "CONCLUSIONI",
+      "testo": "Colelitiasi con segni ecografici riferibili a colecistite acuta.",
+      "copertura": "COPERTA",
+      "motivo": null,
+      "reperti": [
+        {
+          "entita": "Colelitiasi",
+          "sede": null,
+          "polarita": "PRESENTE",
+          "certezza": "CERTO",
+          "confronto": null,
+          "data_confronto": null,
+          "follow_up": null,
+          "citazione": "Colelitiasi con segni ecografici riferibili a colecistite acuta",
+          "inizio_in_frase": 0,
+          "fine_in_frase": 63
+        },
+        {
+          "entita": "colecistite acuta",
+          "sede": null,
+          "polarita": "PRESENTE",
+          "certezza": "PROBABILE",
+          "confronto": null,
+          "data_confronto": null,
+          "follow_up": null,
+          "citazione": "Colelitiasi con segni ecografici riferibili a colecistite acuta",
+          "inizio_in_frase": 0,
+          "fine_in_frase": 63
+        }
+      ]
+    },
+    {
+      "numero": 10,
+      "sezione": "CONCLUSIONI",
+      "testo": "Dilatazione del coledoco, da approfondire con TC.",
+      "copertura": "COPERTA",
+      "motivo": null,
+      "reperti": [
+        {
+          "entita": "Dilatazione del coledoco",
+          "sede": null,
+          "polarita": "PRESENTE",
+          "certezza": "CERTO",
+          "confronto": null,
+          "data_confronto": null,
+          "follow_up": "approfondimento con TC",
+          "citazione": "Dilatazione del coledoco, da approfondire con TC",
+          "inizio_in_frase": 0,
+          "fine_in_frase": 48
+        }
+      ]
+    }
+  ]
+}
