@@ -1,0 +1,24 @@
+Uscita di «npm run tempi», eseguito il 29/12/2026 sul ThinkPad T14 Gen 2 (macchina di riferimento) con
+ELABORAZIONI=5, RIPETIZIONI=1, IA_ADATTATORE=groq e modello openai/gpt-oss-120b, piano gratuito.
+
+Vale per RNF-PRE-01: il limite di 120 s è superato in tutte le 5 elaborazioni, che terminano senza referti in
+errore. Le operazioni dell'interfaccia sono misurate una sola volta; per RNF-PRE-02 vale la prova con 20 ripetizioni
+(tempi-2026-12-29-thinkpad.txt).
+
+Elaborazione 1 di 5: 204.4 s, referti in errore 0
+Elaborazione 2 di 5: 152.7 s, referti in errore 0
+Elaborazione 3 di 5: 157.5 s, referti in errore 0
+Elaborazione 4 di 5: 158.3 s, referti in errore 0
+Elaborazione 5 di 5: 152.6 s, referti in errore 0
+
+┌─────────┬─────────────────────────────────────┬────────┬────────────┬────────────┬───────────┬────────────────┐
+│ (index) │ operazione                          │ misure │ mediana_ms │ massimo_ms │ limite_ms │ esito          │
+├─────────┼─────────────────────────────────────┼────────┼────────────┼────────────┼───────────┼────────────────┤
+│ 0       │ 'elaborazione di 20 referti'        │ 5      │ 157473     │ 204446     │ 120000    │ 'NON superato' │
+│ 1       │ 'vista del paziente'                │ 1      │ 678        │ 678        │ 1000      │ 'superato'     │
+│ 2       │ 'referto con la fonte evidenziata'  │ 1      │ 109        │ 109        │ 1000      │ 'superato'     │
+│ 3       │ 'coda di revisione'                 │ 1      │ 937        │ 937        │ 1000      │ 'superato'     │
+│ 4       │ 'registrazione di una decisione'    │ 1      │ 840        │ 840        │ 1000      │ 'superato'     │
+│ 5       │ 'risposta alla richiesta di import' │ 1      │ 184        │ 184        │ 1000      │ 'superato'     │
+└─────────┴─────────────────────────────────────┴────────┴────────────┴────────────┴───────────┴────────────────┘
+Computer: 11th Gen Intel(R) Core(TM) i5-1145G7 @ 2.60GHz, 16 GB

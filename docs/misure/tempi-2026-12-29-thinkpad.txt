@@ -1,0 +1,18 @@
+Uscita di «npm run tempi», eseguito il 29/12/2026 sul ThinkPad T14 Gen 2 (macchina di riferimento) con
+ELABORAZIONI=1 e IA_ADATTATORE=registrato.
+
+Le cinque operazioni dell'interfaccia non dipendono dall'IA e valgono per RNF-PRE-02. La riga «elaborazione di 20
+referti» usa risposte già pronte: NON misura l'IA e non vale per RNF-PRE-01.
+
+┌─────────┬─────────────────────────────────────┬────────┬────────────┬────────────┬───────────┬────────────┐
+│ (index) │ operazione                          │ misure │ mediana_ms │ massimo_ms │ limite_ms │ esito      │
+├─────────┼─────────────────────────────────────┼────────┼────────────┼────────────┼───────────┼────────────┤
+│ 0       │ 'elaborazione di 20 referti'        │ 1      │ 2844       │ 2844       │ 120000    │ 'superato' │
+│ 1       │ 'vista del paziente'                │ 20     │ 353        │ 478        │ 1000      │ 'superato' │
+│ 2       │ 'referto con la fonte evidenziata'  │ 20     │ 75.5       │ 150        │ 1000      │ 'superato' │
+│ 3       │ 'coda di revisione'                 │ 20     │ 284.5      │ 309        │ 1000      │ 'superato' │
+│ 4       │ 'registrazione di una decisione'    │ 20     │ 339        │ 470        │ 1000      │ 'superato' │
+│ 5       │ 'risposta alla richiesta di import' │ 20     │ 52         │ 117        │ 1000      │ 'superato' │
+└─────────┴─────────────────────────────────────┴────────┴────────────┴────────────┴───────────┴────────────┘
+Adattatore «registrato»: per RNF-PRE-01 vale solo la misura con IA_ADATTATORE=api.
+Computer: 11th Gen Intel(R) Core(TM) i5-1145G7 @ 2.60GHz, 16 GB

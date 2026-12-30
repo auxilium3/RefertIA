@@ -1,0 +1,54 @@
+Uscita di strumenti/valuta_modello.py, eseguito il 29/12/2026 con IA_ADATTATORE=groq (una sola esecuzione).
+Prompt di estrazione versione 1.1, lessico versione 1.2.
+
+Modello: openai/gpt-oss-120b
+Referti 13 su 13, frasi 109, reperti annotati 107
+
+Reperti annotati trovati (completezza)   104/107 (97,2%)
+Reperti restituiti corretti (precisione) 104/108 (96,3%)
+  polarita         giusta/o in 104/104 (100,0%)
+  certezza         giusta/o in 100/104 (96,2%)
+  confronto        giusta/o in 103/104 (99,0%)
+  data_confronto   giusta/o in 104/104 (100,0%)
+  sede             giusta/o in 85/104 (81,7%)
+Citazioni assenti dalla frase            1/108 (0,9%)
+Risposte fuori schema                    0
+Errori in frasi segnalate dai controlli  12/34 (35,3%)
+Frasi senza errori segnalate lo stesso   2/79 (2,5%)
+Tempo per referto                        medio 12.0 s, massimo 21.4 s (attese del servizio comprese)
+
+Errori, da controllare a mano (una formulazione diversa può essere accettabile):
+- paziente-01/01_tc-torace_2026-03-12.txt, frase 8: sede di «Nodulo polmonare di 6 mm»: atteso lobo superiore destro, restituito None | frase NON segnalata
+- paziente-01/02_tc-addome_2026-09-12.pdf, frase 4: omesso «calcoli» | frase NON segnalata
+- paziente-01/02_tc-addome_2026-09-12.pdf, frase 6: in più «milza nella norma» | frase segnalata
+- paziente-01/02_tc-addome_2026-09-12.pdf, frase 7: omesso «idronefrosi» | frase NON segnalata
+- paziente-01/02_tc-addome_2026-09-12.pdf, frase 9: sede di «versamento libero»: atteso addome, restituito None | frase NON segnalata
+- paziente-01/02_tc-addome_2026-09-12.pdf, frase 10: sede di «lesioni focali sospette»: atteso organi addominali, restituito None | frase NON segnalata
+- paziente-01/07_ecografia-renale_2026-11-14.txt, frase 3: sede di «Idronefrosi di grado lieve»: atteso destra, restituito None | frase NON segnalata
+- paziente-01/07_ecografia-renale_2026-11-14.txt, frase 4: sede di «Cisti corticale»: atteso rene sinistro, restituito None | frase NON segnalata
+- paziente-01/07_ecografia-renale_2026-11-14.txt, frase 6: in più «Vescica non valutabile» | frase NON segnalata
+- paziente-01/08_tc-torace_2026-11-15.pdf, frase 4: sede di «focolaio flogistico»: atteso lobo inferiore sinistro, restituito None | frase NON segnalata
+- paziente-01/08_tc-torace_2026-11-15.pdf, frase 4: sede di «Area di consolidazione»: atteso lobo inferiore sinistro, restituito None | frase NON segnalata
+- paziente-01/08_tc-torace_2026-11-15.pdf, frase 6: sede di «linfonodi ingranditi»: atteso sede mediastinica, restituito mediastinica | frase NON segnalata
+- paziente-01/08_tc-torace_2026-11-15.pdf, frase 7: sede di «polmonite»: atteso lobo inferiore sinistro, restituito None | frase NON segnalata
+- paziente-01/08_tc-torace_2026-11-15.pdf, frase 8: confronto di «Nodulo polmonare destro»: atteso INVARIATO, restituito None | frase segnalata
+- paziente-01/08_tc-torace_2026-11-15.pdf, frase 10: follow_up di «polmonite»: atteso controllo radiografico a 30 giorni, restituito None | frase segnalata
+- paziente-02/03_ecografia-addome_2026-10-06.txt, frase 2: sede di «multipli calcoli, il maggiore di 14 mm»: atteso Colecisti, restituito None | frase NON segnalata
+- paziente-02/03_ecografia-addome_2026-10-06.txt, frase 3: sede di «Parete della colecisti ispessita, di 6 mm»: atteso None, restituito colecisti | frase NON segnalata
+- paziente-02/03_ecografia-addome_2026-10-06.txt, frase 4: sede di «Coledoco dilatato, con calibro di 9 mm (v.n. fino a 7 mm)»: atteso None, restituito coledoco | frase segnalata
+- paziente-02/03_ecografia-addome_2026-10-06.txt, frase 7: sede di «lesioni focali epatiche»: atteso None, restituito fegato | frase NON segnalata
+- paziente-02/03_ecografia-addome_2026-10-06.txt, frase 8: sede di «pancreas mal esplorabile per meteorismo»: atteso None, restituito pancreas | frase NON segnalata
+- paziente-02/04_tc-addome_2026-10-09.pdf, frase 6: omesso «adenoma» | frase segnalata
+- paziente-02/04_tc-addome_2026-10-09.pdf, frase 6: certezza di «Nodulo surrenalico sinistro di 15 mm»: atteso CERTO, restituito PROBABILE | frase segnalata
+- paziente-02/06_ecografia-addome_2026-10-21.txt, frase 4: sede di «calcoli residui»: atteso vie biliari, restituito None | frase NON segnalata
+- paziente-02/06_ecografia-addome_2026-10-21.txt, frase 5: certezza di «raccolta di 20 mm»: atteso POSSIBILE, restituito CERTO | frase segnalata
+- paziente-02/06_ecografia-addome_2026-10-21.txt, frase 8: sede di «Raccolta»: atteso loggia colecistica, restituito None | frase NON segnalata
+- paziente-03/03_tc-addome_2026-09-04.pdf, frase 8: in più «milza» | frase NON segnalata
+- paziente-03/03_tc-addome_2026-09-04.pdf, frase 9: certezza di «Ispessimento del colon ascendente»: atteso CERTO, restituito PROBABILE | frase segnalata
+- paziente-03/03_tc-addome_2026-09-04.pdf, frase 9: certezza di «neoplasia»: atteso POSSIBILE, restituito PROBABILE | frase segnalata
+- paziente-03/03_tc-addome_2026-09-04.pdf, frase 9: sede di «neoplasia»: atteso colon ascendente, restituito None | frase segnalata
+- paziente-03/03_tc-addome_2026-09-04.pdf, frase 10: follow_up di «colonscopia con biopsia»: atteso colonscopia con biopsia, restituito None | frase segnalata
+- paziente-03/04_tc-torace_2026-09-05.pdf, frase 4: in più «linfoadenopatie mediastiniche» | frase NON segnalata
+- paziente-03/04_tc-torace_2026-09-05.pdf, frase 6: sede di «trombi»: atteso arterie polmonari principali, restituito None | frase NON segnalata
+- paziente-03/04_tc-torace_2026-09-05.pdf, frase 7: sede di «Nodulo del lobo medio di 11 mm»: atteso None, restituito lobo medio | frase NON segnalata
+- paziente-03/06_ecografia-addome_2026-09-18.txt, frase 8: follow_up di «RM del fegato con mezzo di contrasto»: atteso RM del fegato con mezzo di contrasto, restituito None | frase segnalata
