@@ -1,0 +1,99 @@
+codice;titolo;priorita;verifica
+RF-AUT-01;Accesso autenticato;M;T
+RF-AUT-02;Permessi per ruolo;M;T
+RF-AUT-03;Creazione degli account;M;T
+RF-AUT-04;Disattivazione degli account;S;T
+RF-AUT-05;Cambio della password (aggiunto dopo la SR);S;T
+RF-AUT-06;Attesa dopo accessi sbagliati (aggiunto dopo la SR);S;T
+RF-PAZ-01;Registrazione di un paziente (aggiunto dopo la SR);S;T
+RF-PAZ-02;Modifica dei dati di un paziente (aggiunto dopo la SR);S;T
+RF-PAZ-03;Eliminazione e ripristino di un paziente (aggiunto dopo la SR);S;T
+RF-IMP-01;Import multiplo;M;T
+RF-IMP-02;Formati ammessi;M;T
+RF-IMP-03;Impronta di integrità;M;T
+RF-IMP-04;Controllo di integrità;M;T
+RF-IMP-05;Avvio automatico;M;T
+RF-IMP-06;Referto tolto dal fascicolo (aggiunto dopo la SR);S;T
+RF-IMP-07;Identità del paziente e doppioni (aggiunto dopo la SR);S;T
+RF-IMP-08;Dati del referto cercati in tutto il file (aggiunto dopo la SR);S;T
+RF-LAB-01;Lettura delle righe;M;T
+RF-LAB-02;Completezza della lettura;M;T
+RF-LAB-03;Formato non riconosciuto;M;T
+RF-LAB-04;Controlli di validità;M;T
+RF-GRA-01;Valore fuori intervallo;M;T
+RF-GRA-02;Valore critico solo da regola;M;T
+RF-GRA-03;Regola visibile;M;T
+RF-GRA-04;Unità non corrispondente;M;T
+RF-GRA-05;Variazione rilevante;S;T
+RF-GRA-06;Proposta di una regola;S;T
+RF-GRA-07;Approvazione di una regola;S;T
+RF-GRA-08;Versioni immutabili;S;T
+RF-GRA-09;Anteprima di una regola (aggiunto dopo la SR);S;T
+RF-EST-01;Suddivisione in frasi;M;T
+RF-EST-02;Reperti con citazione;M;T
+RF-EST-03;Attributi del reperto;M;T
+RF-EST-04;Frasi non cliniche;M;T
+RF-EST-05;Risposta non valida;M;T
+RF-VER-01;Esistenza (V1);M;T
+RF-VER-02;Attribuzione dell'entità (V2);M;T
+RF-VER-03;Esame di confronto (V2);S;T
+RF-VER-04;Interpretazione (V3);M;T
+RF-VER-05;Discordanza affiancata;M;T
+RF-COP-01;Stato di copertura;M;T
+RF-COP-02;Limiti alla classificazione;M;T
+RF-COP-03;Copertura visibile;M;T
+RF-SIN-01;Sintesi strutturata;M;T
+RF-SIN-02;Sezioni della sintesi;M;I
+RF-SIN-03;Righe a modello fisso;M;T
+RF-SIN-04;Sintesi non verificata;M;T
+RF-SIN-05;Copia nel diario clinico;M;T
+RF-SIN-06;Sintesi obsoleta;M;T
+RF-SIN-07;Sintesi discorsiva;C;T
+RF-SIN-08;Frasi discorsive controllate;C;T
+RF-SIN-09;Stampa della sintesi (aggiunto dopo la SR);C;T
+RF-REV-01;Coda di revisione;M;T
+RF-REV-02;Ordine della coda;M;T
+RF-REV-03;Vista affiancata;M;T
+RF-REV-04;Decisione esplicita;M;T
+RF-REV-05;Nessuna decisione cumulativa;M;I
+RF-REV-06;Correzione di un dato;M;T
+RF-REV-07;Aggiunta di un dato;S;T
+RF-REV-08;Conferma della sintesi;M;T
+RF-REV-09;Scarto della sintesi;M;T
+RF-REV-10;Decisione precedente visibile (aggiunto dopo la SR);S;T
+RF-AUD-01;Registrazione delle decisioni;M;T
+RF-AUD-02;Registrazione delle altre azioni;M;T
+RF-AUD-03;Consultazione del registro;S;T
+RF-AUD-04;Indicatori di revisione;C;T
+RF-CON-01;Vista del paziente;M;T
+RF-CON-02;Accesso alla fonte;M;T
+RF-CON-03;Origine e verifiche del dato;M;T
+RF-CON-04;Andamento di un parametro;S;T
+RF-CON-05;Elenco dei follow-up;S;T
+RNF-PRE-01;Tempo di elaborazione;M;T
+RNF-PRE-02;Tempo di risposta;M;T
+RNF-USA-01;Soddisfazione degli utenti;S;T
+RNF-USA-02;Fonte a un'azione;M;I
+RNF-AFF-01;Guasto del servizio IA;M;T
+RNF-AFF-02;Isolamento dei referti;M;T
+RNF-AFF-03;Conferma atomica;M;T
+RNF-SEC-01;Password (riservatezza);M;I
+RNF-SEC-02;Canale cifrato (riservatezza);M;T
+RNF-SEC-03;Scadenza della sessione (autenticità);M;T
+RNF-SEC-04;Permessi sul server (riservatezza);M;T
+RNF-SEC-05;Originali invariati (integrità);M;T
+RNF-SEC-06;Registro immodificabile (integrità, non ripudio);M;T
+RNF-SEC-07;Elaborazioni ricostruibili (responsabilità);M;A
+RNF-PRI-01;Solo dati non reali;M;I
+RNF-PRI-02;Pseudonimizzazione;M;T
+RNF-PRI-03;Minimizzazione;M;I
+RNF-PRI-04;Log senza dati clinici;M;T
+RNF-SAF-01;Attributi sempre visibili;M;I
+RNF-SAF-02;Nessuna indicazione clinica;M;I
+RNF-SAF-03;Avviso di prototipo;M;I
+RNF-MAN-01;Adattatore IA sostituibile;M;T
+RNF-MAN-02;Configurazione versionata;M;T
+RNF-MAN-03;Dominio testabile;M;T
+RNF-FLE-01;Avvio con un comando;M;T
+RNF-FLE-02;Browser supportati;S;T
+RNF-COM-01;Standard sanitari;M;T
