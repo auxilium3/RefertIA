@@ -1,0 +1,169 @@
+# Liste di espressioni dell'analizzatore a regole (DP 6.7, RF-VER-04), ispirate a NegEx e ConText.
+# - direzione: dove si trova l'entità rispetto all'espressione
+#   (avanti = dopo, indietro = prima, entrambe).
+# - finestra: numero massimo di parole tra l'espressione e l'entità.
+# - Le pseudo-negazioni si valutano per prime: "consumano" il loro "non".
+# - A parità di posizione vince l'espressione più lunga.
+# - L'effetto si ferma ai terminatori.
+versione: "1.1"
+pseudo_negazione:
+  - { espressione: "non si può escludere", direzione: avanti, finestra: 6, categoria: incertezza, valore: possibile }
+  - { espressione: "non si possono escludere", direzione: avanti, finestra: 6, categoria: incertezza, valore: possibile }
+  - { espressione: "non è possibile escludere", direzione: avanti, finestra: 6, categoria: incertezza, valore: possibile }
+  - { espressione: "non escludibile", direzione: indietro, finestra: 5, categoria: incertezza, valore: possibile }
+  - { espressione: "non si esclude", direzione: avanti, finestra: 6, categoria: incertezza, valore: possibile }
+  - { espressione: "non si escludono", direzione: avanti, finestra: 6, categoria: incertezza, valore: possibile }
+  - { espressione: "non è escluso", direzione: avanti, finestra: 6, categoria: incertezza, valore: possibile }
+  - { espressione: "non è esclusa", direzione: avanti, finestra: 6, categoria: incertezza, valore: possibile }
+negazione:
+  - { espressione: "non si apprezzano", direzione: avanti, finestra: 6 }
+  - { espressione: "non si apprezza", direzione: avanti, finestra: 6 }
+  - { espressione: "non si rilevano", direzione: avanti, finestra: 6 }
+  - { espressione: "non si rileva", direzione: avanti, finestra: 6 }
+  - { espressione: "non si osservano", direzione: avanti, finestra: 6 }
+  - { espressione: "non si osserva", direzione: avanti, finestra: 6 }
+  - { espressione: "non si visualizzano", direzione: avanti, finestra: 6 }
+  - { espressione: "non si visualizza", direzione: avanti, finestra: 6 }
+  - { espressione: "non si documentano", direzione: avanti, finestra: 6 }
+  - { espressione: "non si documenta", direzione: avanti, finestra: 6 }
+  - { espressione: "non evidenza di", direzione: avanti, finestra: 5 }
+  - { espressione: "assenza di", direzione: avanti, finestra: 5 }
+  - { espressione: "assenti", direzione: entrambe, finestra: 4 }
+  - { espressione: "assente", direzione: entrambe, finestra: 4 }
+  - { espressione: "senza segni di", direzione: avanti, finestra: 5 }
+  - { espressione: "senza evidenza di", direzione: avanti, finestra: 5 }
+  - { espressione: "senza", direzione: avanti, finestra: 4 }
+  - { espressione: "privo di", direzione: avanti, finestra: 5 }
+  - { espressione: "priva di", direzione: avanti, finestra: 5 }
+  - { espressione: "privi di", direzione: avanti, finestra: 5 }
+  - { espressione: "prive di", direzione: avanti, finestra: 5 }
+  - { espressione: "non evidenti", direzione: entrambe, finestra: 4 }
+  - { espressione: "non evidente", direzione: entrambe, finestra: 4 }
+  - { espressione: "non rilevabili", direzione: indietro, finestra: 4 }
+  - { espressione: "non rilevabile", direzione: indietro, finestra: 4 }
+  - { espressione: "negativo per", direzione: avanti, finestra: 6 }
+  - { espressione: "negativa per", direzione: avanti, finestra: 6 }
+  - { espressione: "si esclude", direzione: avanti, finestra: 5 }
+  - { espressione: "si escludono", direzione: avanti, finestra: 5 }
+  - { espressione: "non", direzione: avanti, finestra: 2 }
+  - { espressione: "né", direzione: avanti, finestra: 4 }
+incertezza:
+  - { espressione: "compatibile con", direzione: avanti, finestra: 6, valore: probabile }
+  - { espressione: "compatibili con", direzione: avanti, finestra: 6, valore: probabile }
+  - { espressione: "verosimilmente riferibile a", direzione: avanti, finestra: 6, valore: probabile }
+  - { espressione: "verosimilmente riferibile ad", direzione: avanti, finestra: 6, valore: probabile }
+  - { espressione: "riferibile a", direzione: avanti, finestra: 6, valore: probabile }
+  - { espressione: "riferibile ad", direzione: avanti, finestra: 6, valore: probabile }
+  - { espressione: "riferibili a", direzione: avanti, finestra: 6, valore: probabile }
+  - { espressione: "riferibili ad", direzione: avanti, finestra: 6, valore: probabile }
+  - { espressione: "suggestivo di", direzione: avanti, finestra: 6, valore: probabile }
+  - { espressione: "suggestiva di", direzione: avanti, finestra: 6, valore: probabile }
+  - { espressione: "come da", direzione: avanti, finestra: 5, valore: probabile }
+  - { espressione: "verosimile", direzione: avanti, finestra: 5, valore: probabile }
+  - { espressione: "probabile", direzione: avanti, finestra: 5, valore: probabile }
+  - { espressione: "probabili", direzione: avanti, finestra: 5, valore: probabile }
+  - { espressione: "sospetto per", direzione: avanti, finestra: 5, valore: possibile }
+  - { espressione: "sospetta per", direzione: avanti, finestra: 5, valore: possibile }
+  - { espressione: "sospetto", direzione: avanti, finestra: 3, valore: possibile }
+  - { espressione: "sospetta", direzione: avanti, finestra: 3, valore: possibile }
+  - { espressione: "possibile", direzione: avanti, finestra: 4, valore: possibile }
+  - { espressione: "possibili", direzione: avanti, finestra: 4, valore: possibile }
+  - { espressione: "di dubbia interpretazione", direzione: indietro, finestra: 8, valore: possibile }
+  - { espressione: "di dubbio significato", direzione: indietro, finestra: 8, valore: possibile }
+  - { espressione: "dubbio", direzione: entrambe, finestra: 3, valore: possibile }
+  - { espressione: "dubbia", direzione: entrambe, finestra: 3, valore: possibile }
+confronto:           # senza direzione: vale per i reperti della stessa parte di frase
+  - { espressione: "di nuova comparsa", valore: nuovo }
+  - { espressione: "di nuovo riscontro", valore: nuovo }
+  - { espressione: "nuova", valore: nuovo }
+  - { espressione: "nuovo", valore: nuovo }
+  - { espressione: "non precedentemente documentato", valore: nuovo }
+  - { espressione: "invariato", valore: invariato }
+  - { espressione: "invariata", valore: invariato }
+  - { espressione: "invariati", valore: invariato }
+  - { espressione: "invariate", valore: invariato }
+  - { espressione: "stabile", valore: invariato }
+  - { espressione: "stabili", valore: invariato }
+  - { espressione: "stazionario", valore: invariato }
+  - { espressione: "stazionaria", valore: invariato }
+  - { espressione: "stazionari", valore: invariato }
+  - { espressione: "stazionarie", valore: invariato }
+  - { espressione: "aumentato rispetto a", valore: aumentato }
+  - { espressione: "aumentata rispetto a", valore: aumentato }
+  - { espressione: "aumentati rispetto a", valore: aumentato }
+  - { espressione: "aumentate rispetto a", valore: aumentato }
+  - { espressione: "in aumento", valore: aumentato }
+  - { espressione: "ridotto rispetto a", valore: ridotto }
+  - { espressione: "ridotta rispetto a", valore: ridotto }
+  - { espressione: "ridotti rispetto a", valore: ridotto }
+  - { espressione: "ridotte rispetto a", valore: ridotto }
+  - { espressione: "in riduzione", valore: ridotto }
+  - { espressione: "in incremento", valore: aumentato }
+  - { espressione: "in regressione", valore: ridotto }
+  # Un reperto risolto non c'è più: la polarità attesa è "assente".
+  - { espressione: "risolto", valore: risolto, polarita: assente }
+  - { espressione: "risolta", valore: risolto, polarita: assente }
+  - { espressione: "non più apprezzabile", valore: risolto, polarita: assente }
+# "rispetto a" vale anche con la preposizione articolata.
+varianti_a: ["a", "al", "allo", "alla", "all'", "ai", "agli", "alle"]
+raccomandazione:
+  - { espressione: "si consiglia" }
+  - { espressione: "si raccomanda" }
+  - { espressione: "si suggerisce" }
+  - { espressione: "indicato controllo" }
+  - { espressione: "indicata" }
+  - { espressione: "necessaria" }
+  - { espressione: "necessario" }
+  - { espressione: "utile rivalutazione" }
+  - { espressione: "utile controllo" }
+  - { espressione: "meritevole di approfondimento" }
+  - { espressione: "da approfondire con" }
+  - { espressione: "da caratterizzare con" }
+  - { espressione: "da rivalutare" }
+# Fuori dalla sezione Tecnica una frase può dirsi non clinica solo se contiene una di queste espressioni.
+non_cliniche: ["esame eseguito", "indagine eseguita", "esame condotto", "esame limitato", "esame confrontato",
+  "mezzo di contrasto", "mdc", "proiezioni", "ricostruzioni", "scansioni", "sonda", "tecnica", "sequenze",
+  "non disponibili esami precedenti", "non sono disponibili esami precedenti", "nessun esame precedente disponibile",
+  "è ricoverato", "è ricoverata", "si ringrazia", "cordiali saluti", "distinti saluti", "firmato", "struttura",
+  "documento sintetico", "pagina"]
+terminatori: ["ma", "tuttavia", "mentre", ";"]
+# Controlli sulla sintesi discorsiva (RF-SIN-08): S5 gravità, S6 andamento, S7 aggiunte del modello.
+termini_gravita: ["critico", "critica", "critici", "critiche", "grave", "gravi", "severo", "severa",
+  "urgente", "urgenti", "urgenza", "allarmante", "allarmanti", "pericoloso", "pericolosa"]
+direzione:           # S2: un valore basso non può essere descritto come alto, e viceversa
+  H: ["alto", "alta", "alti", "alte", "elevato", "elevata", "elevati", "elevate"]
+  L: ["basso", "bassa", "bassi", "basse"]
+andamento:
+  aumentato: ["peggiorato", "peggiorata", "in peggioramento", "in aumento", "aumentato", "aumentata", "in crescita", "salito", "salita"]
+  ridotto: ["migliorato", "migliorata", "in miglioramento", "in riduzione", "ridotto", "ridotta", "in calo", "sceso", "scesa"]
+  invariato: ["stabile", "stabili", "invariato", "invariata", "invariati", "invariate"]
+# S7: terapie, cause e giudizi rassicuranti. Una frase che ne contiene uno assente dalle sue righe è scartata.
+termini_vietati: ["terapia", "terapie", "terapeutico", "terapeutica", "trattamento", "trattamenti", "trattare", "trattato",
+  "farmaco", "farmaci", "farmacologico", "farmacologica", "antibiotico", "antibiotici", "antibiotica", "insulina",
+  "somministrare", "somministrazione", "dose", "dosaggio", "intervento chirurgico", "chirurgia", "ricovero", "dimissione",
+  "dovuto", "dovuta", "dovuti", "dovute", "causato", "causata", "causati", "causate", "a causa", "provocato", "provocata",
+  "conseguenza", "conseguente", "secondario a", "secondaria a", "secondari a", "per insufficienza", "da insufficienza",
+  "benigno", "benigna", "benigni", "benigne", "maligno", "maligna", "maligni", "maligne", "normale", "normali",
+  "nella norma", "senza rilievo", "non preoccupante", "non preoccupanti", "rassicurante", "rassicuranti", "trascurabile",
+  "trascurabili", "irrilevante", "irrilevanti", "innocuo", "innocua", "buona salute", "buone condizioni", "diagnosi di",
+  "prognosi"]
+numeri_in_lettere: ["due", "tre", "quattro", "cinque", "sei", "sette", "otto", "nove", "dieci", "undici", "dodici", "tredici",
+  "quattordici", "quindici", "sedici", "diciassette", "diciotto", "diciannove", "venti", "trenta", "quaranta", "cinquanta",
+  "sessanta", "settanta", "ottanta", "novanta", "cento"]
+# Parole che servono a costruire la frase. Le altre, se non vengono dai dati, si mostrano sottolineate.
+parole_di_collegamento: ["sono", "stato", "stata", "stati", "state", "viene", "vengono", "risulta", "risultano", "mostra",
+  "mostrano", "descrive", "descrivono", "descritto", "descritta", "descritti", "descritte", "evidenzia", "evidenziano",
+  "documenta", "documentano", "rileva", "rilevano", "riporta", "riportano", "segnala", "segnalano", "indica", "indicano",
+  "conferma", "confermano", "osserva", "osservano", "nota", "notano", "presenta", "presentano", "presente", "presenti",
+  "presenza", "assenza", "assente", "assenti", "esame", "esami", "referto", "referti", "prelievo", "prelievi", "valore",
+  "valori", "reperto", "reperti", "laboratorio", "stesso", "stessa", "stessi", "stesse", "anche", "inoltre", "invece",
+  "mentre", "infine", "nello", "nella", "nelle", "negli", "dello", "della", "delle", "degli", "dell", "allo", "alla",
+  "alle", "agli", "dalla", "dalle", "sulla", "sulle", "come", "così", "altri", "altre", "altro", "altra", "seguenti",
+  "seguente", "consigliato", "consigliata", "consigliati", "consigliate", "consiglia", "consigliano", "raccomandato",
+  "raccomandata", "raccomandati", "raccomandate", "raccomanda", "indicato", "indicata", "controllo", "controlli",
+  "rivalutazione", "approfondimento", "follow", "entro", "dopo", "rispetto", "precedente", "precedenti", "possibile",
+  "possibili", "probabile", "probabili", "compatibile", "compatibili", "alto", "alta", "alti", "alte", "basso", "bassa",
+  "bassi", "basse", "elevato", "elevata", "elevati", "elevate", "critico", "critica", "critici", "critiche", "fuori",
+  "intervallo", "riferimento", "nuovo", "nuova", "invariato", "invariata", "stabile", "aumento", "riduzione", "aumentato",
+  "aumentata", "ridotto", "ridotta", "paziente", "ciascuno", "entrambi", "entrambe", "questo", "questa", "quello", "quella",
+  "sede", "quanto", "riguarda", "resta", "restano", "rimane", "rimangono", "ultimo", "ultima", "recente", "recenti"]
