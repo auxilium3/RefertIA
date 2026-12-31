@@ -8,7 +8,7 @@ export default defineConfig({
   workers: 1,   // le prove usano gli stessi pazienti
   use: { baseURL: process.env.URL_REFERTIA ?? "https://localhost:8443", ignoreHTTPSErrors: true, locale: "it-IT", screenshot: "only-on-failure" },
   projects: [
-    { name: "chrome", use: { ...devices["Desktop Chrome"], launchOptions: eseguibile ? { executablePath: eseguibile } : {} } },
+    { name: "chrome", use: { ...devices["Desktop Chrome"], permissions: ["clipboard-read", "clipboard-write"], launchOptions: eseguibile ? { executablePath: eseguibile } : {} } },
     { name: "firefox", use: devices["Desktop Firefox"] },
     { name: "edge", use: { ...devices["Desktop Edge"], channel: "msedge" } },
   ],
