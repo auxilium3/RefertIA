@@ -111,7 +111,7 @@ npm ci
 npm test
 
 # prove complete nel browser, con il sistema avviato e il database vuoto
-npx playwright install firefox
+npx playwright install chromium firefox
 npx playwright test --project chrome
 ```
 
